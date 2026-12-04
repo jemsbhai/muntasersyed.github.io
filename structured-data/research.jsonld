@@ -2470,7 +2470,7 @@
               }
             ],
             "url": "https://muntasersyed.com/research.html#kvrm-comnetsat-2026",
-            "creativeWorkStatus": "Accepted paper · IEEE COMNETSAT 2026",
+            "creativeWorkStatus": "Accepted and presented · IEEE COMNETSAT 2026",
             "genre": "Conference paper",
             "description": "Routes decisions through versioned action registries, support checks, and deterministic validation, with auditable execution and explicit abstention.",
             "isPartOf": {
@@ -2482,7 +2482,7 @@
                 "@type": "WebPage",
                 "name": "IEEE COMNETSAT 2026",
                 "url": "https://comnetsat.org/",
-                "description": "December 3–5, 2026 · Manado, Indonesia · Hybrid conference"
+                "description": "Presented December 3, 2026 (U.S. Eastern) by Muntaser Syed"
               },
               {
                 "@type": "CreativeWork",
@@ -2493,6 +2493,16 @@
                 "@type": "SoftwareSourceCode",
                 "name": "KVRM code and benchmarks",
                 "codeRepository": "https://github.com/jemsbhai/KVRM"
+              },
+              {
+                "@type": "CreativeWork",
+                "name": "KVRM presentation recording",
+                "url": "https://www.youtube.com/watch?v=mAhO74FeD7E"
+              },
+              {
+                "@type": "CreativeWork",
+                "name": "KVRM presentation slides",
+                "url": "https://docs.google.com/presentation/d/1_RiELbF3LKHJfbsn5M5U95J7vKigrf2S/edit"
               }
             ]
           }

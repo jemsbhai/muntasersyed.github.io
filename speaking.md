@@ -148,6 +148,16 @@ An accepted 45-minute hands-on Python workshop at DevFest Miami 2026: AI + Art E
 
 [Conference](https://gdg.community.dev/events/details/google-gdg-miami-presents-devfest-miami-2026-ai-art-edition/cohost-gdg-miami/) [Pollard](https://muntasersyed.com/software.html#pollard) [Code](https://github.com/jemsbhai/pollard)
 
+Dec 3 2026
+
+### KVRM: Registry-Constrained Decision Architectures for Audited Finite Action Spaces
+
+I presented this paper, coauthored with Robert Price, at IEEE COMNETSAT 2026  on December 3, 2026 (U.S. Eastern).
+
+Routes decisions through versioned action registries, support checks, and deterministic validation, with auditable execution and explicit abstention.
+
+[Watch presentation](https://www.youtube.com/watch?v=mAhO74FeD7E) [Slides](https://docs.google.com/presentation/d/1_RiELbF3LKHJfbsn5M5U95J7vKigrf2S/edit) [Research entry](https://muntasersyed.com/research.html#kvrm-comnetsat-2026) [Conference](https://comnetsat.org/)
+
 Nov 21 2026
 
 ### Where you train and deploy your AI model matters: The Water and Carbon Cost of Sovereign AI
