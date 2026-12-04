@@ -148,6 +148,11 @@
             "subjectOf": [
               {
                 "@type": "CreativeWork",
+                "name": "IEEE Smart City USA 2026 talk recording",
+                "url": "https://www.youtube.com/watch?v=0LxSw_ofb_c"
+              },
+              {
+                "@type": "CreativeWork",
                 "name": "IEEE Smart City USA 2026 final conference agenda",
                 "url": "https://ieeesmartcityconference.org/IEEE_Smart_City_USA_2026_Agenda_FINAL_With_Session_Dividers.pdf#page=4"
               },
