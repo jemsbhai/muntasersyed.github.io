@@ -106,15 +106,15 @@ Tests word- and character-based SMS spam filters against targeted text obfuscati
 
 #### KVRM: Registry-Constrained Decision Architectures for Audited Finite Action Spaces
 
-Accepted paper · IEEE COMNETSAT 2026
+Accepted and presented · IEEE COMNETSAT 2026
 
 Muntaser Syed  and Robert Price
 
-IEEE COMNETSAT 2026 · December 3–5, 2026 · Manado, Indonesia · Hybrid conference
+IEEE COMNETSAT 2026 · Presented December 3, 2026 (U.S. Eastern) · Presenter: Muntaser Syed
 
 Routes decisions through versioned action registries, support checks, and deterministic validation, with auditable execution and explicit abstention.
 
-[Conference](https://comnetsat.org/) [Manuscript](https://github.com/jemsbhai/KVRM/blob/main/docs/papers/KVRM_FLAGSHIP_PAPER_DRAFT.md) [Code & benchmarks](https://github.com/jemsbhai/KVRM)
+[Watch presentation](https://www.youtube.com/watch?v=mAhO74FeD7E) [Slides](https://docs.google.com/presentation/d/1_RiELbF3LKHJfbsn5M5U95J7vKigrf2S/edit) [Conference](https://comnetsat.org/) [Manuscript](https://github.com/jemsbhai/KVRM/blob/main/docs/papers/KVRM_FLAGSHIP_PAPER_DRAFT.md) [Code & benchmarks](https://github.com/jemsbhai/KVRM)
 
 #### Veracity-Aware Machine Learning Data Exchange: Grounding JSON-LD in Subjective Logic
 
