@@ -168,7 +168,7 @@ Room 2 Â· Smart Energy & Sustainability  Morning technical session: 10:30 a.m.â€
 
 Drawing on our environmental-cost research, the talk compares modeled water, energy, and carbon impacts of hypothetical AI deployments across the UAE, Bangladesh, India, and Kenya, connecting siting and cooling choices to urban infrastructure decisions.
 
-[Slides (PDF)](https://muntasersyed.com/slides/ieee-smart-city-usa-2026-sovereign-ai.pdf) [Conference program](https://ieeesmartcityconference.org/IEEE_Smart_City_USA_2026_Agenda_FINAL_With_Session_Dividers.pdf#page=4) [Conference](https://ieeesmartcityconference.org/) [Talk details](https://sessionize.com/s/muntaser-syed/where-you-train-and-deploy-your-ai-model-matters-t/193572) [Related research](https://muntasersyed.com/research.html#environmental-cost-paper) [arXiv](https://arxiv.org/abs/2607.13443)
+[Watch talk](https://www.youtube.com/watch?v=0LxSw_ofb_c) [Slides (PDF)](https://muntasersyed.com/slides/ieee-smart-city-usa-2026-sovereign-ai.pdf) [Conference program](https://ieeesmartcityconference.org/IEEE_Smart_City_USA_2026_Agenda_FINAL_With_Session_Dividers.pdf#page=4) [Conference](https://ieeesmartcityconference.org/) [Talk details](https://sessionize.com/s/muntaser-syed/where-you-train-and-deploy-your-ai-model-matters-t/193572) [Related research](https://muntasersyed.com/research.html#environmental-cost-paper) [arXiv](https://arxiv.org/abs/2607.13443)
 
 Nov 14 2026
 
