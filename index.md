@@ -1,6 +1,6 @@
 Source: [https://muntasersyed.com/](https://muntasersyed.com/)
 
-Updated: 2026-11-21
+Updated: 2026-12-09
 
 Research dossier  / Melbourne, Florida
 
@@ -26,23 +26,23 @@ Coming up
 
 ## On the calendar.
 
-Scheduled sessions, accepted research, and a call for papers.
+Upcoming talks, paper presentations, and a call for papers.
 
-DECEMBER · ACCEPTED RESEARCH
+DEC 10 · ORLANDO DEVS
 
-### KVRM and CDXF
+### The QR Code Is Hiding Something
 
-KVRM studies registry-constrained decisions for audited finite action spaces at COMNETSAT, December 3–5 in Manado. CDXF is accepted at ComComAp, December 14–17 in Paphos.
+An Ignite the Holidays talk and live demo on how MultiSpecQR and StegaQR carry more than one message in a single QR code.
 
-[KVRM](https://muntasersyed.com/research.html#kvrm-comnetsat-2026) [CDXF](https://muntasersyed.com/research.html#cdxf-paper)
+[Talk details](https://muntasersyed.com/speaking.html#ignite-the-holidays-2026) [Slides (PDF)](https://drive.google.com/file/d/10fgwA5qlGKqaxcGQIUGsvT5EKCSPzgNo/view)
 
-DEC 5 · DEVFEST MIAMI
+DEC 14 · IEEE COMCOMAP
 
-### A creative AI agent you can inspect
+### CDXF: Lossless Metadata in AI Data Pipelines
 
-Build a creative-brief assistant with budgets, recorded model and tool steps, and replay in my hands-on Python workshop at DevFest Miami’s AI + Art Edition.
+I present CDXF in the online ComComAp technical session, 2:00–3:30 a.m. Eastern.
 
-[Workshop details](https://muntasersyed.com/speaking.html#devfest-miami-2026) [Pollard](https://muntasersyed.com/software.html#pollard)
+[Presentation details](https://muntasersyed.com/speaking.html#cdxf-comcomap-2026) [Research entry](https://muntasersyed.com/research.html#cdxf-paper)
 
 CALL FOR PAPERS · FLAIRS-40
 
@@ -52,9 +52,25 @@ I’m co-chairing the special track at FLAIRS-40, May 24–27, 2027. Register ab
 
 [Track and submission details](https://embodiedaicfp.github.io/) [Service](https://muntasersyed.com/about.html#flairs40-service)
 
-Latest / November 2026
+Latest / December 2026
 
 ## Recent work and recognition.
+
+DEC 5 · DEVFEST MIAMI
+
+### A creative AI agent you can inspect
+
+I led a hands-on Python workshop on building a creative-brief assistant with budgets, recorded model and tool steps, and replay.
+
+[Workshop details](https://muntasersyed.com/speaking.html#devfest-miami-2026) [Pollard](https://muntasersyed.com/software.html#pollard)
+
+DEC 3 · IEEE COMNETSAT
+
+### KVRM: Registry-constrained decisions
+
+I presented our paper on bounded action spaces and auditable decisions at IEEE COMNETSAT 2026, coauthored with Robert Price.
+
+[Presentation and slides](https://muntasersyed.com/speaking.html#kvrm-comnetsat-2026) [Research entry](https://muntasersyed.com/research.html#kvrm-comnetsat-2026)
 
 NOV 12 · ICDM / TML4DM
 
