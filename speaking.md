@@ -106,7 +106,7 @@ DEC 14 · ONLINE
 
 I’m presenting this paper, coauthored with Marius Silaghi and Akram Alghanmi, at IEEE ComComAp 2026. TS-2 (Online 2) runs 2:00–3:30 a.m. Eastern (9:00–10:30 a.m. in Paphos).
 
-[Conference program](https://comcomap.net/2026/overview-program.php) [Research entry](https://muntasersyed.com/research.html#cdxf-paper)
+[Conference program](https://api-conferences.sparcly.ai/api/core/v1/public/technical-program/70/embed) [Research entry](https://muntasersyed.com/research.html#cdxf-paper)
 
 Recent session · October 15
 
