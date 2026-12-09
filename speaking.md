@@ -1,6 +1,6 @@
 Source: [https://muntasersyed.com/speaking.html](https://muntasersyed.com/speaking.html)
 
-Updated: 2026-11-21
+Updated: 2026-12-09
 
 Speaking  / Talks · workshops · lectures
 
@@ -8,7 +8,7 @@ Speaking  / Talks · workshops · lectures
 
 I speak and teach about trustworthy AI, agent security, Model Context Protocol systems, semantic data, energy-efficient machine learning, and human-centered AI-assisted development.
 
-Talk resources.  Explore conference programs, presentation videos, slides, notebooks, and hands-on teaching materials. Updated November 13, 2026 .
+Talk resources.  Explore conference programs, presentation videos, slides, notebooks, and hands-on teaching materials. Updated December 9, 2026 .
 
 Watch / Research & software
 
@@ -92,13 +92,21 @@ Upcoming / December 2026
 
 Talks and research presentations on the calendar.
 
-DEC 5 · MIAMI
+DEC 10 · ORLANDO
 
-### Build a governed creative AI agent
+### The QR Code Is Hiding Something
 
-A hands-on Python workshop at DevFest Miami 2026: AI + Art Edition, Mana Tech Loft 10.
+I’m speaking at Orlando Devs’ Ignite the Holidays 2026 at Zymarium Meadery. The evening program starts at 7:00 p.m. Eastern.
 
-[Workshop details](https://muntasersyed.com/speaking.html#devfest-miami-2026)
+[Slides (PDF)](https://drive.google.com/file/d/10fgwA5qlGKqaxcGQIUGsvT5EKCSPzgNo/view) [Live demo](https://qr-layers.vercel.app/) [Organizer event](https://www.eventbrite.com/e/ignite-the-holidays-2026-tickets-2004552256761)
+
+DEC 14 · ONLINE
+
+### CDXF: A Universal Binary Interchange Format for Lossless Metadata Preservation in AI Data Pipelines
+
+I’m presenting this paper, coauthored with Marius Silaghi and Akram Alghanmi, at IEEE ComComAp 2026. TS-2 (Online 2) runs 2:00–3:30 a.m. Eastern (9:00–10:30 a.m. in Paphos).
+
+[Conference program](https://comcomap.net/2026/overview-program.php) [Research entry](https://muntasersyed.com/research.html#cdxf-paper)
 
 Recent session · October 15
 
@@ -144,7 +152,7 @@ Dec 5 2026
 
 ### Build a Creative AI Agent You Can Budget, Inspect, and Replay
 
-An accepted 45-minute hands-on Python workshop at DevFest Miami 2026: AI + Art Edition , December 5 at Mana Tech Loft 10 in Miami. Build a creative AI agent with explicit limits, inspectable execution, and replay using Pollard.
+I led a hands-on Python workshop at DevFest Miami 2026: AI + Art Edition  on December 5 at Mana Tech Loft 10 in Miami. We built a creative AI agent with explicit limits, inspectable execution, and replay using Pollard.
 
 [Conference](https://gdg.community.dev/events/details/google-gdg-miami-presents-devfest-miami-2026-ai-art-edition/cohost-gdg-miami/) [Pollard](https://muntasersyed.com/software.html#pollard) [Code](https://github.com/jemsbhai/pollard)
 

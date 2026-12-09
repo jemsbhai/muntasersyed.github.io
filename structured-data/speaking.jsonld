@@ -41,7 +41,7 @@
       "breadcrumb": {
         "@id": "https://muntasersyed.com/speaking.html#breadcrumb"
       },
-      "dateModified": "2026-11-21"
+      "dateModified": "2026-12-09"
     },
     {
       "@type": "BreadcrumbList",
@@ -75,7 +75,7 @@
             "@type": "CreativeWork",
             "@id": "https://muntasersyed.com/speaking.html#devfest-miami-2026",
             "name": "Build a Creative AI Agent You Can Budget, Inspect, and Replay",
-            "description": "A 45-minute hands-on Python workshop at DevFest Miami 2026 on building a creative AI agent with explicit limits, inspectable execution, and replay using Pollard.",
+            "description": "Muntaser Syed led a hands-on Python workshop at DevFest Miami 2026 on building a creative AI agent with explicit limits, inspectable execution, and replay using Pollard.",
             "url": "https://gdg.community.dev/events/details/google-gdg-miami-presents-devfest-miami-2026-ai-art-edition/cohost-gdg-miami/",
             "genre": "Speaking engagement record",
             "temporalCoverage": "2026-12-05",
