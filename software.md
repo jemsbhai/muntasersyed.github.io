@@ -376,7 +376,7 @@ v0.4.1 · IEEE ICMLA 2026
 
 RGB channel multiplexing for three independent QR payloads, with neural-assisted decoding and a palette mode supporting up to nine layers. Its paper is published in the IEEE ICMLA 2026 proceedings.
 
-[PyPI](https://pypi.org/project/multispecqr/) [GitHub](https://github.com/jemsbhai/multispecqr) [Published paper](https://doi.org/10.1109/ICMLA69890.2026.00221) [ICMLA slides](https://docs.google.com/presentation/d/1LwrP67_kbdc-FbjcnuCFlhDdBX7yY5Kr/edit?usp=sharing)
+[Open Studio](https://multispecqr-studio.vercel.app/) [PyPI](https://pypi.org/project/multispecqr/) [GitHub](https://github.com/jemsbhai/multispecqr) [Published paper](https://doi.org/10.1109/ICMLA69890.2026.00221) [ICMLA slides](https://docs.google.com/presentation/d/1LwrP67_kbdc-FbjcnuCFlhDdBX7yY5Kr/edit?usp=sharing)
 
 ### MultiSpecQR models & datasets
 
