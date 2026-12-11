@@ -234,7 +234,7 @@ IEEE ICTAI 2026 · Paper · Presented November 3, 1:45 p.m. Eastern, Session 23A
 
 Explores learned private-data embedding in QR codes that remain decodable by standard readers.
 
-[Presentation](https://muntasersyed.com/speaking.html#stegaqr-ictai-2026) [Conference](https://ictai.computer.org/2026/) [Manuscript](https://github.com/jemsbhai/stegaQR/blob/main/paper/main.pdf) [Code](https://github.com/jemsbhai/stegaQR) [Slides](https://docs.google.com/presentation/d/1H5sl9ycs7kndZJUwMABVxFdzbmrtMzXP/edit?usp=sharing)
+[Open Studio](https://stegaqr-studio.vercel.app/) [Presentation](https://muntasersyed.com/speaking.html#stegaqr-ictai-2026) [Conference](https://ictai.computer.org/2026/) [Manuscript](https://github.com/jemsbhai/stegaQR/blob/main/paper/main.pdf) [Code](https://github.com/jemsbhai/stegaQR) [Slides](https://docs.google.com/presentation/d/1H5sl9ycs7kndZJUwMABVxFdzbmrtMzXP/edit?usp=sharing)
 
 #### Exact Privacy-Preserving Similarity Search via Two-Server Additive Secret Sharing
 

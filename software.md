@@ -392,13 +392,21 @@ v0.2.0
 
 Neural private-payload embedding in standard-decodable QR codes, with a bundled model, error correction, and interleaved bit placement. Decode images created with 0.1.0 using `--placement native`. The robust operating point has a visible color tint.
 
-[PyPI](https://pypi.org/project/stegaQR/) [GitHub](https://github.com/jemsbhai/stegaQR) [Paper](https://muntasersyed.com/research.html#stegaqr-ictai) [ICTAI slides](https://docs.google.com/presentation/d/1H5sl9ycs7kndZJUwMABVxFdzbmrtMzXP/edit?usp=sharing)
+[Open Studio](https://stegaqr-studio.vercel.app/) [PyPI](https://pypi.org/project/stegaQR/) [GitHub](https://github.com/jemsbhai/stegaQR) [Paper](https://muntasersyed.com/research.html#stegaqr-ictai) [ICTAI slides](https://docs.google.com/presentation/d/1H5sl9ycs7kndZJUwMABVxFdzbmrtMzXP/edit?usp=sharing)
 
 Live materials
 
 ## Interactive demos and talk materials.
 
 These companion sites demonstrate the software and provide material from technical talks.
+
+MULTISPECQR · STEGAQR
+
+### ComboQR
+
+Choose a saved QR image or try a sample to compare standard QR, MultiSpecQR color layers, and StegaQR tag matching.
+
+[Inspect a QR code](https://comboqr-sigma.vercel.app/) [MultiSpecQR](https://muntasersyed.com/software.html#multispecqr) [StegaQR](https://muntasersyed.com/software.html#stegaqr)
 
 EXPLAINABILITY
 
