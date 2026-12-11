@@ -376,7 +376,7 @@ v0.4.1 · IEEE ICMLA 2026
 
 RGB channel multiplexing for three independent QR payloads, with neural-assisted decoding and a palette mode supporting up to nine layers. Its paper is published in the IEEE ICMLA 2026 proceedings.
 
-[PyPI](https://pypi.org/project/multispecqr/) [GitHub](https://github.com/jemsbhai/multispecqr) [Published paper](https://doi.org/10.1109/ICMLA69890.2026.00221) [ICMLA slides](https://docs.google.com/presentation/d/1LwrP67_kbdc-FbjcnuCFlhDdBX7yY5Kr/edit?usp=sharing)
+[Open Studio](https://multispecqr-studio.vercel.app/) [PyPI](https://pypi.org/project/multispecqr/) [GitHub](https://github.com/jemsbhai/multispecqr) [Published paper](https://doi.org/10.1109/ICMLA69890.2026.00221) [ICMLA slides](https://docs.google.com/presentation/d/1LwrP67_kbdc-FbjcnuCFlhDdBX7yY5Kr/edit?usp=sharing)
 
 ### MultiSpecQR models & datasets
 
@@ -392,13 +392,21 @@ v0.2.0
 
 Neural private-payload embedding in standard-decodable QR codes, with a bundled model, error correction, and interleaved bit placement. Decode images created with 0.1.0 using `--placement native`. The robust operating point has a visible color tint.
 
-[PyPI](https://pypi.org/project/stegaQR/) [GitHub](https://github.com/jemsbhai/stegaQR) [Paper](https://muntasersyed.com/research.html#stegaqr-ictai) [ICTAI slides](https://docs.google.com/presentation/d/1H5sl9ycs7kndZJUwMABVxFdzbmrtMzXP/edit?usp=sharing)
+[Open Studio](https://stegaqr-studio.vercel.app/) [PyPI](https://pypi.org/project/stegaQR/) [GitHub](https://github.com/jemsbhai/stegaQR) [Paper](https://muntasersyed.com/research.html#stegaqr-ictai) [ICTAI slides](https://docs.google.com/presentation/d/1H5sl9ycs7kndZJUwMABVxFdzbmrtMzXP/edit?usp=sharing)
 
 Live materials
 
 ## Interactive demos and talk materials.
 
 These companion sites demonstrate the software and provide material from technical talks.
+
+MULTISPECQR · STEGAQR
+
+### ComboQR
+
+Choose a saved QR image or try a sample to compare standard QR, MultiSpecQR color layers, and StegaQR tag matching.
+
+[Inspect a QR code](https://comboqr-sigma.vercel.app/) [MultiSpecQR](https://muntasersyed.com/software.html#multispecqr) [StegaQR](https://muntasersyed.com/software.html#stegaqr)
 
 EXPLAINABILITY
 

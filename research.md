@@ -234,7 +234,7 @@ IEEE ICTAI 2026 · Paper · Presented November 3, 1:45 p.m. Eastern, Session 23A
 
 Explores learned private-data embedding in QR codes that remain decodable by standard readers.
 
-[Presentation](https://muntasersyed.com/speaking.html#stegaqr-ictai-2026) [Conference](https://ictai.computer.org/2026/) [Manuscript](https://github.com/jemsbhai/stegaQR/blob/main/paper/main.pdf) [Code](https://github.com/jemsbhai/stegaQR) [Slides](https://docs.google.com/presentation/d/1H5sl9ycs7kndZJUwMABVxFdzbmrtMzXP/edit?usp=sharing)
+[Open Studio](https://stegaqr-studio.vercel.app/) [Presentation](https://muntasersyed.com/speaking.html#stegaqr-ictai-2026) [Conference](https://ictai.computer.org/2026/) [Manuscript](https://github.com/jemsbhai/stegaQR/blob/main/paper/main.pdf) [Code](https://github.com/jemsbhai/stegaQR) [Slides](https://docs.google.com/presentation/d/1H5sl9ycs7kndZJUwMABVxFdzbmrtMzXP/edit?usp=sharing)
 
 #### Exact Privacy-Preserving Similarity Search via Two-Server Additive Secret Sharing
 
@@ -414,7 +414,7 @@ IEEE ICMLA 2026 · pages 1123–1129 · Paper presented on October 5, 2026, at 1
 
 Combines three independent QR payloads through RGB channel multiplexing and uses neural-assisted decoding, with a palette mode supporting up to nine layers.
 
-[Conference program](https://www.icmla-conference.org/icmla26/ss1regularpapers.html) [Code](https://github.com/jemsbhai/multispecqr) [Slides](https://docs.google.com/presentation/d/1LwrP67_kbdc-FbjcnuCFlhDdBX7yY5Kr/edit?usp=sharing) [Presentation](https://muntasersyed.com/speaking.html#multispecqr-icmla-2026) [DOI](https://doi.org/10.1109/ICMLA69890.2026.00221) [IEEE](https://ieeexplore.ieee.org/document/11760888/)
+[Open Studio](https://multispecqr-studio.vercel.app/) [Conference program](https://www.icmla-conference.org/icmla26/ss1regularpapers.html) [Code](https://github.com/jemsbhai/multispecqr) [Slides](https://docs.google.com/presentation/d/1LwrP67_kbdc-FbjcnuCFlhDdBX7yY5Kr/edit?usp=sharing) [Presentation](https://muntasersyed.com/speaking.html#multispecqr-icmla-2026) [DOI](https://doi.org/10.1109/ICMLA69890.2026.00221) [IEEE](https://ieeexplore.ieee.org/document/11760888/)
 
 [RGB model](https://huggingface.co/Jemsbhai/multispecqr-rgb) [6-layer model](https://huggingface.co/Jemsbhai/multispecqr-palette6) [8-layer model](https://huggingface.co/Jemsbhai/multispecqr-palette8) [9-layer model](https://huggingface.co/Jemsbhai/multispecqr-palette9) [RGB dataset](https://huggingface.co/datasets/Jemsbhai/multispecqr-rgb-dataset) [6-layer dataset](https://huggingface.co/datasets/Jemsbhai/multispecqr-palette6-dataset)
 

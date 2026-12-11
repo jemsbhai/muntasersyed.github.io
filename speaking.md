@@ -98,7 +98,7 @@ DEC 10 · ORLANDO
 
 I’m speaking at Orlando Devs’ Ignite the Holidays 2026 at Zymarium Meadery. The evening program starts at 7:00 p.m. Eastern.
 
-[Slides (PDF)](https://drive.google.com/file/d/10fgwA5qlGKqaxcGQIUGsvT5EKCSPzgNo/view) [Live demo](https://qr-layers.vercel.app/) [Organizer event](https://www.eventbrite.com/e/ignite-the-holidays-2026-tickets-2004552256761)
+[Slides (PDF)](https://drive.google.com/file/d/10fgwA5qlGKqaxcGQIUGsvT5EKCSPzgNo/view) [Live demo](https://qr-layers.vercel.app/) [Try the QR inspector](https://comboqr-sigma.vercel.app/) [Organizer event](https://www.eventbrite.com/e/ignite-the-holidays-2026-tickets-2004552256761)
 
 DEC 14 · ONLINE
 
