@@ -8,6 +8,8 @@ from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import urljoin
 
+from build_search_index import generated_search_index
+
 ROOT = Path(__file__).resolve().parents[1]
 BASE = "https://muntasersyed.com/"
 
@@ -113,6 +115,8 @@ def generated_files():
         markdown = f"Source: [{url}]({url})\n\nUpdated: {modified.split("T", 1)[0]}\n\n" + reader.markdown()
         yield page.with_suffix(".md"), markdown
         yield ROOT / "structured-data" / f"{page.stem}.jsonld", json.dumps(graph, ensure_ascii=False, indent=2) + "\n"
+
+    yield generated_search_index(ROOT)
 
 
 def main():

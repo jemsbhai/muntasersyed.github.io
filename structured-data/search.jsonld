@@ -1,0 +1,13 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://muntasersyed.com/search.html#webpage",
+      "url": "https://muntasersyed.com/search.html",
+      "name": "Search the portfolio | Muntaser Syed",
+      "description": "Search papers, software, demos, projects, talks, and media from Muntaser Syed’s portfolio.",
+      "dateModified": "2026-12-10"
+    }
+  ]
+}
