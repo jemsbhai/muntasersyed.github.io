@@ -105,3 +105,7 @@ package dates record the registry check; per-language versions stay independent.
 Update page metadata and the sitemap together. Verify the Jekyll output,
 internal links, structured data, and mobile behavior with and without
 JavaScript before publishing shared navigation changes.
+
+## Portfolio search
+
+The header Search link opens a separate, client-side search page. Its first-party index is generated from public HTML by `python scripts/build_discovery.py`, and the normal CI freshness check covers it. Papers, software, demos, projects, talks, and media link to existing item anchors where available, or the appropriate section. No query is submitted and the bibliography filter is separate.
