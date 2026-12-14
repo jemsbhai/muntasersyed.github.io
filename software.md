@@ -1,12 +1,12 @@
 Source: [https://muntasersyed.com/software.html](https://muntasersyed.com/software.html)
 
-Updated: 2026-11-19
+Updated: 2026-12-14
 
 Open source  / Python · Rust · TypeScript · JavaScript · Java
 
 # Software and research code.
 
-Related packages, language ports, papers, demos, and installation links are grouped on this page.
+Related packages, language ports, papers, demos, and installation links are grouped on this page. Pepy badges show all-time PyPI downloads, including automated downloads.
 
 Explore the software.  Packages, research repositories, and tools for building trustworthy, efficient AI systems.
 
@@ -70,6 +70,8 @@ The full reference implementation, including Subjective Logic, FHIR interoperabi
 
 [PyPI](https://pypi.org/project/jsonld-ex/) [GitHub](https://github.com/jemsbhai/jsonld-ex) [Docs](https://jsonld-ex.github.io/ns) [Companion site](https://jsonldex.lovable.app/)
 
+[![jsonld-ex: all-time PyPI downloads on Pepy](https://api.pepy.tech/personalized-badge/jsonld-ex?period=TOTAL&left_text=PyPI%20downloads)](https://pepy.tech/projects/jsonld-ex)
+
 ### @jsonld-ex/core · TypeScript port
 
 v0.1.2 · npm
@@ -110,6 +112,8 @@ Normalized token accounting, effective-budget gauges, turns-to-exhaustion predic
 
 [PyPI](https://pypi.org/project/tokenmaster/) [crate](https://crates.io/crates/tokenmaster) [npm](https://www.npmjs.com/package/tokenmaster)
 
+[![tokenmaster: all-time PyPI downloads on Pepy](https://api.pepy.tech/personalized-badge/tokenmaster?period=TOTAL&left_text=PyPI%20downloads)](https://pepy.tech/projects/tokenmaster)
+
 ### ctxmaster · Visualization layer
 
 Python 0.1.2 · Rust/npm 0.1.1
@@ -117,6 +121,8 @@ Python 0.1.2 · Rust/npm 0.1.1
 Terminal gauges and renderers that present context-budget telemetry.
 
 [PyPI](https://pypi.org/project/ctxmaster/) [crate](https://crates.io/crates/ctxmaster) [npm](https://www.npmjs.com/package/ctxmaster)
+
+[![ctxmaster: all-time PyPI downloads on Pepy](https://api.pepy.tech/personalized-badge/ctxmaster?period=TOTAL&left_text=PyPI%20downloads)](https://pepy.tech/projects/ctxmaster)
 
 ### Shared repository
 
@@ -142,6 +148,8 @@ Python, JavaScript, Rust, and Java implementations of the BB[2/7] hash-augmented
 
 [Hashrope overview](https://muntasersyed.com/hashrope.html) [PyPI](https://pypi.org/project/hashrope/) [npm](https://www.npmjs.com/package/hashrope) [Maven Central](https://central.sonatype.com/artifact/io.github.jemsbhai/hashrope) [Interactive demo](https://hashrope.lovable.app/) [crate](https://crates.io/crates/hashrope) [GitHub](https://github.com/jemsbhai/hashrope) [Live visualizer](https://uhc-visualizer.lovable.app/) [DevFest Florida talk](https://muntasersyed.com/speaking.html#recording-hashrope-devfest) [Quantum verification project](https://muntasersyed.com/projects.html#qhashrope)
 
+[![hashrope: all-time PyPI downloads on Pepy](https://api.pepy.tech/personalized-badge/hashrope?period=TOTAL&left_text=PyPI%20downloads)](https://pepy.tech/projects/hashrope)
+
 ### hashrope-bio · Computational biology
 
 Python 0.3.4 · Rust 0.3.4
@@ -149,6 +157,8 @@ Python 0.3.4 · Rust 0.3.4
 Genomic region comparison, mutation localization, tandem-repeat analysis, and drug-resistance screening.
 
 [PyPI](https://pypi.org/project/hashrope-bio/) [crate](https://crates.io/crates/hashrope-bio) [GitHub](https://github.com/jemsbhai/hashrope-bio)
+
+[![hashrope-bio: all-time PyPI downloads on Pepy](https://api.pepy.tech/personalized-badge/hashrope-bio?period=TOTAL&left_text=PyPI%20downloads)](https://pepy.tech/projects/hashrope-bio)
 
 ### Agentic context research
 
@@ -174,6 +184,8 @@ The reference implementation of the Temporal-Logical Decay Architecture: tempora
 
 [PyPI](https://pypi.org/project/chronofy/) [Published paper](https://doi.org/10.1109/IRI69576.2026.00090) [Preprint](https://arxiv.org/abs/2607.20560) [IRI program](https://ieee-iri.github.io/resources/documents/IEEE_IRI2026_Detailed_Program_Jul31.pdf) [GitHub](https://github.com/jemsbhai/chronofy) [npm](https://www.npmjs.com/package/chronofy)
 
+[![chronofy: all-time PyPI downloads on Pepy](https://api.pepy.tech/personalized-badge/chronofy?period=TOTAL&left_text=PyPI%20downloads)](https://pepy.tech/projects/chronofy)
+
 ### TrustAndVerify + TrustGraph Jac
 
 0.2.1 · 0.2.0
@@ -181,6 +193,8 @@ The reference implementation of the Temporal-Logical Decay Architecture: tempora
 Subjective-Logic confidence algebra and a Jac/Jaseci agent walker for verifiable knowledge workflows.
 
 [PyPI](https://pypi.org/project/trustandverify/) [Jac port](https://pypi.org/project/trustgraph-jac/) [GitHub](https://github.com/jemsbhai/trustandverify)
+
+[![trustandverify: all-time PyPI downloads on Pepy](https://api.pepy.tech/personalized-badge/trustandverify?period=TOTAL&left_text=trustandverify%20PyPI%20downloads)](https://pepy.tech/projects/trustandverify) [![trustgraph-jac: all-time PyPI downloads on Pepy](https://api.pepy.tech/personalized-badge/trustgraph-jac?period=TOTAL&left_text=trustgraph-jac%20PyPI%20downloads)](https://pepy.tech/projects/trustgraph-jac)
 
 ### X-RAG Temporal
 
@@ -190,6 +204,8 @@ Time-decayed uncertainty and evidence confidence for retrieval systems.
 
 [PyPI](https://pypi.org/project/xrag-temporal/) [GitHub](https://github.com/jemsbhai/subjective-logic-rag)
 
+[![xrag-temporal: all-time PyPI downloads on Pepy](https://api.pepy.tech/personalized-badge/xrag-temporal?period=TOTAL&left_text=PyPI%20downloads)](https://pepy.tech/projects/xrag-temporal)
+
 ### Epistemic Edge
 
 v0.1.0 · IEEE IRI 2026
@@ -197,6 +213,8 @@ v0.1.0 · IEEE IRI 2026
 Air-gapped neuro-symbolic cognition over verified edge state, with Subjective Logic guardrails for LLM-driven IoT actuation. The paper is published in the IEEE IRI 2026 proceedings.
 
 [PyPI](https://pypi.org/project/epistemic-edge/) [GitHub](https://github.com/jemsbhai/epistemic-edge) [Published paper](https://doi.org/10.1109/IRI69576.2026.00017) [IRI program](https://ieee-iri.github.io/resources/documents/IEEE_IRI2026_Detailed_Program_Jul31.pdf)
+
+[![epistemic-edge: all-time PyPI downloads on Pepy](https://api.pepy.tech/personalized-badge/epistemic-edge?period=TOTAL&left_text=PyPI%20downloads)](https://pepy.tech/projects/epistemic-edge)
 
 05 / AGENT INFRASTRUCTURE
 
@@ -215,6 +233,8 @@ v1.6.2
 A runtime for budgeting agent work, enforcing versioned action gates, auditing execution trees, and replaying decisions. Python 1.6.2 adds optional Codex CLI integration with bounded task execution, recorded usage, duplicate refusal, and strict replay. Agent teams retain inherited budgets, permissions, checkpoints, and durable approvals.
 
 [Pollard overview](https://muntasersyed.com/pollard.html) [PyPI](https://pypi.org/project/pollard/) [GitHub](https://github.com/jemsbhai/pollard) [Team guide](https://github.com/jemsbhai/pollard/blob/v1.6.2/docs/teams.md) [Codex integration](https://github.com/jemsbhai/pollard/blob/v1.6.2/docs/codex-cli.md) [Preprint](https://arxiv.org/abs/2610.16145) [Accepted paper](https://muntasersyed.com/research.html#pollard-ictai) [ICTAI slides](https://docs.google.com/presentation/d/1e604yMBf24acaQI1UIJw_0B_Fq7zc_IuAh1ELziU-94/edit?usp=sharing) [Slides PDF](https://docs.google.com/presentation/d/1e604yMBf24acaQI1UIJw_0B_Fq7zc_IuAh1ELziU-94/export/pdf) [DevFest Tampa talk](https://muntasersyed.com/speaking.html#devfest-tampa-2026) [DevFest Miami workshop](https://muntasersyed.com/speaking.html#devfest-miami-2026) [Open-source packaging talk](https://docs.google.com/presentation/d/1H8mMlLhTkxyCuWazhVCCiSH1fCxlTna2/edit?usp=sharing) [Applied AI Summit slides](https://docs.google.com/presentation/d/1A6ballogWGr02m26VCoruYbfccPy5oDp/edit?usp=sharing)
+
+[![pollard: all-time PyPI downloads on Pepy](https://api.pepy.tech/personalized-badge/pollard?period=TOTAL&left_text=PyPI%20downloads)](https://pepy.tech/projects/pollard)
 
 ### pollardai · TypeScript
 
@@ -240,6 +260,8 @@ A Pollard companion for typed robotics and IoT decisions, with observation-valid
 
 [PyPI](https://pypi.org/project/pollard-jev/) [GitHub](https://github.com/jemsbhai/pollard-jev) [Benchmarks](https://github.com/jemsbhai/pollard-jev/blob/main/docs/BENCHMARKING.md) [Applied AI Summit slides](https://docs.google.com/presentation/d/1A6ballogWGr02m26VCoruYbfccPy5oDp/edit?usp=sharing)
 
+[![pollard-jev: all-time PyPI downloads on Pepy](https://api.pepy.tech/personalized-badge/pollard-jev?period=TOTAL&left_text=PyPI%20downloads)](https://pepy.tech/projects/pollard-jev)
+
 ### epicormic
 
 v0.2.0
@@ -248,6 +270,8 @@ Statistical provider-drift monitoring for Pollard-governed AI systems, with repr
 
 [PyPI](https://pypi.org/project/epicormic/) [GitHub](https://github.com/jemsbhai/epicormic) [Technical details](https://github.com/jemsbhai/epicormic/blob/main/docs/limitations.md) [Applied AI Summit slides](https://docs.google.com/presentation/d/1A6ballogWGr02m26VCoruYbfccPy5oDp/edit?usp=sharing)
 
+[![epicormic: all-time PyPI downloads on Pepy](https://api.pepy.tech/personalized-badge/epicormic?period=TOTAL&left_text=PyPI%20downloads)](https://pepy.tech/projects/epicormic)
+
 ### MCP-Edge
 
 v0.2.0 · Edge · IoT
@@ -255,6 +279,8 @@ v0.2.0 · Edge · IoT
 A bridging gateway, MCP-Lite server, and four-tier taxonomy for extending the Model Context Protocol to constrained devices.
 
 [PyPI](https://pypi.org/project/mcp-edge/) [GitHub](https://github.com/jemsbhai/mcp-edge) [Paper](https://doi.org/10.1109/CLOUDSUMMIT68932.2026.00020)
+
+[![mcp-edge: all-time PyPI downloads on Pepy](https://api.pepy.tech/personalized-badge/mcp-edge?period=TOTAL&left_text=PyPI%20downloads)](https://pepy.tech/projects/mcp-edge)
 
 ### Securing MCP Workflows for Agentic AI
 
@@ -286,6 +312,8 @@ The Python reference implementation includes constrained opinion quantization, t
 
 [PyPI](https://pypi.org/project/cbor-ld-ex/) [GitHub](https://github.com/jemsbhai/cbor-ld-ex)
 
+[![cbor-ld-ex: all-time PyPI downloads on Pepy](https://api.pepy.tech/personalized-badge/cbor-ld-ex?period=TOTAL&left_text=PyPI%20downloads)](https://pepy.tech/projects/cbor-ld-ex)
+
 ### cborld-ex · Rust implementation
 
 v0.1.0 · no_std
@@ -310,6 +338,8 @@ CDXF provides universal binary interchange across JSON, YAML, XML, and TOML; its
 
 [CDXF](https://pypi.org/project/cdxf/) [CDXF code](https://github.com/jemsbhai/cdxf) [Accepted CDXF paper](https://muntasersyed.com/research.html#cdxf-paper) [UHC](https://pypi.org/project/uhc/) [UHC code](https://github.com/jemsbhai/uhc)
 
+[![cdxf: all-time PyPI downloads on Pepy](https://api.pepy.tech/personalized-badge/cdxf?period=TOTAL&left_text=cdxf%20PyPI%20downloads)](https://pepy.tech/projects/cdxf) [![uhc: all-time PyPI downloads on Pepy](https://api.pepy.tech/personalized-badge/uhc?period=TOTAL&left_text=uhc%20PyPI%20downloads)](https://pepy.tech/projects/uhc)
+
 07 / RESEARCH TOOLS
 
 ## Research toolkits
@@ -324,6 +354,8 @@ Python tools for harmonizing six GENIE BPC clinicogenomic cohorts, deriving line
 
 [PyPI](https://pypi.org/project/geniekit/) [GitHub](https://github.com/jemsbhai/geniekit) [Data provenance](https://github.com/jemsbhai/geniekit/blob/main/NOTICE.md)
 
+[![geniekit: all-time PyPI downloads on Pepy](https://api.pepy.tech/personalized-badge/geniekit?period=TOTAL&left_text=PyPI%20downloads)](https://pepy.tech/projects/geniekit)
+
 ### Explainiverse
 
 v0.15.2 · audited registry
@@ -331,6 +363,8 @@ v0.15.2 · audited registry
 A unified explainability framework with an audited registry of methods and capabilities.
 
 [PyPI](https://pypi.org/project/explainiverse/) [GitHub](https://github.com/jemsbhai/explainiverse) [Live explorer](https://explainiverse-explorer.lovable.app/)
+
+[![explainiverse: all-time PyPI downloads on Pepy](https://api.pepy.tech/personalized-badge/explainiverse?period=TOTAL&left_text=PyPI%20downloads)](https://pepy.tech/projects/explainiverse)
 
 ### Corpusgen
 
@@ -340,6 +374,8 @@ A language-agnostic generator and evaluator for speech corpora with maximal phon
 
 [PyPI](https://pypi.org/project/corpusgen/) [GitHub](https://github.com/jemsbhai/corpusgen) [Software version DOI](https://doi.org/10.5281/zenodo.21891821) [ISCA Archive](https://www.isca-archive.org/interspeech_2026/syed26_interspeech.html) [Paper PDF](https://www.isca-archive.org/interspeech_2026/syed26_interspeech.pdf) [Published paper](https://muntasersyed.com/research.html#corpusgen-interspeech) [CorpusKit demo](https://www.youtube.com/watch?v=m1guE38mbIo)
 
+[![corpusgen: all-time PyPI downloads on Pepy](https://api.pepy.tech/personalized-badge/corpusgen?period=TOTAL&left_text=PyPI%20downloads)](https://pepy.tech/projects/corpusgen)
+
 ### NEXUS + ArcMind
 
 0.0.1 · 0.2.0
@@ -347,6 +383,8 @@ A language-agnostic generator and evaluator for speech corpora with maximal phon
 Physics-grounded energy metrics paired with a causal, dual-rate sequence backbone for streaming sensor policies.
 
 [NEXUS](https://pypi.org/project/nexus-ml-metrics/) [ArcMind](https://pypi.org/project/arcmind/)
+
+[![nexus-ml-metrics: all-time PyPI downloads on Pepy](https://api.pepy.tech/personalized-badge/nexus-ml-metrics?period=TOTAL&left_text=nexus-ml-metrics%20PyPI%20downloads)](https://pepy.tech/projects/nexus-ml-metrics) [![arcmind: all-time PyPI downloads on Pepy](https://api.pepy.tech/personalized-badge/arcmind?period=TOTAL&left_text=arcmind%20PyPI%20downloads)](https://pepy.tech/projects/arcmind)
 
 ### TOML Signals
 
@@ -370,6 +408,8 @@ A hardware-aware agent that diagnoses and repairs incompatible Python machine-le
 
 [PyPI](https://pypi.org/project/compatibillabuddy/) [GitHub](https://github.com/jemsbhai/compatibillabuddy)
 
+[![compatibillabuddy: all-time PyPI downloads on Pepy](https://api.pepy.tech/personalized-badge/compatibillabuddy?period=TOTAL&left_text=PyPI%20downloads)](https://pepy.tech/projects/compatibillabuddy)
+
 ### MultispecQR
 
 v0.4.1 · IEEE ICMLA 2026
@@ -377,6 +417,8 @@ v0.4.1 · IEEE ICMLA 2026
 RGB channel multiplexing for three independent QR payloads, with neural-assisted decoding and a palette mode supporting up to nine layers. Its paper is published in the IEEE ICMLA 2026 proceedings.
 
 [Open Studio](https://multispecqr-studio.vercel.app/) [PyPI](https://pypi.org/project/multispecqr/) [GitHub](https://github.com/jemsbhai/multispecqr) [Published paper](https://doi.org/10.1109/ICMLA69890.2026.00221) [ICMLA slides](https://docs.google.com/presentation/d/1LwrP67_kbdc-FbjcnuCFlhDdBX7yY5Kr/edit?usp=sharing)
+
+[![multispecqr: all-time PyPI downloads on Pepy](https://api.pepy.tech/personalized-badge/multispecqr?period=TOTAL&left_text=PyPI%20downloads)](https://pepy.tech/projects/multispecqr)
 
 ### MultiSpecQR models & datasets
 
@@ -393,6 +435,8 @@ v0.2.0
 Neural private-payload embedding in standard-decodable QR codes, with a bundled model, error correction, and interleaved bit placement. Decode images created with 0.1.0 using `--placement native`. The robust operating point has a visible color tint.
 
 [Open Studio](https://stegaqr-studio.vercel.app/) [PyPI](https://pypi.org/project/stegaQR/) [GitHub](https://github.com/jemsbhai/stegaQR) [Paper](https://muntasersyed.com/research.html#stegaqr-ictai) [ICTAI slides](https://docs.google.com/presentation/d/1H5sl9ycs7kndZJUwMABVxFdzbmrtMzXP/edit?usp=sharing)
+
+[![stegaqr: all-time PyPI downloads on Pepy](https://api.pepy.tech/personalized-badge/stegaqr?period=TOTAL&left_text=PyPI%20downloads)](https://pepy.tech/projects/stegaqr)
 
 Live materials
 
