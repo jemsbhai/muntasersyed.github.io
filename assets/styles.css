@@ -898,6 +898,26 @@ button {
   gap: 0.4rem;
 }
 
+.package-downloads {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem 0.6rem;
+  margin-top: 0.65rem;
+}
+
+.package-downloads a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 1.75rem;
+  max-width: 100%;
+}
+
+.package-downloads img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
 .install-line {
   margin-top: 1rem;
   display: flex;
