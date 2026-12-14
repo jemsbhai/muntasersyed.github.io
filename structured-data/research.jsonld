@@ -21,7 +21,7 @@
       "url": "https://muntasersyed.com/research.html",
       "name": "Research and Publications | Muntaser Syed",
       "description": "Papers and preprints by Muntaser Syed on trustworthy AI, agent systems, privacy, edge intelligence, and efficient computing, with code and presentations.",
-      "dateModified": "2026-11-28",
+      "dateModified": "2026-12-14",
       "isPartOf": {
         "@id": "https://muntasersyed.com/#website"
       },
@@ -2246,7 +2246,7 @@
               }
             ],
             "url": "https://muntasersyed.com/research.html#cdxf-paper",
-            "creativeWorkStatus": "Accepted paper · IEEE ComComAp 2026",
+            "creativeWorkStatus": "Accepted and presented · IEEE ComComAp 2026",
             "genre": "Conference paper",
             "description": "Presents a universal binary interchange format that preserves metadata across JSON, YAML, XML, and TOML in AI data pipelines.",
             "isPartOf": {
@@ -2257,7 +2257,7 @@
               "@type": "WebPage",
               "name": "Conference",
               "url": "https://comcomap.net/2026/",
-              "description": "IEEE ComComAp 2026 · Paper · December 14–17, 2026 · Paphos, Cyprus / hybrid conference"
+              "description": "IEEE ComComAp 2026 · Presented December 14, 2026 · Presenter: Muntaser Syed"
             }
           }
         },
