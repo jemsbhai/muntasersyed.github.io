@@ -33,7 +33,7 @@ proceedings, October 2026, pp. 589–596, DOI 10.1109/CloudCom71355.2026.00083.
 Both IEEE GHTC 2026 papers were added to IEEE Xplore on November 27, 2026,
 with publisher and DOI links in the Research catalog.
 
-The site includes 36 selected project artifacts, 56 speaking engagements and
+The site includes 36 selected project artifacts, 57 speaking engagements and
 presentation entries, seven selected recordings, and 48 media coverage entries.
 Media also includes a separate Selected writing section.
 New project entries include qfourierrope and Quantum Optimisation Circuit

@@ -86,20 +86,6 @@ Presented by Muntaser Syed for IEEE CloudCom 2026 · Uploaded Oct 16, 2026
 
 [Watch presentation ↗](https://www.youtube.com/watch?v=7BM5ym9Hp4A) [Slides](https://docs.google.com/presentation/d/1ghms7xBHB-rclfHfJRDMLhNtGDuqV4H5/edit?usp=sharing) [Paper](https://muntasersyed.com/research.html#container-energy-cloudcom) [Code](https://github.com/jemsbhai/TOMLCloud)
 
-Upcoming / December 2026
-
-## Upcoming talks and presentations.
-
-Talks and research presentations on the calendar.
-
-DEC 10 · ORLANDO
-
-### The QR Code Is Hiding Something
-
-I’m speaking at Orlando Devs’ Ignite the Holidays 2026 at Zymarium Meadery. The evening program starts at 7:00 p.m. Eastern.
-
-[Slides (PDF)](https://drive.google.com/file/d/10fgwA5qlGKqaxcGQIUGsvT5EKCSPzgNo/view) [Live demo](https://qr-layers.vercel.app/) [Try the QR inspector](https://comboqr-sigma.vercel.app/) [Organizer event](https://www.eventbrite.com/e/ignite-the-holidays-2026-tickets-2004552256761)
-
 Recent session · October 15
 
 ## From drift alert to drift refusal: fail-closed containment of provider change in governed AI systems
@@ -147,6 +133,14 @@ Dec 14 2026
 I presented this paper, coauthored with Marius Silaghi and Akram Alghanmi, at IEEE ComComAp 2026 . It shows how a binary interchange format can preserve metadata across JSON, YAML, XML, and TOML in AI data pipelines.
 
 [Slides (PDF)](https://drive.google.com/file/d/1SNQEEu7m_CZDaOd1kv5gvaIFYxIcCI_k/view) [Conference program](https://api-conferences.sparcly.ai/api/core/v1/public/technical-program/70/embed) [Research entry](https://muntasersyed.com/research.html#cdxf-paper)
+
+Dec 10 2026
+
+### The QR Code Is Hiding Something
+
+I gave this talk at Orlando Devs' Ignite the Holidays 2026  at Zymarium Meadery in Orlando. I showed how MultiSpecQR and StegaQR carry more than one message in a single QR code.
+
+[Slides (PDF)](https://drive.google.com/file/d/10fgwA5qlGKqaxcGQIUGsvT5EKCSPzgNo/view) [Live demo](https://qr-layers.vercel.app/) [Try the QR inspector](https://comboqr-sigma.vercel.app/) [Organizer event](https://www.eventbrite.com/e/ignite-the-holidays-2026-tickets-2004552256761)
 
 Dec 5 2026
 
