@@ -1,6 +1,6 @@
 Source: [https://muntasersyed.com/research.html](https://muntasersyed.com/research.html)
 
-Updated: 2026-11-28
+Updated: 2026-12-14
 
 Research  / Publications
 
@@ -130,15 +130,15 @@ Grounds machine-learning data exchange in Subjective Logic to represent and prop
 
 #### CDXF: A Universal Binary Interchange Format for Lossless Metadata Preservation in AI Data Pipelines
 
-Accepted paper · IEEE ComComAp 2026
+Accepted and presented · IEEE ComComAp 2026
 
 Muntaser Syed ; Marius Silaghi; Akram Alghanmi
 
-IEEE ComComAp 2026 · Paper · December 14–17, 2026 · Paphos, Cyprus / hybrid conference
+IEEE ComComAp 2026 · Presented December 14, 2026 · Presenter: Muntaser Syed
 
 Presents a universal binary interchange format that preserves metadata across JSON, YAML, XML, and TOML in AI data pipelines.
 
-[Conference](https://comcomap.net/2026/) [Code](https://github.com/jemsbhai/cdxf) [PyPI](https://pypi.org/project/cdxf/)
+[Slides (PDF)](https://drive.google.com/file/d/1SNQEEu7m_CZDaOd1kv5gvaIFYxIcCI_k/view) [Presentation](https://muntasersyed.com/speaking.html#cdxf-comcomap-2026) [Conference](https://comcomap.net/2026/) [Code](https://github.com/jemsbhai/cdxf) [PyPI](https://pypi.org/project/cdxf/)
 
 #### CryptEpi: Privacy-Preserving Epistasis Detection via GPU-Accelerated Homomorphic Encryption
 

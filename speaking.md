@@ -1,6 +1,6 @@
 Source: [https://muntasersyed.com/speaking.html](https://muntasersyed.com/speaking.html)
 
-Updated: 2026-12-09
+Updated: 2026-12-14
 
 Speaking  / Talks · workshops · lectures
 
@@ -100,14 +100,6 @@ I’m speaking at Orlando Devs’ Ignite the Holidays 2026 at Zymarium Meadery. 
 
 [Slides (PDF)](https://drive.google.com/file/d/10fgwA5qlGKqaxcGQIUGsvT5EKCSPzgNo/view) [Live demo](https://qr-layers.vercel.app/) [Try the QR inspector](https://comboqr-sigma.vercel.app/) [Organizer event](https://www.eventbrite.com/e/ignite-the-holidays-2026-tickets-2004552256761)
 
-DEC 14 · ONLINE
-
-### CDXF: A Universal Binary Interchange Format for Lossless Metadata Preservation in AI Data Pipelines
-
-I’m presenting this paper, coauthored with Marius Silaghi and Akram Alghanmi, at IEEE ComComAp 2026. TS-2 (Online 2) runs 2:00–3:30 a.m. Eastern (9:00–10:30 a.m. in Paphos).
-
-[Conference program](https://api-conferences.sparcly.ai/api/core/v1/public/technical-program/70/embed) [Research entry](https://muntasersyed.com/research.html#cdxf-paper)
-
 Recent session · October 15
 
 ## From drift alert to drift refusal: fail-closed containment of provider change in governed AI systems
@@ -147,6 +139,14 @@ Delivered during the December 18 –19, 2024   conference, exploring safety and 
 ## Conference talks and workshops.
 
 Conference talks, workshops, and research presentations.
+
+Dec 14 2026
+
+### CDXF: A Universal Binary Interchange Format for Lossless Metadata Preservation in AI Data Pipelines
+
+I presented this paper, coauthored with Marius Silaghi and Akram Alghanmi, at IEEE ComComAp 2026 . It shows how a binary interchange format can preserve metadata across JSON, YAML, XML, and TOML in AI data pipelines.
+
+[Slides (PDF)](https://drive.google.com/file/d/1SNQEEu7m_CZDaOd1kv5gvaIFYxIcCI_k/view) [Conference program](https://api-conferences.sparcly.ai/api/core/v1/public/technical-program/70/embed) [Research entry](https://muntasersyed.com/research.html#cdxf-paper)
 
 Dec 5 2026
 

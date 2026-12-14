@@ -1,6 +1,6 @@
 Source: [https://muntasersyed.com/](https://muntasersyed.com/)
 
-Updated: 2026-12-09
+Updated: 2026-12-14
 
 Research dossier  / Melbourne, Florida
 
@@ -36,14 +36,6 @@ An Ignite the Holidays talk and live demo on how MultiSpecQR and StegaQR carry m
 
 [Talk details](https://muntasersyed.com/speaking.html#ignite-the-holidays-2026) [Slides (PDF)](https://drive.google.com/file/d/10fgwA5qlGKqaxcGQIUGsvT5EKCSPzgNo/view)
 
-DEC 14 · IEEE COMCOMAP
-
-### CDXF: Lossless Metadata in AI Data Pipelines
-
-I present CDXF in the online ComComAp technical session, 2:00–3:30 a.m. Eastern.
-
-[Presentation details](https://muntasersyed.com/speaking.html#cdxf-comcomap-2026) [Research entry](https://muntasersyed.com/research.html#cdxf-paper)
-
 CALL FOR PAPERS · FLAIRS-40
 
 ### Embodied AI, robotics, and IoT
@@ -55,6 +47,14 @@ I’m co-chairing the special track at FLAIRS-40, May 24–27, 2027. Register ab
 Latest / December 2026
 
 ## Recent work and recognition.
+
+DEC 14 · IEEE COMCOMAP
+
+### CDXF: Lossless Metadata in AI Data Pipelines
+
+I presented CDXF, our binary format for preserving metadata as data moves between tools, at IEEE ComComAp 2026.
+
+[Presentation details](https://muntasersyed.com/speaking.html#cdxf-comcomap-2026) [Slides (PDF)](https://drive.google.com/file/d/1SNQEEu7m_CZDaOd1kv5gvaIFYxIcCI_k/view) [Research entry](https://muntasersyed.com/research.html#cdxf-paper)
 
 DEC 5 · DEVFEST MIAMI
 
