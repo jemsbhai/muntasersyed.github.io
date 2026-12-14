@@ -26,15 +26,7 @@ Coming up
 
 ## On the calendar.
 
-Upcoming talks, paper presentations, and a call for papers.
-
-DEC 10 · ORLANDO DEVS
-
-### The QR Code Is Hiding Something
-
-An Ignite the Holidays talk and live demo on how MultiSpecQR and StegaQR carry more than one message in a single QR code.
-
-[Talk details](https://muntasersyed.com/speaking.html#ignite-the-holidays-2026) [Slides (PDF)](https://drive.google.com/file/d/10fgwA5qlGKqaxcGQIUGsvT5EKCSPzgNo/view)
+Open calls and upcoming events.
 
 CALL FOR PAPERS · FLAIRS-40
 
@@ -55,6 +47,14 @@ DEC 14 · IEEE COMCOMAP
 I presented CDXF, our binary format for preserving metadata as data moves between tools, at IEEE ComComAp 2026.
 
 [Presentation details](https://muntasersyed.com/speaking.html#cdxf-comcomap-2026) [Slides (PDF)](https://drive.google.com/file/d/1SNQEEu7m_CZDaOd1kv5gvaIFYxIcCI_k/view) [Research entry](https://muntasersyed.com/research.html#cdxf-paper)
+
+DEC 10 · ORLANDO DEVS
+
+### The QR Code Is Hiding Something
+
+I spoke at Orlando Devs' Ignite the Holidays 2026 and showed how MultiSpecQR and StegaQR can carry more than one message in a single QR code.
+
+[Talk details](https://muntasersyed.com/speaking.html#ignite-the-holidays-2026) [Slides (PDF)](https://drive.google.com/file/d/10fgwA5qlGKqaxcGQIUGsvT5EKCSPzgNo/view)
 
 DEC 5 · DEVFEST MIAMI
 
