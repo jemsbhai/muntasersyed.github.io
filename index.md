@@ -28,6 +28,14 @@ Coming up
 
 Open calls and upcoming events.
 
+APR 17, 2027 · ORLANDO CODE CAMP
+
+### MCP at the Edge
+
+I’ll speak at Orlando Code Camp 2027 at Seminole State College in Sanford, Florida, about extending the Model Context Protocol to constrained IoT devices.
+
+[Talk details](https://muntasersyed.com/speaking.html#mcp-edge-orlando-code-camp-2027) [Conference](https://www.orlandocodecamp.com/)
+
 CALL FOR PAPERS · FLAIRS-40
 
 ### Embodied AI, robotics, and IoT
