@@ -8,7 +8,19 @@ Speaking  / Talks · workshops · lectures
 
 I speak and teach about trustworthy AI, agent security, Model Context Protocol systems, semantic data, energy-efficient machine learning, and human-centered AI-assisted development.
 
-Talk resources.  Explore conference programs, presentation videos, slides, notebooks, and hands-on teaching materials. Updated December 9, 2026 .
+Talk resources.  Explore conference programs, presentation videos, slides, notebooks, and hands-on teaching materials. Updated December 14, 2026 .
+
+Coming up
+
+## Upcoming talks.
+
+APR 17, 2027  · ORLANDO CODE CAMP
+
+### MCP at the Edge: Extending the Model Context Protocol to Constrained IoT Devices
+
+Confirmed talk at Orlando Code Camp 2027, Seminole State College, Sanford, Florida. I’ll show how MCP can reach constrained devices through gateways and connect their capabilities to full MCP clients.
+
+[Official conference](https://www.orlandocodecamp.com/) [MCP-Edge code](https://github.com/jemsbhai/mcp-edge)
 
 Watch / Research & software
 
