@@ -316,7 +316,7 @@ Public profiles
 
 These links cover publications, packages, code, professional history, talks, and hackathon archives.
 
-[LinkedIn](https://www.linkedin.com/in/muntasersyed)  [GitHub](https://github.com/jemsbhai)  [Scholar](https://scholar.google.com/citations?user=4RK-PocAAAAJ)  [PyPI](https://pypi.org/user/jemsbhai/)  [Hugging Face](https://huggingface.co/Jemsbhai)  [Devpost 1](https://devpost.com/jemsbhai)  [Devpost 2](https://devpost.com/msyed2011)  [ORCID](https://orcid.org/0000-0002-4777-6469)  [ResearchGate](https://www.researchgate.net/profile/Muntaser-Syed)  [npm](https://www.npmjs.com/~jemsbhai)  [crates.io](https://crates.io/users/jemsbhai)  [Sessionize](https://sessionize.com/muntaser-syed/)  [MLH Top 50](https://top.mlh.com/2020/profiles/muntaser-syed)  [Email](mailto:muntaser@ieee.org)
+[LinkedIn](https://www.linkedin.com/in/muntasersyed)  [GitHub](https://github.com/jemsbhai)  [Scholar](https://scholar.google.com/citations?user=4RK-PocAAAAJ)  [PyPI](https://pypi.org/user/jemsbhai/)  [Hugging Face](https://huggingface.co/Jemsbhai)  [Devpost 1](https://devpost.com/jemsbhai)  [Devpost 2](https://devpost.com/msyed2011)  [ORCID](https://orcid.org/0000-0002-4777-6469)  [DBLP](https://dblp.org/pid/359/2347)  [Wikidata](https://www.wikidata.org/wiki/Q142884042)  [IEEE Xplore](https://ieeexplore.ieee.org/author/824375339467098)  [ResearchGate](https://www.researchgate.net/profile/Muntaser-Syed)  [npm](https://www.npmjs.com/~jemsbhai)  [crates.io](https://crates.io/users/jemsbhai)  [Sessionize](https://sessionize.com/muntaser-syed/)  [MLH Top 50](https://top.mlh.com/2020/profiles/muntaser-syed)  [Email](mailto:muntaser@ieee.org)
 
 Press and interviews
 

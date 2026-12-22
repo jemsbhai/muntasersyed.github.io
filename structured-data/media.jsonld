@@ -5,7 +5,26 @@
       "@type": "Person",
       "@id": "https://muntasersyed.com/#person",
       "name": "Muntaser Syed",
-      "url": "https://muntasersyed.com/"
+      "url": "https://muntasersyed.com/",
+      "alternateName": "Muntaser Mansur Syed",
+      "sameAs": [
+        "https://www.linkedin.com/in/muntasersyed",
+        "https://github.com/jemsbhai",
+        "https://huggingface.co/Jemsbhai",
+        "https://scholar.google.com/citations?user=4RK-PocAAAAJ",
+        "https://orcid.org/0000-0002-4777-6469",
+        "https://ieeexplore.ieee.org/author/824375339467098",
+        "https://www.researchgate.net/profile/Muntaser-Syed",
+        "https://pypi.org/user/jemsbhai/",
+        "https://www.npmjs.com/~jemsbhai",
+        "https://crates.io/users/jemsbhai",
+        "https://devpost.com/jemsbhai",
+        "https://devpost.com/msyed2011",
+        "https://sessionize.com/muntaser-syed/",
+        "https://top.mlh.com/2020/profiles/muntaser-syed",
+        "https://dblp.org/pid/359/2347",
+        "https://www.wikidata.org/wiki/Q142884042"
+      ]
     },
     {
       "@type": "CollectionPage",
