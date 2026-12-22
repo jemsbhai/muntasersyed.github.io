@@ -1,6 +1,6 @@
 Source: [https://muntasersyed.com/research.html](https://muntasersyed.com/research.html)
 
-Updated: 2026-12-14
+Updated: 2026-12-22
 
 Research  / Publications
 
@@ -8,11 +8,11 @@ Research  / Publications
 
 My published and accepted papers, preprints, conference presentations, and open-source research.
 
-Research sources.  Explore papers, preprints, and conference materials through the linked publishers, repositories, and official programs. Reviewed November 14, 2026 .
+Research sources.  Explore papers, preprints, and conference materials through the linked publishers, repositories, and official programs. [IEEE Xplore author profile](https://ieeexplore.ieee.org/author/824375339467098) . Reviewed November 14, 2026 .
 
-26 Published works
+30 Published works
 
-19 Accepted / forthcoming
+15 Accepted / forthcoming
 
 6 Preprints
 
@@ -202,19 +202,19 @@ Studies transistor-level energy attribution for machine-learning workloads runni
 
 #### Pollard: Governed Semantic Execution Trees for Framework-Independent AI Agent Control and Replay
 
-Accepted paper · IEEE ICTAI 2026
+Published paper · IEEE ICTAI 2026
 
-Muntaser Syed ; Marius Silaghi
+Muntaser Syed ; Marius C. Silaghi
 
 IEEE ICTAI 2026 · Paper · Preprint: arXiv:2610.16145 · October 12, 2026 · Presented November 3, 10:10 a.m. Eastern, Session 21C, Royal Palm 3; Presenter: Muntaser Syed.
 
 Presents governed semantic execution trees for controlling and replaying AI agent work across frameworks.
 
-[Software overview](https://muntasersyed.com/pollard.html) [Presentation](https://muntasersyed.com/speaking.html#pollard-ictai-2026) [Conference](https://ictai.computer.org/2026/) [arXiv](https://arxiv.org/abs/2610.16145) [Code](https://github.com/jemsbhai/pollard) [Slides](https://docs.google.com/presentation/d/1e604yMBf24acaQI1UIJw_0B_Fq7zc_IuAh1ELziU-94/edit?usp=sharing) [Slides PDF](https://docs.google.com/presentation/d/1e604yMBf24acaQI1UIJw_0B_Fq7zc_IuAh1ELziU-94/export/pdf)
+[IEEE Xplore](https://ieeexplore.ieee.org/document/11828557/) [Software overview](https://muntasersyed.com/pollard.html) [Presentation](https://muntasersyed.com/speaking.html#pollard-ictai-2026) [Conference](https://ictai.computer.org/2026/) [arXiv](https://arxiv.org/abs/2610.16145) [Code](https://github.com/jemsbhai/pollard) [Slides](https://docs.google.com/presentation/d/1e604yMBf24acaQI1UIJw_0B_Fq7zc_IuAh1ELziU-94/edit?usp=sharing) [Slides PDF](https://docs.google.com/presentation/d/1e604yMBf24acaQI1UIJw_0B_Fq7zc_IuAh1ELziU-94/export/pdf)
 
 #### Hashrope: A Persistent Data Structure for Mechanisms of LLM Context Management
 
-Accepted paper · IEEE ICTAI 2026
+Published paper · IEEE ICTAI 2026
 
 Muntaser Syed ; Ameerah Alsulami; Marius Silaghi
 
@@ -222,11 +222,11 @@ IEEE ICTAI 2026 · Paper · Preprint: arXiv:2610.16144 · October 12, 2026 · Pr
 
 Introduces a persistent data structure for managing large-language-model context.
 
-[Software overview](https://muntasersyed.com/hashrope.html) [Presentation](https://muntasersyed.com/speaking.html#hashrope-ictai-2026) [Conference](https://ictai.computer.org/2026/) [arXiv](https://arxiv.org/abs/2610.16144) [Library](https://github.com/jemsbhai/hashrope) [Experiments](https://github.com/jemsbhai/hashrope-paper) [Interactive demo](https://hashrope.lovable.app/) [Slides](https://docs.google.com/presentation/d/11_hXF6CMn1XsgLwPHNToE_GW6xnUA1KB/edit?usp=sharing)
+[IEEE Xplore](https://ieeexplore.ieee.org/document/11828382/) [Software overview](https://muntasersyed.com/hashrope.html) [Presentation](https://muntasersyed.com/speaking.html#hashrope-ictai-2026) [Conference](https://ictai.computer.org/2026/) [arXiv](https://arxiv.org/abs/2610.16144) [Library](https://github.com/jemsbhai/hashrope) [Experiments](https://github.com/jemsbhai/hashrope-paper) [Interactive demo](https://hashrope.lovable.app/) [Slides](https://docs.google.com/presentation/d/11_hXF6CMn1XsgLwPHNToE_GW6xnUA1KB/edit?usp=sharing)
 
 #### StegaQR: Learned Private Data Embedding in Standard-Decodable QR Codes
 
-Accepted paper · IEEE ICTAI 2026
+Published paper · IEEE ICTAI 2026
 
 Muntaser Syed ; Marius Silaghi; Mohammed Alghamdi
 
@@ -234,19 +234,19 @@ IEEE ICTAI 2026 · Paper · Presented November 3, 1:45 p.m. Eastern, Session 23A
 
 Explores learned private-data embedding in QR codes that remain decodable by standard readers.
 
-[Open Studio](https://stegaqr-studio.vercel.app/) [Presentation](https://muntasersyed.com/speaking.html#stegaqr-ictai-2026) [Conference](https://ictai.computer.org/2026/) [Manuscript](https://github.com/jemsbhai/stegaQR/blob/main/paper/main.pdf) [Code](https://github.com/jemsbhai/stegaQR) [Slides](https://docs.google.com/presentation/d/1H5sl9ycs7kndZJUwMABVxFdzbmrtMzXP/edit?usp=sharing)
+[IEEE Xplore](https://ieeexplore.ieee.org/document/11828380/) [Open Studio](https://stegaqr-studio.vercel.app/) [Presentation](https://muntasersyed.com/speaking.html#stegaqr-ictai-2026) [Conference](https://ictai.computer.org/2026/) [Manuscript](https://github.com/jemsbhai/stegaQR/blob/main/paper/main.pdf) [Code](https://github.com/jemsbhai/stegaQR) [Slides](https://docs.google.com/presentation/d/1H5sl9ycs7kndZJUwMABVxFdzbmrtMzXP/edit?usp=sharing)
 
 #### Exact Privacy-Preserving Similarity Search via Two-Server Additive Secret Sharing
 
-Accepted paper · IEEE ICTAI 2026
+Published paper · IEEE ICTAI 2026
 
-Muntaser Syed ; Ameera Alsulami; Marius Silaghi
+Muntaser Syed ; Ameerah Alsulami; Marius Silaghi
 
 IEEE ICTAI 2026 · Paper · Presented November 3, 4:30 p.m. Eastern, Session 24C, Royal Palm 3; Presenter: Muntaser Syed.
 
 Examines two-server additive secret sharing for privacy-preserving similarity search.
 
-[Presentation](https://muntasersyed.com/speaking.html#private-similarity-ictai-2026) [Conference](https://ictai.computer.org/2026/) [Slides](https://docs.google.com/presentation/d/1nTrWj23F4hEgQFL0PHWERbULjJ3cAP1P/edit?usp=sharing) [Code](https://github.com/jemsbhai/herpb)
+[IEEE Xplore](https://ieeexplore.ieee.org/document/11828626/) [Presentation](https://muntasersyed.com/speaking.html#private-similarity-ictai-2026) [Conference](https://ictai.computer.org/2026/) [Slides](https://docs.google.com/presentation/d/1nTrWj23F4hEgQFL0PHWERbULjJ3cAP1P/edit?usp=sharing) [Code](https://github.com/jemsbhai/herpb)
 
 #### CBOR-LD-Ex: Compact Linked Data with Reasoning Metadata for Constrained IoT Networks
 

@@ -1,6 +1,6 @@
 Source: [https://muntasersyed.com/pollard.html](https://muntasersyed.com/pollard.html)
 
-Updated: 2026-11-13
+Updated: 2026-12-22
 
 [Software](https://muntasersyed.com/software.html)  / Pollard
 
@@ -110,13 +110,13 @@ Research and materials
 
 The paper connects agent control, audit records, and replay across frameworks.
 
-IEEE ICTAI 2026 · ACCEPTED PAPER
+IEEE ICTAI 2026 · PUBLISHED PAPER
 
 ### Pollard: Governed Semantic Execution Trees for Framework-Independent AI Agent Control and Replay
 
-Muntaser Syed and Marius Silaghi. Presented November 3, 2026 at IEEE ICTAI in Boca Raton. Preprint: arXiv:2610.16145.
+Muntaser Syed and Marius C. Silaghi. Presented November 3, 2026 at IEEE ICTAI in Boca Raton. Preprint: arXiv:2610.16145.
 
-[Paper details](https://muntasersyed.com/research.html#pollard-ictai) [Read preprint](https://arxiv.org/abs/2610.16145) [Presentation slides](https://docs.google.com/presentation/d/1e604yMBf24acaQI1UIJw_0B_Fq7zc_IuAh1ELziU-94/edit?usp=sharing) [Slides as PDF](https://docs.google.com/presentation/d/1e604yMBf24acaQI1UIJw_0B_Fq7zc_IuAh1ELziU-94/export/pdf)
+[IEEE Xplore](https://ieeexplore.ieee.org/document/11828557/) [Paper details](https://muntasersyed.com/research.html#pollard-ictai) [Read preprint](https://arxiv.org/abs/2610.16145) [Presentation slides](https://docs.google.com/presentation/d/1e604yMBf24acaQI1UIJw_0B_Fq7zc_IuAh1ELziU-94/edit?usp=sharing) [Slides as PDF](https://docs.google.com/presentation/d/1e604yMBf24acaQI1UIJw_0B_Fq7zc_IuAh1ELziU-94/export/pdf)
 
 WORKING EXAMPLES
 

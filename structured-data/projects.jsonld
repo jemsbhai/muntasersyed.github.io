@@ -20,7 +20,7 @@
       "@id": "https://muntasersyed.com/projects.html#webpage",
       "url": "https://muntasersyed.com/projects.html",
       "name": "Projects and Innovation | Muntaser Syed",
-      "dateModified": "2026-11-19",
+      "dateModified": "2026-12-22",
       "description": "Research repositories, current builds, hackathon portfolios, and applied AI projects by Muntaser Syed.",
       "isPartOf": {
         "@id": "https://muntasersyed.com/#website"
@@ -113,7 +113,7 @@
           "item": {
             "@type": "SoftwareSourceCode",
             "name": "Hashrope paper experiments",
-            "description": "Public manuscript and experiment workspace for the accepted IEEE ICTAI 2026 paper, Hashrope: A Persistent Data Structure for Mechanisms of LLM Context Management.",
+            "description": "Public manuscript and experiment workspace for the published IEEE ICTAI 2026 paper, Hashrope: A Persistent Data Structure for Mechanisms of LLM Context Management.",
             "creator": {
               "@id": "https://muntasersyed.com/#person"
             },

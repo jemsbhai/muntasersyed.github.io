@@ -11,6 +11,7 @@
         "https://huggingface.co/Jemsbhai",
         "https://scholar.google.com/citations?user=4RK-PocAAAAJ",
         "https://orcid.org/0000-0002-4777-6469",
+        "https://ieeexplore.ieee.org/author/824375339467098",
         "https://github.com/jemsbhai",
         "https://www.researchgate.net/profile/Muntaser-Syed"
       ]
@@ -21,7 +22,7 @@
       "url": "https://muntasersyed.com/research.html",
       "name": "Research and Publications | Muntaser Syed",
       "description": "Papers and preprints by Muntaser Syed on trustworthy AI, agent systems, privacy, edge intelligence, and efficient computing, with code and presentations.",
-      "dateModified": "2026-12-14",
+      "dateModified": "2026-12-22",
       "isPartOf": {
         "@id": "https://muntasersyed.com/#website"
       },
@@ -1280,18 +1281,24 @@
               },
               {
                 "@type": "Person",
-                "name": "Marius Silaghi"
+                "name": "Marius C. Silaghi"
               }
             ],
             "url": "https://muntasersyed.com/research.html#pollard-ictai",
-            "creativeWorkStatus": "Accepted paper for IEEE ICTAI 2026",
+            "creativeWorkStatus": "Published in IEEE ICTAI 2026 proceedings",
+            "datePublished": "2026",
+            "identifier": {
+              "@type": "PropertyValue",
+              "propertyID": "IEEE Xplore",
+              "value": "11828557"
+            },
             "genre": "Paper",
             "description": "Presents governed semantic execution trees for controlling and replaying AI agent work across frameworks. Presented November 3, 10:10 a.m. Eastern, Session 21C, Royal Palm 3; Presenter: Muntaser Syed.",
             "isPartOf": {
               "@type": "CreativeWork",
               "name": "IEEE ICTAI 2026"
             },
-            "sameAs": "https://arxiv.org/abs/2610.16145",
+            "sameAs": "https://ieeexplore.ieee.org/document/11828557/",
             "workExample": {
               "@type": "ScholarlyArticle",
               "name": "Pollard preprint",
@@ -1343,7 +1350,13 @@
               }
             ],
             "url": "https://muntasersyed.com/research.html#hashrope-ictai",
-            "creativeWorkStatus": "Accepted paper for IEEE ICTAI 2026",
+            "creativeWorkStatus": "Published in IEEE ICTAI 2026 proceedings",
+            "datePublished": "2026",
+            "identifier": {
+              "@type": "PropertyValue",
+              "propertyID": "IEEE Xplore",
+              "value": "11828382"
+            },
             "genre": "Paper",
             "description": "Introduces a persistent data structure for managing large-language-model context. Presented November 2, 11:30 a.m. Eastern, Session 12A, Royal Palm 1; Presenter: Muntaser Syed.",
             "subjectOf": [
@@ -1372,7 +1385,7 @@
               "@type": "CreativeWork",
               "name": "IEEE ICTAI 2026"
             },
-            "sameAs": "https://arxiv.org/abs/2610.16144",
+            "sameAs": "https://ieeexplore.ieee.org/document/11828382/",
             "workExample": {
               "@type": "ScholarlyArticle",
               "name": "Hashrope preprint",
@@ -1407,7 +1420,14 @@
               }
             ],
             "url": "https://muntasersyed.com/research.html#stegaqr-ictai",
-            "creativeWorkStatus": "Accepted paper for IEEE ICTAI 2026",
+            "creativeWorkStatus": "Published in IEEE ICTAI 2026 proceedings",
+            "datePublished": "2026",
+            "identifier": {
+              "@type": "PropertyValue",
+              "propertyID": "IEEE Xplore",
+              "value": "11828380"
+            },
+            "sameAs": "https://ieeexplore.ieee.org/document/11828380/",
             "genre": "Paper",
             "description": "Explores learned private-data embedding in QR codes that remain decodable by standard readers. Presented November 3, 1:45 p.m. Eastern, Session 23A, Royal Palm 1; Presenter: Muntaser Syed.",
             "isPartOf": {
@@ -1451,7 +1471,7 @@
               },
               {
                 "@type": "Person",
-                "name": "Ameera Alsulami"
+                "name": "Ameerah Alsulami"
               },
               {
                 "@type": "Person",
@@ -1459,7 +1479,14 @@
               }
             ],
             "url": "https://muntasersyed.com/research.html#private-similarity-ictai",
-            "creativeWorkStatus": "Accepted paper for IEEE ICTAI 2026",
+            "creativeWorkStatus": "Published in IEEE ICTAI 2026 proceedings",
+            "datePublished": "2026",
+            "identifier": {
+              "@type": "PropertyValue",
+              "propertyID": "IEEE Xplore",
+              "value": "11828626"
+            },
+            "sameAs": "https://ieeexplore.ieee.org/document/11828626/",
             "genre": "Paper",
             "description": "Examines two-server additive secret sharing for privacy-preserving similarity search. Presented November 3, 4:30 p.m. Eastern, Session 24C, Royal Palm 3; Presenter: Muntaser Syed.",
             "isPartOf": {

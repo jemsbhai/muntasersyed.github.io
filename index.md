@@ -1,6 +1,6 @@
 Source: [https://muntasersyed.com/](https://muntasersyed.com/)
 
-Updated: 2026-12-14
+Updated: 2026-12-22
 
 Research dossier  / Melbourne, Florida
 
@@ -238,25 +238,25 @@ Recent publications and preprints, with links to papers, code, and presentation 
 
 2026
 
-Preprint · Oct 12
+Published · IEEE ICTAI
 
-### [Pollard: Governed Semantic Execution Trees for Framework-Independent AI Agent Control and Replay](https://arxiv.org/abs/2610.16145)
+### [Pollard: Governed Semantic Execution Trees for Framework-Independent AI Agent Control and Replay](https://ieeexplore.ieee.org/document/11828557/)
 
-Governed execution and replay for AI agents across frameworks. Accepted at IEEE ICTAI 2026; the manuscript is now available on arXiv.
+Governed execution and replay for AI agents across frameworks. Published in IEEE ICTAI 2026; the earlier manuscript is available on arXiv.
 
-[arXiv](https://arxiv.org/abs/2610.16145) [Code](https://github.com/jemsbhai/pollard)
+[IEEE Xplore](https://ieeexplore.ieee.org/document/11828557/) [arXiv](https://arxiv.org/abs/2610.16145) [Code](https://github.com/jemsbhai/pollard)
 
 02
 
 2026
 
-Preprint · Oct 12
+Published · IEEE ICTAI
 
-### [Hashrope: A Persistent Data Structure for Mechanisms of LLM Context Management](https://arxiv.org/abs/2610.16144)
+### [Hashrope: A Persistent Data Structure for Mechanisms of LLM Context Management](https://ieeexplore.ieee.org/document/11828382/)
 
-Persistent data structures for managing LLM context. Accepted at IEEE ICTAI 2026, with public library code and experiments.
+Persistent data structures for managing LLM context. Published in IEEE ICTAI 2026, with public library code and experiments.
 
-[arXiv](https://arxiv.org/abs/2610.16144) [Experiments](https://github.com/jemsbhai/hashrope-paper)
+[IEEE Xplore](https://ieeexplore.ieee.org/document/11828382/) [arXiv](https://arxiv.org/abs/2610.16144) [Experiments](https://github.com/jemsbhai/hashrope-paper)
 
 03
 
@@ -309,6 +309,8 @@ A three-layer neuro-symbolic framework for keeping stale evidence from corruptin
 Also in the catalog: [transformer inference energy modeling](https://muntasersyed.com/research.html#toml-transformers-paper) , [privacy-preserving healthcare RAG](https://muntasersyed.com/research.html#healthcare-rag-paper) , and [AASN multi-agent synthesis](https://muntasersyed.com/research.html#aasn-paper) .
 
 [View the complete publication record](https://muntasersyed.com/research.html)
+
+[IEEE Xplore author profile](https://ieeexplore.ieee.org/author/824375339467098)
 
 Open source / 03
 

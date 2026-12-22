@@ -1,6 +1,6 @@
 Source: [https://muntasersyed.com/hashrope.html](https://muntasersyed.com/hashrope.html)
 
-Updated: 2026-11-13
+Updated: 2026-12-22
 
 [Software](https://muntasersyed.com/software.html)  / Hashrope
 
@@ -118,13 +118,13 @@ Research and talks
 
 Read the research, explore the experiments, or watch the cross-language demonstration.
 
-IEEE ICTAI 2026 · ACCEPTED PAPER
+IEEE ICTAI 2026 · PUBLISHED PAPER
 
 ### Hashrope: A Persistent Data Structure for Mechanisms of LLM Context Management
 
 Muntaser Syed, Ameerah Alsulami, and Marius Silaghi. Presented November 2, 2026 at IEEE ICTAI in Boca Raton. Preprint: arXiv:2610.16144.
 
-[Paper details](https://muntasersyed.com/research.html#hashrope-ictai) [Read preprint](https://arxiv.org/abs/2610.16144) [ICTAI slides](https://docs.google.com/presentation/d/11_hXF6CMn1XsgLwPHNToE_GW6xnUA1KB/edit?usp=sharing)
+[IEEE Xplore](https://ieeexplore.ieee.org/document/11828382/) [Paper details](https://muntasersyed.com/research.html#hashrope-ictai) [Read preprint](https://arxiv.org/abs/2610.16144) [ICTAI slides](https://docs.google.com/presentation/d/11_hXF6CMn1XsgLwPHNToE_GW6xnUA1KB/edit?usp=sharing)
 
 DEVFEST FLORIDA · NOVEMBER 7, 2026
 

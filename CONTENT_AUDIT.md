@@ -1091,3 +1091,10 @@ Validation after the approved changes:
 - Added Muntaser Syed’s June 19, 2020 [op-ed](https://www.tbsnews.net/feature/panorama/ethics-and-governance-ai-significance-and-relevance-developing-world-95407), “Ethics and governance in AI: Significance and relevance to the developing world,” to Selected writing on Media, separate from the 48-entry coverage archive.
 - Updated “Beyond Proportional Allocation: Transistor-Level Energy Attribution for Containerized ML Workloads” to published in IEEE CloudCom 2026 proceedings, October 2026, pp. 589–596. Added [IEEE Xplore](https://ieeexplore.ieee.org/document/11781710/), [DOI](https://doi.org/10.1109/CloudCom71355.2026.00083), and [archived results](https://github.com/jemsbhai/TOMLCloud/blob/b3e3072e8e756d6b644f8a0c2b8ffdd27b9acfa6/data/phase6_attribution/ablation_summary.csv); retained the existing presentation and code links.
 - Research catalog: 47 scholarly outputs, 24 published, and 21 accepted/forthcoming. Refreshed the affected metadata, discovery companions, and sitemap dates.
+
+
+## December 22, 2026 — IEEE Xplore publication update
+
+- Verified [IEEE Xplore author profile](https://ieeexplore.ieee.org/author/824375339467098) with matching ORCID and Florida Tech affiliation: 15 conference papers (14 in 2026, one in 2023). All 15 have existing catalog entries.
+- Published status and direct publisher links verified for [Pollard](https://ieeexplore.ieee.org/document/11828557/), [Hashrope](https://ieeexplore.ieee.org/document/11828382/), [StegaQR](https://ieeexplore.ieee.org/document/11828380/) and [Exact Privacy-Preserving Similarity Search](https://ieeexplore.ieee.org/document/11828626/). Updated related guides and homepage, preserved earlier manuscripts, and corrected the printed similarity-search author spelling and Pollard coauthor middle initial to match IEEE. Counts: 30 published, 15 accepted, 47 total, six preprints (statuses overlap). Other records unchanged.
+- Added direct author-profile access on Home and near the Research heading; retained existing profile rail.

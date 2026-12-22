@@ -1,6 +1,6 @@
 Source: [https://muntasersyed.com/projects.html](https://muntasersyed.com/projects.html)
 
-Updated: 2026-11-19
+Updated: 2026-12-22
 
 Projects  / Research and innovation
 
@@ -88,11 +88,11 @@ An independent research protocol for edge AI/ML over MIPI I3C Basic v1.2.
 
 [I3C-EX](https://github.com/jemsbhai/i3cex) [I4C track](https://github.com/jemsbhai/i3cex-i4c)
 
-PUBLIC EXPERIMENTS · ACCEPTED IEEE ICTAI PAPER
+PUBLIC EXPERIMENTS · PUBLISHED IEEE ICTAI PAPER
 
 ### Hashrope paper experiments
 
-Public manuscript and experiment workspace for Hashrope: A Persistent Data Structure for Mechanisms of LLM Context Management, accepted at IEEE ICTAI 2026.
+Public manuscript and experiment workspace for Hashrope: A Persistent Data Structure for Mechanisms of LLM Context Management, published in IEEE ICTAI 2026.
 
 [Experiments](https://github.com/jemsbhai/hashrope-paper) [Library](https://github.com/jemsbhai/hashrope) [Accepted paper](https://muntasersyed.com/research.html#hashrope-ictai) [Preprint](https://arxiv.org/abs/2610.16144) [Slides](https://docs.google.com/presentation/d/11_hXF6CMn1XsgLwPHNToE_GW6xnUA1KB/edit?usp=sharing)
 

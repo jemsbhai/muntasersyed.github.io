@@ -1,6 +1,6 @@
 Source: [https://muntasersyed.com/software.html](https://muntasersyed.com/software.html)
 
-Updated: 2026-12-14
+Updated: 2026-12-22
 
 Open source  / Python · Rust · TypeScript · JavaScript · Java
 
@@ -164,7 +164,7 @@ Genomic region comparison, mutation localization, tandem-repeat analysis, and dr
 
 Research experiments
 
-Experiments for the accepted IEEE ICTAI 2026 paper on persistent editing, branching, prefix identification, and repetition encoding for LLM context management.
+Experiments for the published IEEE ICTAI 2026 paper on persistent editing, branching, prefix identification, and repetition encoding for LLM context management.
 
 [Preprint](https://arxiv.org/abs/2610.16144) [Accepted paper](https://muntasersyed.com/research.html#hashrope-ictai) [Experiments](https://github.com/jemsbhai/hashrope-paper) [ICTAI slides](https://docs.google.com/presentation/d/11_hXF6CMn1XsgLwPHNToE_GW6xnUA1KB/edit?usp=sharing)
 
