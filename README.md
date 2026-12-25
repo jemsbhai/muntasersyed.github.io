@@ -34,7 +34,7 @@ Both IEEE GHTC 2026 papers were added to IEEE Xplore on November 27, 2026,
 with publisher and DOI links in the Research catalog. All four ICTAI 2026
 papers are published in IEEE Xplore, with links in the Research catalog.
 
-The site includes 36 selected project artifacts, 59 speaking engagements and
+The site includes 36 selected project artifacts, 61 speaking engagements and
 presentation entries, seven selected recordings, and 48 media coverage entries.
 Media also includes a separate Selected writing section.
 New project entries include qfourierrope and Quantum Optimisation Circuit
@@ -44,7 +44,7 @@ alongside Hashrope at DevFest Florida, AASN, CloudCom, and CorpusKit.
 
 The software catalog covers 27 top-level works and 38 package distributions:
 25 PyPI packages, six npm packages, six Rust crates, and one Maven artifact.
-Registry versions were rechecked on November 13, including Epicormic 0.2.0,
+Selected registry versions were rechecked on December 25: Pollard Python 1.7.1, Corpusgen 0.1.8, CBOR-LD Ex Python 0.4.0 and Rust 0.3.0. Other featured versions include Epicormic 0.2.0,
 Hashrope Bio 0.3.4, and Hashrope's Python, JavaScript, Rust, and Java 0.3.4
 releases. Hashrope links to its interactive demo and related projects.
 

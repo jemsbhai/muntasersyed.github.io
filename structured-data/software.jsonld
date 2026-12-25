@@ -31,7 +31,7 @@
       "@id": "https://muntasersyed.com/software.html#webpage",
       "url": "https://muntasersyed.com/software.html",
       "name": "Open-Source Software | Muntaser Syed",
-      "dateModified": "2026-12-22",
+      "dateModified": "2026-12-25",
       "description": "Python, Rust, TypeScript, and Java software by Muntaser Syed for trustworthy AI, agent infrastructure, edge intelligence, compact data, explainability, and efficient ML.",
       "isPartOf": {
         "@id": "https://muntasersyed.com/#website"
@@ -426,9 +426,9 @@
               {
                 "@type": "SoftwareSourceCode",
                 "name": "Pollard Python",
-                "version": "1.6.2",
+                "version": "1.7.1",
                 "programmingLanguage": "Python",
-                "description": "Governed execution trees with agent teams, inherited scopes, checkpoints, durable approvals, and optional Codex CLI task integration with recorded usage and strict replay.",
+                "description": "Governed execution trees with agent teams, inherited scopes, checkpoints, durable approvals, optional Codex CLI task integration, and an optional MCP stdio server.",
                 "codeRepository": "https://github.com/jemsbhai/pollard",
                 "url": "https://pypi.org/project/pollard/"
               },
@@ -506,7 +506,7 @@
           "item": {
             "@type": "SoftwareSourceCode",
             "name": "CBOR-LD Ex",
-            "version": "0.2.1",
+            "version": "0.4.0",
             "description": "A reasoning-carrying binary linked-data protocol for constrained IoT networks with a Python reference implementation.",
             "creator": {
               "@id": "https://muntasersyed.com/#person"
@@ -534,8 +534,8 @@
           "item": {
             "@type": "SoftwareSourceCode",
             "name": "cborld-ex",
-            "version": "0.1.0",
-            "description": "A byte-compatible no_std Rust implementation of CBOR-LD Ex for embedded, bare-metal, WebAssembly, and ESP32 targets.",
+            "version": "0.3.0",
+            "description": "A no_std Rust implementation of CBOR-LD Ex for embedded, bare-metal, WebAssembly, and ESP32 targets.",
             "creator": {
               "@id": "https://muntasersyed.com/#person"
             },
@@ -588,7 +588,7 @@
             "subjectOf": {
               "@id": "https://muntasersyed.com/speaking.html#recording-corpuskit"
             },
-            "version": "0.1.7",
+            "version": "0.1.8",
             "description": "A language-agnostic generator and evaluator for speech corpora with maximal phoneme coverage, with a paper published in the Interspeech 2026 proceedings.",
             "creator": {
               "@id": "https://muntasersyed.com/#person"
@@ -596,10 +596,16 @@
             "programmingLanguage": "Python",
             "codeRepository": "https://github.com/jemsbhai/corpusgen",
             "url": "https://pypi.org/project/corpusgen/",
-            "identifier": {
-              "@type": "PropertyValue",
-              "propertyID": "Software version DOI",
-              "value": "10.5281/zenodo.21891821"
+            "workExample": {
+              "@type": "SoftwareSourceCode",
+              "name": "Corpusgen archived software release",
+              "version": "0.1.7",
+              "url": "https://doi.org/10.5281/zenodo.21891821",
+              "identifier": {
+                "@type": "PropertyValue",
+                "propertyID": "DOI",
+                "value": "10.5281/zenodo.21891821"
+              }
             },
             "citation": {
               "@id": "https://muntasersyed.com/research.html#corpusgen-interspeech"

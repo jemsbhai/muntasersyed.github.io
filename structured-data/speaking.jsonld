@@ -77,7 +77,7 @@
       "@type": "ItemList",
       "@id": "https://muntasersyed.com/speaking.html#engagements",
       "name": "Speaking, teaching, technical mentoring, and research presentations by Muntaser Syed",
-      "numberOfItems": 59,
+      "numberOfItems": 61,
       "itemListOrder": "https://schema.org/ItemListOrderDescending",
       "itemListElement": [
         {
@@ -1876,6 +1876,48 @@
               "@type": "CreativeWork",
               "name": "CCEI 2026",
               "url": "https://ccei.ieee-aiconf.cn/program.html"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 60,
+          "item": {
+            "@type": "CreativeWork",
+            "@id": "https://muntasersyed.com/speaking.html#pollard-ai-lab-night-2026",
+            "name": "Pollard live demo: budgets, approvals, and replay",
+            "description": "A demonstration of governed AI agent execution, budget limits, approval gates, and replay at AI Lab Night in Sunrise, Florida.",
+            "url": "https://muntasersyed.com/speaking.html#pollard-ai-lab-night-2026",
+            "genre": "Speaking engagement record",
+            "temporalCoverage": "2026-12-17",
+            "contributor": {
+              "@id": "https://muntasersyed.com/#person"
+            },
+            "isPartOf": {
+              "@type": "CreativeWork",
+              "name": "AI Lab Night",
+              "url": "https://www.meetup.com/fort-lauderdale-business-and-spirituality-meetup-group/events/317504014/"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 61,
+          "item": {
+            "@type": "CreativeWork",
+            "@id": "https://muntasersyed.com/speaking.html#hashrope-space-coast-devs-2026",
+            "name": "Hashrope: One Data Structure, Four Languages",
+            "description": "At the Space Coast Devs meetup at Protowork Studio in West Melbourne, Florida, Muntaser Syed demonstrated persistent sequence editing and substring hashing with Hashrope in Python, Rust, Java, and TypeScript.",
+            "url": "https://muntasersyed.com/speaking.html#hashrope-space-coast-devs-2026",
+            "genre": "Speaking engagement record",
+            "temporalCoverage": "2026-12-16",
+            "contributor": {
+              "@id": "https://muntasersyed.com/#person"
+            },
+            "isPartOf": {
+              "@type": "CreativeWork",
+              "name": "Space Coast Devs Monthly Meetup",
+              "url": "https://www.spacecoasttech.club/posts/december-2026-meetup-recap"
             }
           }
         }

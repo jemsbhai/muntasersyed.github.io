@@ -1104,3 +1104,10 @@ Validation after the approved changes:
 
 - Added the accepted IEEE SoutheastCon 2027 paper and the accepted and presented AI³T 2026 and CCEI 2026 papers, with verified titles, author order, and public conference links.
 - Added the two 2026 presentation records and synchronized the research catalog counts (50 total, 30 published, 18 accepted, six preprints), discovery files, and sitemap.
+
+
+## December 25, 2026 — Software versions and speaking archive
+
+- Checked published registry versions and synchronized Pollard Python 1.7.1, Corpusgen 0.1.8, CBOR-LD Ex Python 0.4.0 and Rust 0.3.0; retained distinct native Pollard release lines and identified the archived Corpusgen 0.1.7 DOI separately.
+- Added the December 16 Space Coast Devs Hashrope talk and December 17 AI Lab Night Pollard demo, using public organizer and lab resources.
+- Regenerated Markdown, JSON-LD, search index and sitemap; research output counts unchanged.

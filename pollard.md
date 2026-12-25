@@ -1,6 +1,6 @@
 Source: [https://muntasersyed.com/pollard.html](https://muntasersyed.com/pollard.html)
 
-Updated: 2026-12-22
+Updated: 2026-12-25
 
 [Software](https://muntasersyed.com/software.html)  / Pollard
 
@@ -26,7 +26,7 @@ LIMIT
 
 Set token and step allowances, refuse work that exceeds known limits, and share resource scopes across workers. Branches and delegated assignments carry their inherited constraints.
 
-[Teams and shared limits](https://github.com/jemsbhai/pollard/blob/v1.6.2/docs/teams.md)
+[Teams and shared limits](https://github.com/jemsbhai/pollard/blob/v1.7.1/docs/teams.md)
 
 GATE
 
@@ -34,7 +34,7 @@ GATE
 
 Resolve tool calls against versioned action definitions. Policies can allow, refuse, or require approval; delegated permissions can narrow as tasks pass between agents.
 
-[Permissions and durable approvals](https://github.com/jemsbhai/pollard/blob/v1.6.2/docs/teams.md)
+[Permissions and durable approvals](https://github.com/jemsbhai/pollard/blob/v1.7.1/docs/teams.md)
 
 REPLAY
 
@@ -44,19 +44,19 @@ Use stored semantic steps to audit a run and replay recorded results in tests. B
 
 [Runtime documentation](https://github.com/jemsbhai/pollard)
 
-Packages / November 13, 2026
+Python release updated / December 25, 2026
 
 ## Choose a language runtime.
 
-Python, TypeScript, and Rust have independent release versions. The native TypeScript and Rust releases target Python 1.6.0 runtime behavior; Python 1.6.2 includes the optional Codex CLI adapter.
+Python, TypeScript, and Rust have independent release versions. The native TypeScript and Rust releases target Python 1.6.0 runtime behavior; Python 1.7.1 includes the optional Codex CLI adapter and the MCP stdio server introduced in 1.7.0.
 
-PYTHON · 1.6.2
+PYTHON · 1.7.1
 
 ### pollard
 
-Install with `pip install pollard`. Includes agent teams, inherited scopes, checkpoints, durable approvals, and optional Codex CLI task integration. Python 3.10 or newer.
+Install with `pip install pollard`. Includes agent teams, inherited scopes, checkpoints, durable approvals, optional Codex CLI task integration, and an optional MCP stdio server. Python 3.10 or newer.
 
-[PyPI](https://pypi.org/project/pollard/) [Quick start](https://github.com/jemsbhai/pollard/blob/v1.6.2/README.md)
+[PyPI](https://pypi.org/project/pollard/) [Quick start](https://github.com/jemsbhai/pollard/blob/v1.7.1/README.md)
 
 TYPESCRIPT · 0.2.0
 
@@ -94,15 +94,15 @@ DELEGATION
 
 Build a team with recorded task identities and separate cursors. Delegate work with inherited resource limits and narrowed tool permissions, then inspect dependencies and results together.
 
-[Team guide](https://github.com/jemsbhai/pollard/blob/v1.6.2/docs/teams.md)
+[Team guide](https://github.com/jemsbhai/pollard/blob/v1.7.1/docs/teams.md)
 
 CODEX CLI
 
 ### Record and replay a coding task
 
-Python 1.6.2 adds an optional adapter for Codex CLI tasks. Record the task inputs and returned answer, apply execution controls, and reuse the stored result through strict replay.
+The Python runtime includes an optional adapter for Codex CLI tasks. Record the task inputs and returned answer, apply execution controls, and reuse the stored result through strict replay.
 
-[Codex integration guide](https://github.com/jemsbhai/pollard/blob/v1.6.2/docs/codex-cli.md)
+[Codex integration guide](https://github.com/jemsbhai/pollard/blob/v1.7.1/docs/codex-cli.md)
 
 Research and materials
 

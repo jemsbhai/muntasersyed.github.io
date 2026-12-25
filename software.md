@@ -1,6 +1,6 @@
 Source: [https://muntasersyed.com/software.html](https://muntasersyed.com/software.html)
 
-Updated: 2026-12-22
+Updated: 2026-12-25
 
 Open source  / Python · Rust · TypeScript · JavaScript · Java
 
@@ -18,13 +18,37 @@ Explore the software.  Packages, research repositories, and tools for building t
 
 8 Major software families
 
-Registry sync / November 13, 2026
+Selected registry sync / December 25, 2026
 
 ## Latest package releases.
 
-The newest releases across the public package profile, with direct links to install details and source.
+Recent verified releases from the public package profile, with direct links to install details and source.
 
-LATEST · OCT 28, 2026
+DEC 25, 2026
+
+### Pollard Python 1.7.1
+
+The 1.7 series adds an optional MCP stdio server, while 1.7.1 updates package ownership metadata for the MCP registry.
+
+[PyPI](https://pypi.org/project/pollard/1.7.1/) [Release notes](https://github.com/jemsbhai/pollard/blob/v1.7.1/CHANGELOG.md) [Details](https://muntasersyed.com/software.html#pollard)
+
+DEC 25, 2026
+
+### CBOR-LD Ex Python 0.4.0 · Rust 0.3.0
+
+Updated Python and Rust packages with cross-language wire-profile interoperability validation and registered annotation tag 60100.
+
+[PyPI](https://pypi.org/project/cbor-ld-ex/0.4.0/) [crate](https://crates.io/crates/cborld-ex/0.3.0) [Details](https://muntasersyed.com/software.html#compact-data)
+
+DEC 23, 2026
+
+### Corpusgen Python 0.1.8
+
+Updates the optimization dependency range for the exact-solver path.
+
+[PyPI](https://pypi.org/project/corpusgen/0.1.8/) [Details](https://muntasersyed.com/software.html#corpusgen)
+
+OCT 28, 2026
 
 ### epicormic Python 0.2.0
 
@@ -228,11 +252,11 @@ Pollard provides governed and replayable execution trees for agents. Its compani
 
 ### Pollard · Python
 
-v1.6.2
+v1.7.1
 
-A runtime for budgeting agent work, enforcing versioned action gates, auditing execution trees, and replaying decisions. Python 1.6.2 adds optional Codex CLI integration with bounded task execution, recorded usage, duplicate refusal, and strict replay. Agent teams retain inherited budgets, permissions, checkpoints, and durable approvals.
+A runtime for budgeting agent work, enforcing versioned action gates, auditing execution trees, and replaying decisions. Python includes optional Codex CLI integration with bounded task execution, recorded usage, duplicate refusal, and strict replay. The 1.7 series adds an optional MCP stdio server for governed upstream calls and stored-run inspection. Agent teams retain inherited budgets, permissions, checkpoints, and durable approvals.
 
-[Pollard overview](https://muntasersyed.com/pollard.html) [PyPI](https://pypi.org/project/pollard/) [GitHub](https://github.com/jemsbhai/pollard) [Team guide](https://github.com/jemsbhai/pollard/blob/v1.6.2/docs/teams.md) [Codex integration](https://github.com/jemsbhai/pollard/blob/v1.6.2/docs/codex-cli.md) [Preprint](https://arxiv.org/abs/2610.16145) [Accepted paper](https://muntasersyed.com/research.html#pollard-ictai) [ICTAI slides](https://docs.google.com/presentation/d/1e604yMBf24acaQI1UIJw_0B_Fq7zc_IuAh1ELziU-94/edit?usp=sharing) [Slides PDF](https://docs.google.com/presentation/d/1e604yMBf24acaQI1UIJw_0B_Fq7zc_IuAh1ELziU-94/export/pdf) [DevFest Tampa talk](https://muntasersyed.com/speaking.html#devfest-tampa-2026) [DevFest Miami workshop](https://muntasersyed.com/speaking.html#devfest-miami-2026) [Open-source packaging talk](https://docs.google.com/presentation/d/1H8mMlLhTkxyCuWazhVCCiSH1fCxlTna2/edit?usp=sharing) [Applied AI Summit slides](https://docs.google.com/presentation/d/1A6ballogWGr02m26VCoruYbfccPy5oDp/edit?usp=sharing)
+[Pollard overview](https://muntasersyed.com/pollard.html) [PyPI](https://pypi.org/project/pollard/) [GitHub](https://github.com/jemsbhai/pollard) [Team guide](https://github.com/jemsbhai/pollard/blob/v1.7.1/docs/teams.md) [Codex integration](https://github.com/jemsbhai/pollard/blob/v1.7.1/docs/codex-cli.md) [Preprint](https://arxiv.org/abs/2610.16145) [Accepted paper](https://muntasersyed.com/research.html#pollard-ictai) [ICTAI slides](https://docs.google.com/presentation/d/1e604yMBf24acaQI1UIJw_0B_Fq7zc_IuAh1ELziU-94/edit?usp=sharing) [Slides PDF](https://docs.google.com/presentation/d/1e604yMBf24acaQI1UIJw_0B_Fq7zc_IuAh1ELziU-94/export/pdf) [DevFest Tampa talk](https://muntasersyed.com/speaking.html#devfest-tampa-2026) [DevFest Miami workshop](https://muntasersyed.com/speaking.html#devfest-miami-2026) [Open-source packaging talk](https://docs.google.com/presentation/d/1H8mMlLhTkxyCuWazhVCCiSH1fCxlTna2/edit?usp=sharing) [Applied AI Summit slides](https://docs.google.com/presentation/d/1A6ballogWGr02m26VCoruYbfccPy5oDp/edit?usp=sharing)
 
 [![pollard: all-time PyPI downloads on Pepy](https://api.pepy.tech/personalized-badge/pollard?period=TOTAL&left_text=PyPI%20downloads)](https://pepy.tech/projects/pollard)
 
@@ -296,9 +320,9 @@ An interactive talk and security lab covering MCP, autonomous agents, AI pipelin
 
 A reasoning-carrying binary linked-data protocol for constrained IoT networks. It combines compact CBOR-LD documents with bit-packed Subjective Logic annotations while preserving on-wire semantics.
 
-IANA assigned [CBOR tag 60100](https://www.iana.org/assignments/cbor-tags/cbor-tags.xhtml#tags)  to the CBOR-LD-Ex annotation block (a byte string), with Muntaser Syed listed in the registry entry. See the [wire-format specification](https://github.com/jemsbhai/cbor-ld-ex/blob/v0.4.6/spec/FORMAL_MODEL.md) .
+IANA assigned [CBOR tag 60100](https://www.iana.org/assignments/cbor-tags/cbor-tags.xhtml#tags)  to the CBOR-LD-Ex annotation block (a byte string), with Muntaser Syed listed in the registry entry. See the [wire-format specification](https://github.com/jemsbhai/cbor-ld-ex/blob/8559100bca980fd3fc09a7f55ce408298fd3f43a/spec/FORMAL_MODEL.md) .
 
-Release compatibility:  Python `0.2.1` and Rust `0.1.0` use legacy tag `60000` for annotations. Use `60100` for new implementations; `60000` is assigned to a different format.
+Release compatibility:  Current Python `0.4.0` and Rust `0.3.0` releases use registered tag `60100`. Legacy Python `0.2.1` and Rust `0.1.0` use tag `60000`, which is assigned to a different format. Use matching wire profiles for cross-language interoperability.
 
 `pip install cbor-ld-ex`
 
@@ -306,7 +330,7 @@ Release compatibility:  Python `0.2.1` and Rust `0.1.0` use legacy tag `60000` f
 
 ### cbor-ld-ex · Python reference
 
-v0.2.1 · Python 3.10+
+v0.4.0 · Python 3.10+
 
 The Python reference implementation includes constrained opinion quantization, temporal decay, cumulative fusion, MQTT and CoAP transport, security metadata, provenance chains, streaming, and batch compression.
 
@@ -316,9 +340,9 @@ The Python reference implementation includes constrained opinion quantization, t
 
 ### cborld-ex · Rust implementation
 
-v0.1.0 · no_std
+v0.3.0 · no_std
 
-A byte-compatible implementation for embedded, bare-metal, WASM, and ESP32 targets. Its feature tiers support full standard-library use, allocator-only environments, digest verification, or a heap-free core wire format.
+A Rust implementation for embedded, bare-metal, WASM, and ESP32 targets. Its feature tiers support full standard-library use, allocator-only environments, digest verification, or a heap-free core wire format.
 
 [crate](https://crates.io/crates/cborld-ex) [GitHub](https://github.com/jemsbhai/cborld-ex)
 
@@ -368,11 +392,11 @@ A unified explainability framework with an audited registry of methods and capab
 
 ### Corpusgen
 
-v0.1.7 · Speech
+v0.1.8 · Speech
 
 A language-agnostic generator and evaluator for speech corpora with maximal phoneme coverage. Its paper is published in the Interspeech 2026 proceedings, pp. 5916–5917.
 
-[PyPI](https://pypi.org/project/corpusgen/) [GitHub](https://github.com/jemsbhai/corpusgen) [Software version DOI](https://doi.org/10.5281/zenodo.21891821) [ISCA Archive](https://www.isca-archive.org/interspeech_2026/syed26_interspeech.html) [Paper PDF](https://www.isca-archive.org/interspeech_2026/syed26_interspeech.pdf) [Published paper](https://muntasersyed.com/research.html#corpusgen-interspeech) [CorpusKit demo](https://www.youtube.com/watch?v=m1guE38mbIo)
+[PyPI](https://pypi.org/project/corpusgen/) [GitHub](https://github.com/jemsbhai/corpusgen) [Archived v0.1.7 DOI](https://doi.org/10.5281/zenodo.21891821) [ISCA Archive](https://www.isca-archive.org/interspeech_2026/syed26_interspeech.html) [Paper PDF](https://www.isca-archive.org/interspeech_2026/syed26_interspeech.pdf) [Published paper](https://muntasersyed.com/research.html#corpusgen-interspeech) [CorpusKit demo](https://www.youtube.com/watch?v=m1guE38mbIo)
 
 [![corpusgen: all-time PyPI downloads on Pepy](https://api.pepy.tech/personalized-badge/corpusgen?period=TOTAL&left_text=PyPI%20downloads)](https://pepy.tech/projects/corpusgen)
 

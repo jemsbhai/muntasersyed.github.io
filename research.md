@@ -722,7 +722,7 @@ SOFTWARE / AUG 2026
 
 ### Corpusgen v0.1.7
 
-Current archived release of the language-agnostic speech-corpus generator by Muntaser Syed, Marius Silaghi, Sheikh Abujar, Sharun Akter Khushbu, and Fariha Tasmin Jaigirdar.
+Archived software release of the language-agnostic speech-corpus generator by Muntaser Syed, Marius Silaghi, Sheikh Abujar, Sharun Akter Khushbu, and Fariha Tasmin Jaigirdar.
 
 [Version DOI](https://doi.org/10.5281/zenodo.21891821) [All versions](https://doi.org/10.5281/zenodo.18881479) [Code](https://github.com/jemsbhai/corpusgen)
 

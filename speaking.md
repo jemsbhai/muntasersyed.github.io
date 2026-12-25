@@ -154,6 +154,22 @@ Paper presented at CCEI 2026 . Measures how governed execution contains decision
 
 [Conference program](https://ccei.ieee-aiconf.cn/program.html) [Research entry](https://muntasersyed.com/research.html#governed-execution-ccei-2026)
 
+Dec 17 2026
+
+### Pollard live demo: budgets, approvals, and replay
+
+A demonstration of governed AI agent execution, budget limits, approval gates, and replay at AI Lab Night in Sunrise, Florida.
+
+[Organizer event](https://www.meetup.com/fort-lauderdale-business-and-spirituality-meetup-group/events/317504014/) [Pollard](https://muntasersyed.com/pollard.html) [Code](https://github.com/jemsbhai/pollard)
+
+Dec 16 2026
+
+### Hashrope: One Data Structure, Four Languages
+
+At the Space Coast Devs meetup at Protowork Studio in West Melbourne, Florida, I demonstrated persistent sequence editing and substring hashing with Hashrope in Python, Rust, Java, and TypeScript.
+
+[Organizer recap](https://www.spacecoasttech.club/posts/december-2026-meetup-recap) [Slides](https://docs.google.com/presentation/d/1CxWg1zghImsDnpphB4szBvymeBavyrf0/edit?slide=id.p1) [Hands-on lab](https://colab.research.google.com/github/jemsbhai/hashrope-lab/blob/main/hashrope-hands-on-lab.ipynb) [Lab repository](https://github.com/jemsbhai/hashrope-lab/) [Interactive demo](https://hashrope.lovable.app)
+
 Dec 14 2026
 
 ### CDXF: A Universal Binary Interchange Format for Lossless Metadata Preservation in AI Data Pipelines
