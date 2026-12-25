@@ -1,6 +1,6 @@
 Source: [https://muntasersyed.com/](https://muntasersyed.com/)
 
-Updated: 2026-12-22
+Updated: 2026-12-25
 
 Research dossier  / Melbourne, Florida
 
@@ -14,7 +14,7 @@ I’m Muntaser Syed, a Lead Gen AI Engineer, researcher, and open-source builder
 
 ![Portrait of Muntaser Syed](https://images.ctfassets.net/kv878odoqyd1/7yhyBrSwM8N2uvDmMaczhM/fbefac391b0dafc29a60be6cb48baea9/muntaser-syed.jpg?h=700&w=560&fit=fill&f=face) AI systems research Open source
 
-47 Scholarly outputs
+50 Scholarly outputs
 
 25 Featured PyPI packages
 

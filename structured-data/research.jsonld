@@ -32,7 +32,7 @@
       "url": "https://muntasersyed.com/research.html",
       "name": "Research and Publications | Muntaser Syed",
       "description": "Papers and preprints by Muntaser Syed on trustworthy AI, agent systems, privacy, edge intelligence, and efficient computing, with code and presentations.",
-      "dateModified": "2026-12-22",
+      "dateModified": "2026-12-25",
       "isPartOf": {
         "@id": "https://muntasersyed.com/#website"
       },
@@ -95,7 +95,7 @@
       "@type": "ItemList",
       "@id": "https://muntasersyed.com/research.html#publications",
       "name": "Scholarly outputs by Muntaser Syed",
-      "numberOfItems": 47,
+      "numberOfItems": 50,
       "itemListOrder": "https://schema.org/ItemListUnordered",
       "itemListElement": [
         {
@@ -2542,6 +2542,121 @@
                 "url": "https://docs.google.com/presentation/d/1_RiELbF3LKHJfbsn5M5U95J7vKigrf2S/edit"
               }
             ]
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 48,
+          "item": {
+            "@type": "ScholarlyArticle",
+            "@id": "https://muntasersyed.com/research.html#toml-data-southeastcon-2027",
+            "name": "Modeling GPU Data-Operator Traffic with Calibrated L2 and DRAM Events",
+            "author": [
+              {
+                "@id": "https://muntasersyed.com/#person"
+              },
+              {
+                "@type": "Person",
+                "name": "Ameerah Alsulami"
+              },
+              {
+                "@type": "Person",
+                "name": "Marius Silaghi"
+              }
+            ],
+            "url": "https://muntasersyed.com/research.html#toml-data-southeastcon-2027",
+            "creativeWorkStatus": "Accepted · IEEE SoutheastCon 2027",
+            "genre": "Conference paper",
+            "description": "Models GPU data-operator traffic using calibrated L2 and DRAM events.",
+            "isPartOf": {
+              "@type": "CreativeWork",
+              "name": "IEEE SoutheastCon 2027",
+              "url": "https://events.vtools.ieee.org/m/602925"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 49,
+          "item": {
+            "@type": "ScholarlyArticle",
+            "@id": "https://muntasersyed.com/research.html#sovereign-ai-placement-ai3t-2026",
+            "name": "Measured Energy Changes the Bill, Not the Map: Grounding Sovereign AI Placement in Transistor-Level Energy Models",
+            "author": [
+              {
+                "@id": "https://muntasersyed.com/#person"
+              },
+              {
+                "@type": "Person",
+                "name": "Katherine Burge"
+              },
+              {
+                "@type": "Person",
+                "name": "Michael Friedberg"
+              },
+              {
+                "@type": "Person",
+                "name": "Vincent Occhiogrosso"
+              },
+              {
+                "@type": "Person",
+                "name": "Marius Silaghi"
+              }
+            ],
+            "url": "https://muntasersyed.com/research.html#sovereign-ai-placement-ai3t-2026",
+            "creativeWorkStatus": "Accepted and presented · AI³T 2026",
+            "genre": "Conference paper",
+            "description": "Studies sovereign AI placement using measured, transistor-level energy models.",
+            "isPartOf": {
+              "@type": "CreativeWork",
+              "name": "AI³T 2026",
+              "url": "https://ai3t.ieee-aiconf.cn/program.html"
+            },
+            "subjectOf": {
+              "@id": "https://muntasersyed.com/speaking.html#ai3t-2026-sovereign-ai-placement"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 50,
+          "item": {
+            "@type": "ScholarlyArticle",
+            "@id": "https://muntasersyed.com/research.html#governed-execution-ccei-2026",
+            "name": "Evidence, Not Authority: Measuring How Governed Execution Contains Decision-Model Error in Cyber-Physical Supervision",
+            "author": [
+              {
+                "@id": "https://muntasersyed.com/#person"
+              },
+              {
+                "@type": "Person",
+                "name": "Katherine Burge"
+              },
+              {
+                "@type": "Person",
+                "name": "Michael Friedberg"
+              },
+              {
+                "@type": "Person",
+                "name": "Vincent Occhiogrosso"
+              },
+              {
+                "@type": "Person",
+                "name": "Marius C. Silaghi"
+              }
+            ],
+            "url": "https://muntasersyed.com/research.html#governed-execution-ccei-2026",
+            "creativeWorkStatus": "Accepted and presented · CCEI 2026",
+            "genre": "Conference paper",
+            "description": "Measures how governed execution contains decision-model error in cyber-physical supervision.",
+            "isPartOf": {
+              "@type": "CreativeWork",
+              "name": "CCEI 2026",
+              "url": "https://ccei.ieee-aiconf.cn/program.html"
+            },
+            "subjectOf": {
+              "@id": "https://muntasersyed.com/speaking.html#ccei-2026-governed-execution"
+            }
           }
         }
       ]

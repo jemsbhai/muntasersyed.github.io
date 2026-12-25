@@ -1,6 +1,6 @@
 Source: [https://muntasersyed.com/research.html](https://muntasersyed.com/research.html)
 
-Updated: 2026-12-22
+Updated: 2026-12-25
 
 Research  / Publications
 
@@ -8,17 +8,17 @@ Research  / Publications
 
 My published and accepted papers, preprints, conference presentations, and open-source research.
 
-Research sources.  Explore papers, preprints, and conference materials through the linked publishers, repositories, and official programs. [IEEE Xplore author profile](https://ieeexplore.ieee.org/author/824375339467098) . Reviewed November 14, 2026 .
+Research sources.  Explore papers, preprints, and conference materials through the linked publishers, repositories, and official programs. [IEEE Xplore author profile](https://ieeexplore.ieee.org/author/824375339467098) . Updated December 25, 2026 .
 
 30 Published works
 
-15 Accepted / forthcoming
+18 Accepted / forthcoming
 
 6 Preprints
 
-47 Scholarly outputs
+50 Scholarly outputs
 
-The catalog contains 47 scholarly outputs. Preprints may also appear under Published works or Accepted / forthcoming, so the status counts overlap. Published papers link to earlier manuscripts where available.
+The catalog contains 50 scholarly outputs. Preprints may also appear under Published works or Accepted / forthcoming, so the status counts overlap. Published papers link to earlier manuscripts where available.
 
 Research topics
 
@@ -78,7 +78,45 @@ Canonical bibliography
 
 ## Publications & preprints
 
+### 2027
+
+#### Modeling GPU Data-Operator Traffic with Calibrated L2 and DRAM Events
+
+Accepted · IEEE SoutheastCon 2027
+
+Muntaser Syed ; Ameerah Alsulami; Marius Silaghi
+
+IEEE SoutheastCon 2027 · Accepted December 25, 2026
+
+Models GPU data-operator traffic using calibrated L2 and DRAM events.
+
+[Conference](https://events.vtools.ieee.org/m/602925)
+
 ### 2026
+
+#### Measured Energy Changes the Bill, Not the Map: Grounding Sovereign AI Placement in Transistor-Level Energy Models
+
+Accepted and presented · AI³T 2026
+
+Muntaser Syed ; Katherine Burge; Michael Friedberg; Vincent Occhiogrosso; Marius Silaghi
+
+AI³T 2026 · December 18–20, 2026
+
+Studies sovereign AI placement using measured, transistor-level energy models.
+
+[Conference](https://ai3t.ieee-aiconf.cn/program.html) [Presentation](https://muntasersyed.com/speaking.html#ai3t-2026-sovereign-ai-placement)
+
+#### Evidence, Not Authority: Measuring How Governed Execution Contains Decision-Model Error in Cyber-Physical Supervision
+
+Accepted and presented · CCEI 2026
+
+Muntaser Syed ; Katherine Burge; Michael Friedberg; Vincent Occhiogrosso; Marius C. Silaghi
+
+CCEI 2026 · December 18–20, 2026
+
+Measures how governed execution contains decision-model error in cyber-physical supervision.
+
+[Conference](https://ccei.ieee-aiconf.cn/program.html) [Presentation](https://muntasersyed.com/speaking.html#ccei-2026-governed-execution)
 
 #### Learning before memorising: How far does early stopping protect multilayer perceptrons from label noise?
 

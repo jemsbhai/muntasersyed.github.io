@@ -1,6 +1,6 @@
 Source: [https://muntasersyed.com/speaking.html](https://muntasersyed.com/speaking.html)
 
-Updated: 2026-12-14
+Updated: 2026-12-25
 
 Speaking  / Talks · workshops · lectures
 
@@ -8,7 +8,7 @@ Speaking  / Talks · workshops · lectures
 
 I speak and teach about trustworthy AI, agent security, Model Context Protocol systems, semantic data, energy-efficient machine learning, and human-centered AI-assisted development.
 
-Talk resources.  Explore conference programs, presentation videos, slides, notebooks, and hands-on teaching materials. Updated December 14, 2026 .
+Talk resources.  Explore conference programs, presentation videos, slides, notebooks, and hands-on teaching materials. Updated December 25, 2026 .
 
 Coming up
 
@@ -137,6 +137,22 @@ Delivered during the December 18 –19, 2024   conference, exploring safety and 
 ## Conference talks and workshops.
 
 Conference talks, workshops, and research presentations.
+
+Dec 18–20 2026
+
+### Measured Energy Changes the Bill, Not the Map: Grounding Sovereign AI Placement in Transistor-Level Energy Models
+
+Paper presented at AI³T 2026 . Studies sovereign AI placement using measured, transistor-level energy models.
+
+[Conference program](https://ai3t.ieee-aiconf.cn/program.html) [Research entry](https://muntasersyed.com/research.html#sovereign-ai-placement-ai3t-2026)
+
+Dec 18–20 2026
+
+### Evidence, Not Authority: Measuring How Governed Execution Contains Decision-Model Error in Cyber-Physical Supervision
+
+Paper presented at CCEI 2026 . Measures how governed execution contains decision-model error in cyber-physical supervision.
+
+[Conference program](https://ccei.ieee-aiconf.cn/program.html) [Research entry](https://muntasersyed.com/research.html#governed-execution-ccei-2026)
 
 Dec 14 2026
 

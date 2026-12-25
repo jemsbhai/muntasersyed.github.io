@@ -53,7 +53,7 @@
       "breadcrumb": {
         "@id": "https://muntasersyed.com/speaking.html#breadcrumb"
       },
-      "dateModified": "2026-12-14"
+      "dateModified": "2026-12-25"
     },
     {
       "@type": "BreadcrumbList",
@@ -77,7 +77,7 @@
       "@type": "ItemList",
       "@id": "https://muntasersyed.com/speaking.html#engagements",
       "name": "Speaking, teaching, technical mentoring, and research presentations by Muntaser Syed",
-      "numberOfItems": 57,
+      "numberOfItems": 59,
       "itemListOrder": "https://schema.org/ItemListOrderDescending",
       "itemListElement": [
         {
@@ -1829,6 +1829,54 @@
             "url": "https://ahfe.org/images/AHFE-programs/AHFE2016_final_program.pdf",
             "genre": "Speaking engagement record",
             "temporalCoverage": "2016-07-30"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 58,
+          "item": {
+            "@type": "CreativeWork",
+            "@id": "https://muntasersyed.com/speaking.html#ai3t-2026-sovereign-ai-placement",
+            "name": "Measured Energy Changes the Bill, Not the Map: Grounding Sovereign AI Placement in Transistor-Level Energy Models",
+            "description": "Paper presented at AI³T 2026. Studies sovereign AI placement using measured, transistor-level energy models.",
+            "url": "https://muntasersyed.com/speaking.html#ai3t-2026-sovereign-ai-placement",
+            "genre": "Speaking engagement record",
+            "temporalCoverage": "2026-12-18/2026-12-20",
+            "contributor": {
+              "@id": "https://muntasersyed.com/#person"
+            },
+            "about": {
+              "@id": "https://muntasersyed.com/research.html#sovereign-ai-placement-ai3t-2026"
+            },
+            "isPartOf": {
+              "@type": "CreativeWork",
+              "name": "AI³T 2026",
+              "url": "https://ai3t.ieee-aiconf.cn/program.html"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 59,
+          "item": {
+            "@type": "CreativeWork",
+            "@id": "https://muntasersyed.com/speaking.html#ccei-2026-governed-execution",
+            "name": "Evidence, Not Authority: Measuring How Governed Execution Contains Decision-Model Error in Cyber-Physical Supervision",
+            "description": "Paper presented at CCEI 2026. Measures how governed execution contains decision-model error in cyber-physical supervision.",
+            "url": "https://muntasersyed.com/speaking.html#ccei-2026-governed-execution",
+            "genre": "Speaking engagement record",
+            "temporalCoverage": "2026-12-18/2026-12-20",
+            "contributor": {
+              "@id": "https://muntasersyed.com/#person"
+            },
+            "about": {
+              "@id": "https://muntasersyed.com/research.html#governed-execution-ccei-2026"
+            },
+            "isPartOf": {
+              "@type": "CreativeWork",
+              "name": "CCEI 2026",
+              "url": "https://ccei.ieee-aiconf.cn/program.html"
+            }
           }
         }
       ]

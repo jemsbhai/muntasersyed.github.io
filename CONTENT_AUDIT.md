@@ -1098,3 +1098,9 @@ Validation after the approved changes:
 - Verified [IEEE Xplore author profile](https://ieeexplore.ieee.org/author/824375339467098) with matching ORCID and Florida Tech affiliation: 15 conference papers (14 in 2026, one in 2023). All 15 have existing catalog entries.
 - Published status and direct publisher links verified for [Pollard](https://ieeexplore.ieee.org/document/11828557/), [Hashrope](https://ieeexplore.ieee.org/document/11828382/), [StegaQR](https://ieeexplore.ieee.org/document/11828380/) and [Exact Privacy-Preserving Similarity Search](https://ieeexplore.ieee.org/document/11828626/). Updated related guides and homepage, preserved earlier manuscripts, and corrected the printed similarity-search author spelling and Pollard coauthor middle initial to match IEEE. Counts: 30 published, 15 accepted, 47 total, six preprints (statuses overlap). Other records unchanged.
 - Added direct author-profile access on Home and near the Research heading; retained existing profile rail.
+
+
+## December 25, 2026 — Conference paper status update
+
+- Added the accepted IEEE SoutheastCon 2027 paper and the accepted and presented AI³T 2026 and CCEI 2026 papers, with verified titles, author order, and public conference links.
+- Added the two 2026 presentation records and synchronized the research catalog counts (50 total, 30 published, 18 accepted, six preprints), discovery files, and sitemap.
