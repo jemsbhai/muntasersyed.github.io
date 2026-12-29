@@ -1,6 +1,6 @@
 Source: [https://muntasersyed.com/projects.html](https://muntasersyed.com/projects.html)
 
-Updated: 2026-12-22
+Updated: 2026-12-29
 
 Projects  / Research and innovation
 
@@ -8,7 +8,7 @@ Projects  / Research and innovation
 
 Explore research code, experiments, protocols, and applied AI projects.
 
-Explore the work.  Browse research repositories, project demos, and software that connects ideas to applications. Updated November 13, 2026 .
+Explore the work.  Browse research repositories, project demos, and software that connects ideas to applications. Updated December 29, 2026 .
 
 Research repositories
 
@@ -78,7 +78,7 @@ SEMANTIC IOT
 
 Reasoning-carrying binary linked data for constrained networks, with a Python reference implementation and a `no_std` Rust core. IANA assigned CBOR tag `60100` to its annotation block.
 
-[IANA CBOR tag 60100](https://www.iana.org/assignments/cbor-tags/cbor-tags.xhtml#tags) [Python](https://github.com/jemsbhai/cbor-ld-ex) [Rust](https://github.com/jemsbhai/cborld-ex) [Project details](https://muntasersyed.com/software.html#compact-data) [Accepted IEEE WF-IoT paper](https://muntasersyed.com/research.html#cborld-ex-paper) [Slides](https://docs.google.com/presentation/d/1pmijmsdqrK8woen5Jj5jXGf1NapFw7NZ/edit?usp=sharing)
+[IANA CBOR tag 60100](https://www.iana.org/assignments/cbor-tags/cbor-tags.xhtml#tags) [Python](https://github.com/jemsbhai/cbor-ld-ex) [Rust](https://github.com/jemsbhai/cborld-ex) [Project details](https://muntasersyed.com/software.html#compact-data) [Published IEEE WF-IoT paper](https://muntasersyed.com/research.html#cborld-ex-paper) [Slides](https://docs.google.com/presentation/d/1pmijmsdqrK8woen5Jj5jXGf1NapFw7NZ/edit?usp=sharing)
 
 EDGE AI PROTOCOL
 
@@ -120,13 +120,13 @@ Reproducible transistor-level energy analysis of 37 signal-processing algorithms
 
 [Repository](https://github.com/jemsbhai/TOMLSignals) [IEEE Xplore](https://ieeexplore.ieee.org/document/11772572) [OpenReview](https://openreview.net/forum?id=jYBcP44EDn) [Conference schedule](https://neuroneural.net/mlsp2026schedule/)
 
-PUBLIC EXPERIMENTS · ACCEPTED WF-IOT PAPER
+PUBLIC EXPERIMENTS · PUBLISHED WF-IOT PAPER
 
 ### IMU-JEPA
 
-Public representation-learning code and experiments for wearable inertial signals. The IMU-JEPA paper was accepted at IEEE WF-IoT 2026; the published FLAIRS neck-posture study is a separate related paper.
+Public representation-learning code and experiments for wearable inertial signals. The IMU-JEPA paper is published in IEEE WF-IoT 2026 proceedings; the published FLAIRS neck-posture study is a separate related paper.
 
-[Code & experiments](https://github.com/jemsbhai/imujepa) [Accepted IMU-JEPA paper](https://muntasersyed.com/research.html#imu-jepa-paper) [Published neck-posture study](https://doi.org/10.32473/flairs.39.1.141783) [Slides](https://docs.google.com/presentation/d/1ie_s1uaemO6Gt5ZT9QsTosgJyT4GxZuB/edit?usp=sharing)
+[Code & experiments](https://github.com/jemsbhai/imujepa) [Published IMU-JEPA paper](https://muntasersyed.com/research.html#imu-jepa-paper) [Published neck-posture study](https://doi.org/10.32473/flairs.39.1.141783) [Slides](https://docs.google.com/presentation/d/1ie_s1uaemO6Gt5ZT9QsTosgJyT4GxZuB/edit?usp=sharing)
 
 RESEARCH SOFTWARE · ACCEPTED IEEE ICDM PAPER
 

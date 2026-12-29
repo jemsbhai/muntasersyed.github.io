@@ -31,7 +31,7 @@
       "@id": "https://muntasersyed.com/software.html#webpage",
       "url": "https://muntasersyed.com/software.html",
       "name": "Open-Source Software | Muntaser Syed",
-      "dateModified": "2026-12-25",
+      "dateModified": "2026-12-29",
       "description": "Python, Rust, TypeScript, and Java software by Muntaser Syed for trustworthy AI, agent infrastructure, edge intelligence, compact data, explainability, and efficient ML.",
       "isPartOf": {
         "@id": "https://muntasersyed.com/#website"

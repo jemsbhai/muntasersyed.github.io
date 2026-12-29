@@ -1111,3 +1111,7 @@ Validation after the approved changes:
 - Checked published registry versions and synchronized Pollard Python 1.7.1, Corpusgen 0.1.8, CBOR-LD Ex Python 0.4.0 and Rust 0.3.0; retained distinct native Pollard release lines and identified the archived Corpusgen 0.1.7 DOI separately.
 - Added the December 16 Space Coast Devs Hashrope talk and December 17 AI Lab Night Pollard demo, using public organizer and lab resources.
 - Regenerated Markdown, JSON-LD, search index and sitemap; research output counts unchanged.
+
+## December 29, 2026 — WF-IoT publication reconciliation
+
+- Verified all four IEEE WF-IoT 2026 papers on the [IEEE Xplore author profile](https://ieeexplore.ieee.org/author/824375339467098): [CBOR-LD-ex](https://ieeexplore.ieee.org/document/11842085/), [IMU-JEPA](https://ieeexplore.ieee.org/document/11842060/), [Zero-Shot Attack-Family Generalization](https://ieeexplore.ieee.org/document/11842310/), and [Compliance Algebra](https://ieeexplore.ieee.org/document/11842313/). Updated status, publisher links, cross-references, derived files and counts: 50 scholarly outputs, 34 published, 14 accepted, six preprints (overlapping). Preserved presentation and code links.

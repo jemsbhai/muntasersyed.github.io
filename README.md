@@ -18,10 +18,10 @@ archive, professional service, selected awards, press, and public profiles.
 - `media.html`: dated media coverage, interviews, university news, organizer or sponsor reports, and selected writing
 - `about.html`: biography, roles, education, professional service, press, milestones, and profile links
 
-## Current catalog - December 25, 2026
+## Current catalog - December 29, 2026
 
-The research catalog contains 50 distinct scholarly outputs: 30 published
-works and 18 accepted works. Six works also have preprints; these categories
+The research catalog contains 50 distinct scholarly outputs: 34 published
+works and 14 accepted works. Six works also have preprints; these categories
 overlap. Beyond FLOPs is published in the ACM AI Leadership Summit proceedings,
 with DOI 10.1145/3806096.3844801. CryptEpi was presented at TML4DM on November 12.
 KVRM was accepted and presented at IEEE COMNETSAT 2026. The transformer inference energy-modeling
@@ -33,6 +33,8 @@ proceedings, October 2026, pp. 589–596, DOI 10.1109/CloudCom71355.2026.00083.
 Both IEEE GHTC 2026 papers were added to IEEE Xplore on November 27, 2026,
 with publisher and DOI links in the Research catalog. All four ICTAI 2026
 papers are published in IEEE Xplore, with links in the Research catalog.
+All four IEEE WF-IoT 2026 papers are published in IEEE Xplore; their
+verified publisher links appear in the Research catalog.
 
 The site includes 36 selected project artifacts, 61 speaking engagements and
 presentation entries, seven selected recordings, and 48 media coverage entries.

@@ -1,6 +1,6 @@
 Source: [https://muntasersyed.com/research.html](https://muntasersyed.com/research.html)
 
-Updated: 2026-12-25
+Updated: 2026-12-29
 
 Research  / Publications
 
@@ -8,11 +8,11 @@ Research  / Publications
 
 My published and accepted papers, preprints, conference presentations, and open-source research.
 
-Research sources.  Explore papers, preprints, and conference materials through the linked publishers, repositories, and official programs. [IEEE Xplore author profile](https://ieeexplore.ieee.org/author/824375339467098) . Updated December 25, 2026 .
+Research sources.  Explore papers, preprints, and conference materials through the linked publishers, repositories, and official programs. [IEEE Xplore author profile](https://ieeexplore.ieee.org/author/824375339467098) . Updated December 29, 2026 .
 
-30 Published works
+34 Published works
 
-18 Accepted / forthcoming
+14 Accepted / forthcoming
 
 6 Preprints
 
@@ -286,53 +286,53 @@ Examines two-server additive secret sharing for privacy-preserving similarity se
 
 [IEEE Xplore](https://ieeexplore.ieee.org/document/11828626/) [Presentation](https://muntasersyed.com/speaking.html#private-similarity-ictai-2026) [Conference](https://ictai.computer.org/2026/) [Slides](https://docs.google.com/presentation/d/1nTrWj23F4hEgQFL0PHWERbULjJ3cAP1P/edit?usp=sharing) [Code](https://github.com/jemsbhai/herpb)
 
-#### CBOR-LD-Ex: Compact Linked Data with Reasoning Metadata for Constrained IoT Networks
+#### CBOR-LD-ex: Compact Linked Data with Reasoning Metadata for Constrained IoT Networks
 
-Accepted paper · IEEE WF-IoT 2026
+Published paper · IEEE WF-IoT 2026
 
 Muntaser Syed ; Marius C. Silaghi; Akram Alghanmi
 
-IEEE WF-IoT 2026 · Conference presentation · October 26
+IEEE WF-IoT 2026 proceedings · Conference presentation · October 26
 
 Presents compact linked-data encoding with reasoning metadata for constrained IoT networks.
 
-[Official program](https://edas.info/web/ieeewf-iot2026/program.html) [Python code](https://github.com/jemsbhai/cbor-ld-ex) [Rust code](https://github.com/jemsbhai/cborld-ex) [Slides](https://docs.google.com/presentation/d/1pmijmsdqrK8woen5Jj5jXGf1NapFw7NZ/edit?usp=sharing) [Presentation](https://muntasersyed.com/speaking.html#cborld-ex-wfiot-2026)
+[IEEE Xplore](https://ieeexplore.ieee.org/document/11842085/) [Official program](https://edas.info/web/ieeewf-iot2026/program.html) [Python code](https://github.com/jemsbhai/cbor-ld-ex) [Rust code](https://github.com/jemsbhai/cborld-ex) [Slides](https://docs.google.com/presentation/d/1pmijmsdqrK8woen5Jj5jXGf1NapFw7NZ/edit?usp=sharing) [Presentation](https://muntasersyed.com/speaking.html#cborld-ex-wfiot-2026)
 
 #### IMU-JEPA: Comparing Latent Prediction and Signal Reconstruction for Self-Supervised Wearable Sensor Representation Learning
 
-Accepted paper · IEEE WF-IoT 2026
+Published paper · IEEE WF-IoT 2026
 
-Muntaser Syed ; Marius C. Silaghi; Akram Alghanmi
+Muntaser Syed ; Marius Silaghi; Akram Alghanmi
 
-IEEE WF-IoT 2026 · Conference presentation · October 26
+IEEE WF-IoT 2026 proceedings · Conference presentation · October 26
 
 Compares latent prediction and signal reconstruction for self-supervised learning from wearable sensor data.
 
-[Official program](https://edas.info/web/ieeewf-iot2026/program.html) [Code / experiments](https://github.com/jemsbhai/imujepa) [Slides](https://docs.google.com/presentation/d/1ie_s1uaemO6Gt5ZT9QsTosgJyT4GxZuB/edit?usp=sharing) [Presentation](https://muntasersyed.com/speaking.html#imu-jepa-wfiot-2026)
+[IEEE Xplore](https://ieeexplore.ieee.org/document/11842060/) [Official program](https://edas.info/web/ieeewf-iot2026/program.html) [Code / experiments](https://github.com/jemsbhai/imujepa) [Slides](https://docs.google.com/presentation/d/1ie_s1uaemO6Gt5ZT9QsTosgJyT4GxZuB/edit?usp=sharing) [Presentation](https://muntasersyed.com/speaking.html#imu-jepa-wfiot-2026)
 
 #### Zero-Shot Attack-Family Generalization with 1-Bit LLM Routers at the IoT Edge
 
-Accepted paper · IEEE WF-IoT 2026
+Published paper · IEEE WF-IoT 2026
 
 Muntaser Syed ; Marius C. Silaghi; Amal El Ahmad
 
-IEEE WF-IoT 2026 · Conference presentation · October 26
+IEEE WF-IoT 2026 proceedings · Conference presentation · October 26
 
 Studies how 1-bit language-model routers generalize to unseen attack families at the IoT edge.
 
-[Official program](https://edas.info/web/ieeewf-iot2026/program.html) [Code](https://github.com/jemsbhai/1bit-llm-iot-router) [Slides](https://docs.google.com/presentation/d/1RpcIAc8u_hiiGDKNWui5MF-huFUU1_Af/edit?usp=sharing) [Presentation](https://muntasersyed.com/speaking.html#onebit-iot-wfiot-2026)
+[IEEE Xplore](https://ieeexplore.ieee.org/document/11842310/) [Official program](https://edas.info/web/ieeewf-iot2026/program.html) [Code](https://github.com/jemsbhai/1bit-llm-iot-router) [Slides](https://docs.google.com/presentation/d/1RpcIAc8u_hiiGDKNWui5MF-huFUU1_Af/edit?usp=sharing) [Presentation](https://muntasersyed.com/speaking.html#onebit-iot-wfiot-2026)
 
 #### Compliance Algebra for IoT Energy Data Governance: Detecting Silent Failures in Smart Meter Pipelines
 
-Accepted paper · IEEE WF-IoT 2026
+Published paper · IEEE WF-IoT 2026
 
 Muntaser Syed ; Marius C. Silaghi; Amal El Ahmad
 
-IEEE WF-IoT 2026 · Conference presentation · October 26
+IEEE WF-IoT 2026 proceedings · Conference presentation · October 26
 
 Studies compliance algebra for detecting silent governance failures in IoT smart-meter data pipelines.
 
-[Official program](https://edas.info/web/ieeewf-iot2026/program.html) [Slides](https://docs.google.com/presentation/d/1YvYY_Qu6DYu9FgPplnCg08RpYsm75pWo/edit?usp=sharing) [Presentation](https://muntasersyed.com/speaking.html#compliance-algebra-wfiot-2026) [Related JSON-LD Ex software](https://muntasersyed.com/software.html#jsonld-ex)
+[IEEE Xplore](https://ieeexplore.ieee.org/document/11842313/) [Official program](https://edas.info/web/ieeewf-iot2026/program.html) [Slides](https://docs.google.com/presentation/d/1YvYY_Qu6DYu9FgPplnCg08RpYsm75pWo/edit?usp=sharing) [Presentation](https://muntasersyed.com/speaking.html#compliance-algebra-wfiot-2026) [Related JSON-LD Ex software](https://muntasersyed.com/software.html#jsonld-ex)
 
 #### Drug Integrity Algebra: Quantifying End-to-End Pharmaceutical Safety with Subjective Logic
 

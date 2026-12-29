@@ -32,7 +32,7 @@
       "url": "https://muntasersyed.com/research.html",
       "name": "Research and Publications | Muntaser Syed",
       "description": "Papers and preprints by Muntaser Syed on trustworthy AI, agent systems, privacy, edge intelligence, and efficient computing, with code and presentations.",
-      "dateModified": "2026-12-25",
+      "dateModified": "2026-12-29",
       "isPartOf": {
         "@id": "https://muntasersyed.com/#website"
       },
@@ -1528,7 +1528,7 @@
           "item": {
             "@type": "ScholarlyArticle",
             "@id": "https://muntasersyed.com/research.html#cborld-ex-paper",
-            "name": "CBOR-LD-Ex: Compact Linked Data with Reasoning Metadata for Constrained IoT Networks",
+            "name": "CBOR-LD-ex: Compact Linked Data with Reasoning Metadata for Constrained IoT Networks",
             "author": [
               {
                 "@id": "https://muntasersyed.com/#person"
@@ -1542,8 +1542,15 @@
                 "name": "Akram Alghanmi"
               }
             ],
-            "url": "https://muntasersyed.com/research.html#cborld-ex-paper",
-            "creativeWorkStatus": "Accepted paper for IEEE WF-IoT 2026",
+            "url": "https://ieeexplore.ieee.org/document/11842085/",
+            "creativeWorkStatus": "Published in IEEE WF-IoT 2026 proceedings",
+            "datePublished": "2026",
+            "identifier": {
+              "@type": "PropertyValue",
+              "propertyID": "IEEE Xplore",
+              "value": "11842085"
+            },
+            "sameAs": "https://ieeexplore.ieee.org/document/11842085/",
             "genre": "Paper",
             "description": "Presents compact linked-data encoding with reasoning metadata for constrained IoT networks.",
             "isPartOf": {
@@ -1560,7 +1567,7 @@
               {
                 "@type": "CreativeWork",
                 "@id": "https://docs.google.com/presentation/d/1pmijmsdqrK8woen5Jj5jXGf1NapFw7NZ/edit?usp=sharing",
-                "name": "CBOR-LD-Ex: Compact Linked Data with Reasoning Metadata for Constrained IoT Networks — IEEE WF-IoT 2026 slides",
+                "name": "CBOR-LD-ex: Compact Linked Data with Reasoning Metadata for Constrained IoT Networks — IEEE WF-IoT 2026 slides",
                 "url": "https://docs.google.com/presentation/d/1pmijmsdqrK8woen5Jj5jXGf1NapFw7NZ/edit?usp=sharing",
                 "genre": "Presentation slides",
                 "about": {
@@ -1569,7 +1576,7 @@
               },
               {
                 "@type": "SoftwareSourceCode",
-                "name": "CBOR-LD-Ex: Compact Linked Data with Reasoning Metadata for Constrained IoT Networks — code",
+                "name": "CBOR-LD-ex: Compact Linked Data with Reasoning Metadata for Constrained IoT Networks — code",
                 "codeRepository": "https://github.com/jemsbhai/cbor-ld-ex"
               }
             ]
@@ -1588,15 +1595,22 @@
               },
               {
                 "@type": "Person",
-                "name": "Marius C. Silaghi"
+                "name": "Marius Silaghi"
               },
               {
                 "@type": "Person",
                 "name": "Akram Alghanmi"
               }
             ],
-            "url": "https://muntasersyed.com/research.html#imu-jepa-paper",
-            "creativeWorkStatus": "Accepted paper for IEEE WF-IoT 2026",
+            "url": "https://ieeexplore.ieee.org/document/11842060/",
+            "creativeWorkStatus": "Published in IEEE WF-IoT 2026 proceedings",
+            "datePublished": "2026",
+            "identifier": {
+              "@type": "PropertyValue",
+              "propertyID": "IEEE Xplore",
+              "value": "11842060"
+            },
+            "sameAs": "https://ieeexplore.ieee.org/document/11842060/",
             "genre": "Paper",
             "description": "Compares latent prediction and signal reconstruction for self-supervised learning from wearable sensor data.",
             "isPartOf": {
@@ -1648,8 +1662,15 @@
                 "name": "Amal El Ahmad"
               }
             ],
-            "url": "https://muntasersyed.com/research.html#onebit-iot-paper",
-            "creativeWorkStatus": "Accepted paper for IEEE WF-IoT 2026",
+            "url": "https://ieeexplore.ieee.org/document/11842310/",
+            "creativeWorkStatus": "Published in IEEE WF-IoT 2026 proceedings",
+            "datePublished": "2026",
+            "identifier": {
+              "@type": "PropertyValue",
+              "propertyID": "IEEE Xplore",
+              "value": "11842310"
+            },
+            "sameAs": "https://ieeexplore.ieee.org/document/11842310/",
             "genre": "Paper",
             "description": "Studies how 1-bit language-model routers generalize to unseen attack families at the IoT edge.",
             "isPartOf": {
@@ -1701,8 +1722,15 @@
                 "name": "Amal El Ahmad"
               }
             ],
-            "url": "https://muntasersyed.com/research.html#compliance-algebra-iot",
-            "creativeWorkStatus": "Accepted paper for IEEE WF-IoT 2026",
+            "url": "https://ieeexplore.ieee.org/document/11842313/",
+            "creativeWorkStatus": "Published in IEEE WF-IoT 2026 proceedings",
+            "datePublished": "2026",
+            "identifier": {
+              "@type": "PropertyValue",
+              "propertyID": "IEEE Xplore",
+              "value": "11842313"
+            },
+            "sameAs": "https://ieeexplore.ieee.org/document/11842313/",
             "genre": "Paper",
             "description": "Studies compliance algebra for detecting silent governance failures in IoT smart-meter data pipelines.",
             "isPartOf": {

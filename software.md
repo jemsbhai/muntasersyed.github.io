@@ -1,6 +1,6 @@
 Source: [https://muntasersyed.com/software.html](https://muntasersyed.com/software.html)
 
-Updated: 2026-12-25
+Updated: 2026-12-29
 
 Open source  / Python · Rust · TypeScript · JavaScript · Java
 
@@ -348,11 +348,11 @@ A Rust implementation for embedded, bare-metal, WASM, and ESP32 targets. Its fea
 
 ### Protocol architecture & evaluation
 
-IEEE WF-IoT 2026 · Accepted paper
+IEEE WF-IoT 2026 · Published paper
 
-Tier 1 sensors add a 4-byte opinion; Tier 2 gateways fuse and temporally decay evidence; Tier 3 services append tamper-evident provenance. Across four real IoT datasets, the accepted study reports 4.1× compression over JSON-LD for Intel telemetry and 100% IEEE 802.15.4 frame fit while retaining self-description.
+Tier 1 sensors add a 4-byte opinion; Tier 2 gateways fuse and temporally decay evidence; Tier 3 services append tamper-evident provenance. Across four real IoT datasets, the published study reports 4.1× compression over JSON-LD for Intel telemetry and 100% IEEE 802.15.4 frame fit while retaining self-description.
 
-[Accepted paper](https://muntasersyed.com/research.html#cborld-ex-paper) [WF-IoT slides](https://docs.google.com/presentation/d/1pmijmsdqrK8woen5Jj5jXGf1NapFw7NZ/edit?usp=sharing)
+[Published paper](https://muntasersyed.com/research.html#cborld-ex-paper) [WF-IoT slides](https://docs.google.com/presentation/d/1pmijmsdqrK8woen5Jj5jXGf1NapFw7NZ/edit?usp=sharing)
 
 ### Related compact-data tools
 
