@@ -10,6 +10,7 @@ Each page has a Markdown companion generated from its main content and a standar
 
 - [Overview](https://muntasersyed.com/index.md): Research focus, recent work, and upcoming events. [HTML](https://muntasersyed.com/) · [JSON-LD](https://muntasersyed.com/structured-data/index.jsonld)
 - [Research](https://muntasersyed.com/research.md): Papers, preprints, publication status, author lists, code, and presentation materials. [HTML](https://muntasersyed.com/research.html) · [JSON-LD](https://muntasersyed.com/structured-data/research.jsonld)
+- [Public Artifacts](https://muntasersyed.com/artifacts.md): Versioned public research and standards test vectors. [HTML](https://muntasersyed.com/artifacts.html) · [JSON-LD](https://muntasersyed.com/structured-data/artifacts.jsonld)
 - [Software](https://muntasersyed.com/software.md): Software families, independent language releases, installation commands, and interactive demonstrations. [HTML](https://muntasersyed.com/software.html) · [JSON-LD](https://muntasersyed.com/structured-data/software.jsonld)
 - [Projects](https://muntasersyed.com/projects.md): Research implementations, experiments, public repositories, and awards. [HTML](https://muntasersyed.com/projects.html) · [JSON-LD](https://muntasersyed.com/structured-data/projects.jsonld)
 - [Speaking](https://muntasersyed.com/speaking.md): Talks, presentations, workshops, recordings, and teaching materials. [HTML](https://muntasersyed.com/speaking.html) · [JSON-LD](https://muntasersyed.com/structured-data/speaking.jsonld)

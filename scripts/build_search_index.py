@@ -11,7 +11,7 @@ ROOT = Path(__file__).resolve().parents[1]
 PAGES = {
     "research": "Paper", "software": "Software", "projects": "Project",
     "speaking": "Talk", "media": "Media", "about": "Page",
-    "hashrope": "Software", "pollard": "Software",
+    "hashrope": "Software", "pollard": "Software", "artifacts": "Artifact",
 }
 ENTRY_CLASSES = {"catalog-item", "artifact-card", "module", "timeline-item",
                  "record-card", "software-feature"}

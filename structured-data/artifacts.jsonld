@@ -1,0 +1,39 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "CollectionPage",
+      "@id": "https://muntasersyed.com/artifacts.html#webpage",
+      "url": "https://muntasersyed.com/artifacts.html",
+      "name": "Public Artifacts | Muntaser Syed",
+      "description": "Versioned public research and standards artifacts, including data-only test vectors and reproducibility materials by Muntaser Syed.",
+      "dateModified": "2026-12-31",
+      "isPartOf": {
+        "@id": "https://muntasersyed.com/#website"
+      },
+      "author": {
+        "@id": "https://muntasersyed.com/#person"
+      },
+      "mainEntity": {
+        "@id": "https://muntasersyed.com/artifacts.html#r3-r4-state-9-v2"
+      },
+      "inLanguage": "en-US"
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://muntasersyed.com/artifacts.html#r3-r4-state-9-v2",
+      "name": "R3/R4 state-9 matched controls — v2",
+      "description": "Ten abstract data-only test cases for the compatible-world non-empty guard, time/dependency correlation, and independent disclosure decisions.",
+      "datePublished": "2026-12-31",
+      "version": "2",
+      "creator": {
+        "@id": "https://muntasersyed.com/#person"
+      },
+      "distribution": {
+        "@type": "DataDownload",
+        "contentUrl": "https://muntasersyed.com/artifacts/agentproto/r3-r4/state-9/v2/state-9-revised-vectors.json",
+        "encodingFormat": "application/json"
+      }
+    }
+  ]
+}

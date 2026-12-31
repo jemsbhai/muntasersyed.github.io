@@ -5,7 +5,7 @@
   const status = document.getElementById("portfolio-search-status");
   const results = document.getElementById("portfolio-search-results");
   const limit = 30;
-  const types = new Set(["Paper", "Software", "Demo", "Talk", "Project", "Media", "Page"]);
+  const types = new Set(["Paper", "Software", "Demo", "Talk", "Project", "Media", "Page", "Artifact"]);
   const hrefPattern = /^\/[a-z][a-z-]*\.html(?:#[A-Za-z0-9_%.-]+)?$/;
   const normal = (value) => value.normalize("NFKD").replace(/\p{M}/gu, "")
     .toLowerCase().replace(/[^\p{L}\p{N}]+/gu, " ").trim();
