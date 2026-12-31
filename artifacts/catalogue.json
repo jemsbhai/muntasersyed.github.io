@@ -1,0 +1,638 @@
+{
+  "schema_version": 1,
+  "last_updated": "2026-12-31",
+  "groups": [
+    {
+      "id": "standards-artifacts",
+      "title": "Standards contributions & test vectors",
+      "description": "Public test fixtures, proposals and independent checks in standards discussions."
+    },
+    {
+      "id": "specifications",
+      "title": "Specifications & interoperability",
+      "description": "Technical specifications, wire-format comparisons and reference implementations."
+    },
+    {
+      "id": "reproducibility",
+      "title": "Research & reproducibility",
+      "description": "Public paper artifacts, benchmark records and research prototypes."
+    },
+    {
+      "id": "release-evidence",
+      "title": "Release evidence & implementation contracts",
+      "description": "Pinned compatibility records, verification guides and released software artifacts."
+    },
+    {
+      "id": "demos",
+      "title": "Demonstrations & hands-on materials",
+      "description": "Publicly released interactive examples, workshop resources and prototypes."
+    }
+  ],
+  "entries": [
+    {
+      "id": "r3-r4-state-9-v2",
+      "group": "standards-artifacts",
+      "kind": "Data-only vectors",
+      "title": "R3/R4 state-9 matched controls",
+      "description": "Ten synthetic abstract cases covering time/dependency correlation, the non-empty compatible-world rule, and separate disclosure and reliance decisions.",
+      "links": [
+        {
+          "label": "Download JSON (v2)",
+          "url": "https://muntasersyed.com/artifacts/agentproto/r3-r4/state-9/v2/state-9-revised-vectors.json"
+        },
+        {
+          "label": "Original IETF contribution",
+          "url": "https://mailarchive.ietf.org/arch/msg/agentproto/2iCu6jxHeu_nfJindmwlUBaU1L8/"
+        },
+        {
+          "label": "Public follow-up",
+          "url": "https://mailarchive.ietf.org/arch/msg/agentproto/64NRmYVw3bURo2493q2xPccfjyI/"
+        }
+      ],
+      "version": "2",
+      "date": "2026-12-31",
+      "sha256": "3e45d2e0865e5fd54e95350002fa26d75882c3282d565c6439ce2c7febc755ac",
+      "hosted": true,
+      "contributor": "Muntaser Syed"
+    },
+    {
+      "id": "verifier-evidence-reuse",
+      "group": "standards-artifacts",
+      "kind": "Open pull request & IETF contribution",
+      "title": "Verifier evidence: fresh verification vs explicit reuse",
+      "description": "Matched-run evidence and two single-field source-binding controls. The contribution is acknowledged in Appendix B of draft-he-agentproto-verifier-evidence-04.",
+      "links": [
+        {
+          "label": "Internet-Draft -04",
+          "url": "https://datatracker.ietf.org/doc/draft-he-agentproto-verifier-evidence/04/"
+        },
+        {
+          "label": "Pull request #255",
+          "url": "https://github.com/Silentpartnercoding/minority-prophet/pull/255"
+        },
+        {
+          "label": "Pinned public JSON cases",
+          "url": "https://github.com/jemsbhai/minority-prophet/blob/03ebf96090bd0e18c7e95c8623b123c8cfe19828/research/verifier-evidence/contributed/muntaser-reuse-binding/cases.json"
+        },
+        {
+          "label": "IETF discussion",
+          "url": "https://mailarchive.ietf.org/arch/msg/agentproto/nS-Cznkt-e1G8E3X2BXvoUDTqw4/"
+        }
+      ],
+      "date": "2026-12-30"
+    },
+    {
+      "id": "authorization-freshness",
+      "group": "standards-artifacts",
+      "kind": "IETF contribution",
+      "title": "Authorization freshness and incomplete responses",
+      "description": "Technical discussion of truncated responses, clock-boundary uncertainty and target-version binding.",
+      "links": [
+        {
+          "label": "Public contribution",
+          "url": "https://mailarchive.ietf.org/arch/msg/agentproto/xl4zMinVO07h7lXfeu_LgJcef7k/"
+        }
+      ],
+      "date": "2026-12-30"
+    },
+    {
+      "id": "mailbox-receipt-conflicts",
+      "group": "standards-artifacts",
+      "kind": "IETF contribution",
+      "title": "Idempotent mailbox receipt conflicts",
+      "description": "Order-dependent conflicts between compatible claim receipts and retention of conflict evidence in revision -03 of the LORA mailbox draft.",
+      "links": [
+        {
+          "label": "Public contribution",
+          "url": "https://mailarchive.ietf.org/arch/msg/agentproto/9xQkoZap1kesvNnqIxkeUWDmQdk/"
+        },
+        {
+          "label": "Follow-up",
+          "url": "https://mailarchive.ietf.org/arch/msg/agentproto/z-CsJ3T05XpAwmbBnkU9gBG8NBI/"
+        }
+      ],
+      "date": "2026-12-28"
+    },
+    {
+      "id": "governed-tool-recovery",
+      "group": "standards-artifacts",
+      "kind": "IETF contribution",
+      "title": "Governed tool invocation: lost-response recovery",
+      "description": "A concrete reconciliation scenario for execution with an unknown outcome, with controls against duplicate execution.",
+      "links": [
+        {
+          "label": "Public contribution",
+          "url": "https://mailarchive.ietf.org/arch/msg/agentproto/Nt6pi8eThb5mWSXxLkv9Yvgee34/"
+        }
+      ],
+      "date": "2026-12-22"
+    },
+    {
+      "id": "cross-principal-contracts",
+      "group": "standards-artifacts",
+      "kind": "IETF contribution",
+      "title": "Cross-principal execution contracts",
+      "description": "Requirements and architecture discussion for verifiable execution across agent trust and principal boundaries.",
+      "links": [
+        {
+          "label": "Requirements discussion",
+          "url": "https://mailarchive.ietf.org/arch/msg/agentproto/HIZLB46OgwsFhy5xcuMyyg_e720/"
+        },
+        {
+          "label": "Architecture discussion",
+          "url": "https://mailarchive.ietf.org/arch/msg/agentproto/i2JioluOrrtiOyJN-t_8JULPmN8/"
+        }
+      ],
+      "date": "2026-12-29"
+    },
+    {
+      "id": "arpp-uncoordinated-agents",
+      "group": "standards-artifacts",
+      "kind": "IETF contribution",
+      "title": "One principal, several uncoordinated agents",
+      "description": "Technical contribution to the ARPP discussion on separately acting agents associated with one principal.",
+      "links": [
+        {
+          "label": "Public contribution",
+          "url": "https://mailarchive.ietf.org/arch/msg/agentproto/12YjXAwem70Xe-HAx9iMi27jqKw/"
+        }
+      ],
+      "date": "2026-12-27"
+    },
+    {
+      "id": "w3c-live-network-restoration",
+      "group": "standards-artifacts",
+      "kind": "W3C community-group contribution",
+      "title": "Live-network restoration: competence and epoch evidence",
+      "description": "Matched controls for competence-history completeness, policy-scoped coverage and authorized carry/reset at policy-epoch transitions.",
+      "links": [
+        {
+          "label": "Omission and ordering controls",
+          "url": "https://lists.w3.org/Archives/Public/public-agent-identity/2026Dec/0070.html"
+        },
+        {
+          "label": "Coverage interval",
+          "url": "https://lists.w3.org/Archives/Public/public-agent-identity/2026Dec/0071.html"
+        },
+        {
+          "label": "Epoch-transition controls",
+          "url": "https://lists.w3.org/Archives/Public/public-agent-identity/2026Dec/0073.html"
+        },
+        {
+          "label": "Remediation ordering",
+          "url": "https://lists.w3.org/Archives/Public/public-agent-identity/2026Dec/0060.html"
+        }
+      ],
+      "date": "2026-12-31"
+    },
+    {
+      "id": "w3c-sealed-approval",
+      "group": "standards-artifacts",
+      "kind": "W3C community-group contribution",
+      "title": "Sealed approvals: timestamp binding",
+      "description": "Matched synthetic controls distinguish timestamping an entire signed approval from timestamping only the unsigned body.",
+      "links": [
+        {
+          "label": "Public technical contribution",
+          "url": "https://lists.w3.org/Archives/Public/public-agent-identity/2026Dec/0023.html"
+        }
+      ],
+      "date": "2026-12-24"
+    },
+    {
+      "id": "iana-cbor-ld-ex-tag",
+      "group": "standards-artifacts",
+      "kind": "IANA registry & request",
+      "title": "CBOR-LD-Ex annotation tag 60100",
+      "description": "The CBOR tag assignment and public vendor-tree media-type registration request for CBOR-LD-Ex.",
+      "links": [
+        {
+          "label": "IANA CBOR Tags registry",
+          "url": "https://www.iana.org/assignments/cbor-tags"
+        },
+        {
+          "label": "Public media-type request",
+          "url": "https://mailarchive.ietf.org/arch/msg/media-types/jM3p5ZI98O2ouOvvOzsdH5-qzpY/"
+        },
+        {
+          "label": "Referenced formal model v0.4.6",
+          "url": "https://github.com/jemsbhai/cbor-ld-ex/blob/d6c61ef8e179b57748c4c28f1fc22729aad1b605/spec/FORMAL_MODEL.md"
+        }
+      ],
+      "date": "2026-11-25"
+    },
+    {
+      "id": "kepler-power-attribution",
+      "group": "standards-artifacts",
+      "kind": "Open upstream issue",
+      "title": "Kepler GPU power attribution and sample coverage",
+      "description": "Proposal to expose how GPU power is attributed and how much of the measurement period is covered.",
+      "links": [
+        {
+          "label": "Upstream issue #2863",
+          "url": "https://github.com/sustainable-computing-io/kepler/issues/2863"
+        }
+      ],
+      "date": "2026-12-23"
+    },
+    {
+      "id": "jsonld-ex-vocabulary",
+      "group": "specifications",
+      "kind": "Draft specification",
+      "title": "JSON-LD-Ex vocabulary specification",
+      "description": "Backward-compatible confidence, veracity, provenance, temporal validity and validation vocabulary for machine-learning data exchange.",
+      "links": [
+        {
+          "label": "Published draft vocabulary",
+          "url": "https://jsonld-ex.github.io/ns/"
+        },
+        {
+          "label": "Pinned vocabulary source",
+          "url": "https://github.com/jemsbhai/jsonld-ex/blob/bf8d58805a65a8ba0b91da7d5879f8e2273f5d76/spec/vocabulary.md"
+        }
+      ],
+      "version": "0.1.0 (draft)"
+    },
+    {
+      "id": "cbor-ld-ex-formal-model",
+      "group": "specifications",
+      "kind": "Working specification",
+      "title": "CBOR-LD-Ex formal data model",
+      "description": "Compact representation of opinion tuples, compliance and provenance, including encoding requirements for constrained linked-data systems.",
+      "links": [
+        {
+          "label": "Pinned formal model",
+          "url": "https://github.com/jemsbhai/cbor-ld-ex/blob/d6c61ef8e179b57748c4c28f1fc22729aad1b605/spec/FORMAL_MODEL.md"
+        }
+      ],
+      "version": "0.4.6"
+    },
+    {
+      "id": "cborld-ex-interop",
+      "group": "specifications",
+      "kind": "Reconstructed interoperability suite",
+      "title": "CBOR-LD-Ex Python–Rust wire interoperability",
+      "description": "Reconstructed 121-case comparison and additional wire tests covering annotations, map keys, temporal extensions, multinomials and optional profiles.",
+      "links": [
+        {
+          "label": "Suite and replay guidance",
+          "url": "https://github.com/jemsbhai/cborld-ex/blob/a6700ab60e91e114ba3ac7d2f3a3326a0089f11e/tests/interop/README.md"
+        }
+      ]
+    },
+    {
+      "id": "cdxf-serialization",
+      "group": "specifications",
+      "kind": "Reference implementation",
+      "title": "CDXF: Compact Data Exchange Format",
+      "description": "Unified information model and round-trip reference implementation for JSON, YAML, XML and TOML documents.",
+      "links": [
+        {
+          "label": "Specification, matrix and repository map",
+          "url": "https://github.com/jemsbhai/cdxf/blob/c53c304e4f594db967636e33096681cab171b543/README.md"
+        }
+      ]
+    },
+    {
+      "id": "veribridge-implementation",
+      "group": "specifications",
+      "kind": "Reference implementation",
+      "title": "VeriBridge: veracity-preserving translation",
+      "description": "Public implementation of a bidirectional bridge between JSON-LD-Ex and CBOR-LD-Ex annotations.",
+      "links": [
+        {
+          "label": "Pinned public implementation",
+          "url": "https://github.com/jemsbhai/veribridge/blob/6326a65603166a81b781960bbbba248e5e3c096a/README.md"
+        }
+      ]
+    },
+    {
+      "id": "mcp-edge-reference",
+      "group": "specifications",
+      "kind": "Reference implementation",
+      "title": "MCP-Edge and MCP-Lite",
+      "description": "Reference framework for bridging MCP to constrained IoT transports, including gateway implementation and device-tier design.",
+      "links": [
+        {
+          "label": "Pinned implementation and examples",
+          "url": "https://github.com/jemsbhai/mcp-edge/blob/11bfdabefdd58f25f37acec58c8613cbcb1db11b/README.md"
+        }
+      ]
+    },
+    {
+      "id": "i3c-ex-i4c",
+      "group": "specifications",
+      "kind": "Public research prototype",
+      "title": "I3C-EX / I4C protocol concepts",
+      "description": "Public dual-track project exploring extensions and a successor design for two-wire communication in edge AI.",
+      "links": [
+        {
+          "label": "Pinned project overview",
+          "url": "https://github.com/jemsbhai/i3cex-i4c/blob/c8d21e9f2a9858363d909bd012e14e90dc2b91da/README.md"
+        }
+      ]
+    },
+    {
+      "id": "hashrope-ictai-artifact",
+      "group": "reproducibility",
+      "kind": "Paper reproduction artifact",
+      "title": "Hashrope: IEEE ICTAI 2026 research artifact",
+      "description": "Camera-ready manuscript source, experiment configuration, claims ledger and figure-generation resources for persistent context management.",
+      "links": [
+        {
+          "label": "Pinned reproduction repository map",
+          "url": "https://github.com/jemsbhai/hashrope-paper/blob/8c80996ae0fa2b603d929865f3a0b64c50ee5a4e/README.md"
+        }
+      ]
+    },
+    {
+      "id": "toml-signals-mlsp",
+      "group": "reproducibility",
+      "kind": "Paper reproduction artifact",
+      "title": "TOMLSignals: IEEE MLSP 2026",
+      "description": "Code, data, and profiler traces for transistor-level energy analysis across signal-processing algorithms.",
+      "links": [
+        {
+          "label": "Pinned experiment and profiler map",
+          "url": "https://github.com/jemsbhai/TOMLSignals/blob/c96ac5afa3516cee0b1061a2b5cf70f448371b36/README.md"
+        }
+      ]
+    },
+    {
+      "id": "toml-transformers-prototype",
+      "group": "reproducibility",
+      "kind": "Public research implementation",
+      "title": "TOMLTransformers",
+      "description": "Transistor-level inference energy modeling for decoder-only, encoder-only and encoder-decoder transformer architectures.",
+      "links": [
+        {
+          "label": "Pinned research overview",
+          "url": "https://github.com/jemsbhai/TOMLTransformers/blob/477885c45d6e4247c128ce82ed0add9d7f31f0b6/README.md"
+        }
+      ]
+    },
+    {
+      "id": "epistemic-edge-iri",
+      "group": "reproducibility",
+      "kind": "Published paper artifact",
+      "title": "Epistemic Edge: IEEE IRI 2026",
+      "description": "Companion implementation for subjective-logic guardrails in sensor-driven IoT actuation.",
+      "links": [
+        {
+          "label": "Pinned companion repository",
+          "url": "https://github.com/jemsbhai/epistemic-edge/blob/656928813455aa6e4a1584bfe47389fe0c3fbc16/README.md"
+        }
+      ]
+    },
+    {
+      "id": "corpusgen-artifact",
+      "group": "reproducibility",
+      "kind": "Public research software",
+      "title": "CorpusGen",
+      "description": "Language-agnostic speech corpus generation and phoneme-coverage evaluation framework.",
+      "links": [
+        {
+          "label": "Pinned implementation and documentation map",
+          "url": "https://github.com/jemsbhai/corpusgen/blob/e7f4b601f6c55e119a0f29de735b9ca36019717d/README.md"
+        }
+      ]
+    },
+    {
+      "id": "qhashrope-prototype",
+      "group": "reproducibility",
+      "kind": "Public prototype artifact",
+      "title": "QHashrope: quantum fingerprinting prototype",
+      "description": "Original Qiskit Fall Fest research prototype with implementation and recorded experimental outcomes.",
+      "links": [
+        {
+          "label": "Pinned original prototype",
+          "url": "https://github.com/jemsbhai/qhashrope/blob/0fa0589e167e74509f0a38a3287464bb4bd02702/README.md"
+        }
+      ]
+    },
+    {
+      "id": "qfourierrope-prototype",
+      "group": "reproducibility",
+      "kind": "Public prototype artifact",
+      "title": "QFourierRope: spectral phase fingerprints",
+      "description": "Original prototype experiment record for comparing spectral fingerprint overlaps and noise sensitivity.",
+      "links": [
+        {
+          "label": "Pinned experiment record",
+          "url": "https://github.com/jemsbhai/qfourierrope/blob/fb6c273183e12b8fbc134b41daad7c3aebd48fa7/EXPERIMENTS.md"
+        }
+      ],
+      "date": "2026-11-10"
+    },
+    {
+      "id": "pollard-native-parity",
+      "group": "release-evidence",
+      "kind": "Release evidence",
+      "title": "Pollard: native runtime compatibility records",
+      "description": "Cross-language release and compatibility evidence for Python, Node.js/TypeScript and Rust runtimes.",
+      "links": [
+        {
+          "label": "Native release record",
+          "url": "https://github.com/jemsbhai/pollard/blob/a294f70fc41b3ba0a62e9402f14ea365e2951545/docs/native-releases.md"
+        },
+        {
+          "label": "npm parity matrix",
+          "url": "https://github.com/jemsbhai/pollard/blob/a294f70fc41b3ba0a62e9402f14ea365e2951545/docs/npm-parity.md"
+        }
+      ]
+    },
+    {
+      "id": "hashrope-release-034",
+      "group": "release-evidence",
+      "kind": "Release evidence",
+      "title": "Hashrope 0.3.4 synchronized release",
+      "description": "Release record for Python, Rust, JavaScript, Java and biology packages, including exact-comparison and compatibility contracts.",
+      "links": [
+        {
+          "label": "Pinned release evidence",
+          "url": "https://github.com/jemsbhai/hashrope/blob/6c93eadac21116f287f51d25a9bdc788b13c4a32/releases/0.3.4/README.md"
+        },
+        {
+          "label": "Java implementation",
+          "url": "https://github.com/jemsbhai/hashrope-java/blob/30ef7aaf5d42dafb8bff6dd28afd05be8489ecb7/README.md"
+        },
+        {
+          "label": "Biology implementation",
+          "url": "https://github.com/jemsbhai/hashrope-bio/blob/f48e3540fc1e569cbf06e26db756ec3020332f96/README.md"
+        }
+      ],
+      "version": "0.3.4"
+    },
+    {
+      "id": "chronofy-temporal-guide",
+      "group": "release-evidence",
+      "kind": "Versioned technical guide",
+      "title": "Chronofy: temporal-policy reference",
+      "description": "Examples of time-to-live, curve ensembles, as-of windows, survival learning and replacement-risk forecasts.",
+      "links": [
+        {
+          "label": "Pinned temporal guide",
+          "url": "https://github.com/jemsbhai/chronofy/blob/dedfd210ac4f3b38984c31bb42f648b97e2dc7e0/docs/temporal/README.md"
+        },
+        {
+          "label": "Read-only Chronofy MCP examples",
+          "url": "https://github.com/jemsbhai/chronofy-mcp/blob/fd34754d779221c89cc1c743b3be15f15c234c3f/README.md"
+        }
+      ],
+      "version": "Python 0.2.0 / MCP 0.1.0"
+    },
+    {
+      "id": "epicormic-evidence-format",
+      "group": "release-evidence",
+      "kind": "Evidence and statistical specification",
+      "title": "Epicormic: provider-drift evidence",
+      "description": "Published derivations of the package's statistical tests and the versioned evidence format used to record drift observations.",
+      "links": [
+        {
+          "label": "Statistical derivations",
+          "url": "https://github.com/jemsbhai/epicormic/blob/40bd810881bc6b4a646b1c79f777b2a42a9fe190/docs/statistics.md"
+        },
+        {
+          "label": "Evidence schema",
+          "url": "https://github.com/jemsbhai/epicormic/blob/40bd810881bc6b4a646b1c79f777b2a42a9fe190/docs/evidence-format.md"
+        }
+      ],
+      "version": "0.2.0"
+    },
+    {
+      "id": "pollard-jev-release",
+      "group": "release-evidence",
+      "kind": "Public release record",
+      "title": "Pollard-JEV",
+      "description": "Offline decision, simulated action and outcome-record release history for the Pollard companion.",
+      "links": [
+        {
+          "label": "Pinned version history",
+          "url": "https://github.com/jemsbhai/pollard-jev/blob/5dbd0aa51689f5fd98f2e4f27ac0ed3736ddb2e6/CHANGELOG.md"
+        }
+      ],
+      "version": "0.13"
+    },
+    {
+      "id": "tokenmaster-contract",
+      "group": "release-evidence",
+      "kind": "API contract",
+      "title": "Tokenmaster / Ctxmaster: core interface",
+      "description": "Shared context-budget state and event schema, token accounting and effective-budget instrumentation.",
+      "links": [
+        {
+          "label": "Pinned core API contract",
+          "url": "https://github.com/jemsbhai/tokenmaster/blob/492384c8dd7cd62f93bd2fef5b95c4c36ca4c1b8/docs/core-api.md"
+        }
+      ]
+    },
+    {
+      "id": "explainiverse-public-registry",
+      "group": "release-evidence",
+      "kind": "Public audit registry",
+      "title": "Explainiverse: explainer audit and release record",
+      "description": "Library for constructing and evaluating machine-learning explanations, with public capability audit and release evidence.",
+      "links": [
+        {
+          "label": "Pinned public documentation",
+          "url": "https://github.com/jemsbhai/explainiverse/blob/d88164802861c8ebb72c12a916ec334b5bbb08d1/README.md"
+        }
+      ]
+    },
+    {
+      "id": "hashrope-lab",
+      "group": "demos",
+      "kind": "Hands-on lab",
+      "title": "Hashrope multi-language workshop",
+      "description": "Hands-on notebook exercises, worked examples and presentation resources covering persistent sequences and substring hashing.",
+      "links": [
+        {
+          "label": "Pinned lab materials",
+          "url": "https://github.com/jemsbhai/hashrope-lab/blob/aae0eda48cd23363807d9f28f343b8bdbc480320/README.md"
+        }
+      ]
+    },
+    {
+      "id": "releaseproof-demo",
+      "group": "demos",
+      "kind": "Public prototype walkthrough",
+      "title": "ReleaseProof",
+      "description": "Public demonstration of binding an agent release decision to its tested model, prompt, tools, policy and evidence.",
+      "links": [
+        {
+          "label": "Pinned visual walkthrough",
+          "url": "https://github.com/jemsbhai/releaseproof/blob/a1d0a9a0ebaf95b5e3e71025664ecca560493d45/artifacts/submission/README.md"
+        }
+      ]
+    },
+    {
+      "id": "station-steward-demo",
+      "group": "demos",
+      "kind": "Public validation record",
+      "title": "Station Steward",
+      "description": "September 2026 prototype validation for adaptive station capabilities and verified work or handoff.",
+      "links": [
+        {
+          "label": "Pinned public validation record",
+          "url": "https://github.com/jemsbhai/station-steward/blob/4ee258e2de14085172c5a7e99a99c730724d0d78/docs/VALIDATION.md"
+        }
+      ]
+    },
+    {
+      "id": "evidence-sentinel-demo",
+      "group": "demos",
+      "kind": "Public prototype",
+      "title": "Evidence Sentinel",
+      "description": "Robotics hackathon prototype for checking proposed actions against sensor evidence and recording replayable decisions.",
+      "links": [
+        {
+          "label": "Pinned public demonstration",
+          "url": "https://github.com/jemsbhai/evidence-sentinel/blob/3e310811811d2469ae5141c51152e409de79e857/README.md"
+        }
+      ]
+    },
+    {
+      "id": "aasn-implementation",
+      "group": "demos",
+      "kind": "Public implementation",
+      "title": "AASN: Autonomous Agent Synthesis Network",
+      "description": "SDK and example architecture for agent generation, semantic discovery and cross-protocol coordination.",
+      "links": [
+        {
+          "label": "Pinned public SDK overview",
+          "url": "https://github.com/jemsbhai/aasn/blob/5c946142bbfb3ca95ada8f20967762a53307c61f/README.md"
+        }
+      ]
+    },
+    {
+      "id": "kvrm-implementation",
+      "group": "demos",
+      "kind": "Public implementation",
+      "title": "KVRM: registry-constrained decisions",
+      "description": "Registry-based action selection with explicit abstention and deterministic validation.",
+      "links": [
+        {
+          "label": "Pinned reference implementation",
+          "url": "https://github.com/jemsbhai/KVRM/blob/5f1cbef86fc42cc237fb71291d7348bfe00ceed1/README.md"
+        }
+      ]
+    },
+    {
+      "id": "qr-technical-demos",
+      "group": "demos",
+      "kind": "Public packages and examples",
+      "title": "MultiSpecQR and StegaQR",
+      "description": "Public QR encoding and decoding implementations with interactive and command-line examples.",
+      "links": [
+        {
+          "label": "MultiSpecQR examples",
+          "url": "https://github.com/jemsbhai/multispecqr/blob/08063b6b6c2d62a081305f7e784c3b6180074b40/README.md"
+        },
+        {
+          "label": "StegaQR examples",
+          "url": "https://github.com/jemsbhai/stegaQR/blob/e4ab348bca7233f6bd6fd30b23c4fd397c01d2e0/README.md"
+        }
+      ]
+    }
+  ]
+}

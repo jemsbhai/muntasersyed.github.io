@@ -22,6 +22,8 @@ jobs:
         with:
           node-version: '22'
           package-manager-cache: false
+      - name: Check public artifacts catalogue is current
+        run: python scripts/build_artifacts.py --check
       - name: Check generated discovery files are current
         run: python scripts/build_discovery.py --check
       - name: Validate HTML, links, metadata, and discovery

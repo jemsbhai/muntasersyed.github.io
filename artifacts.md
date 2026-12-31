@@ -8,22 +8,354 @@ Artifacts  / Public resources
 
 Versioned test vectors, reproducibility resources, and technical artifacts from my publicly shared research and standards contributions.
 
-Stable references.  Each artifact has its own versioned address. Cite the specific version used rather than a moving latest file.
+Stable references.  Download versioned files and follow pinned public sources. Cite the artifact version or source revision used.
 
-Standards & interoperability
+Browse the catalogue
 
-## Test vectors.
+[Standards contributions & test vectors (11)](https://muntasersyed.com/artifacts.html#standards-artifacts)  [Specifications & interoperability (7)](https://muntasersyed.com/artifacts.html#specifications)  [Research & reproducibility (7)](https://muntasersyed.com/artifacts.html#reproducibility)  [Release evidence & implementation contracts (7)](https://muntasersyed.com/artifacts.html#release-evidence)  [Demonstrations & hands-on materials (7)](https://muntasersyed.com/artifacts.html#demos)  [Machine-readable catalogue (JSON) →](https://muntasersyed.com/artifacts/catalogue.json)
 
-Downloadable data-only examples for reproducible technical discussion.
+Public artifacts
 
-DEC 31, 2026 · VERSION 2 · JSON
+## Standards contributions & test vectors.
+
+Public test fixtures, proposals and independent checks in standards discussions.
+
+2026-12-31 · 2 · DATA-ONLY VECTORS
 
 ### R3/R4 state-9 matched controls
 
-Ten synthetic abstract cases covering time and dependency correlation, the non-empty compatible-world rule, and separate disclosure and reliance decisions. Proposed examples for the R3/R4 conformance discussion.
+Ten synthetic abstract cases covering time/dependency correlation, the non-empty compatible-world rule, and separate disclosure and reliance decisions.
 
-Contributor:  Muntaser Syed. Four original cases and six supplementary controls.
+Contributor:  Muntaser Syed.
 
-[Download JSON (v2) →](https://muntasersyed.com/artifacts/agentproto/r3-r4/state-9/v2/state-9-revised-vectors.json)
+[Download JSON (v2) →](https://muntasersyed.com/artifacts/agentproto/r3-r4/state-9/v2/state-9-revised-vectors.json) [Original IETF contribution →](https://mailarchive.ietf.org/arch/msg/agentproto/2iCu6jxHeu_nfJindmwlUBaU1L8/) [Public follow-up →](https://mailarchive.ietf.org/arch/msg/agentproto/64NRmYVw3bURo2493q2xPccfjyI/)
 
 SHA-256  `3e45d2e0865e5fd54e95350002fa26d75882c3282d565c6439ce2c7febc755ac`
+
+2026-12-30 · OPEN PULL REQUEST & IETF CONTRIBUTION
+
+### Verifier evidence: fresh verification vs explicit reuse
+
+Matched-run evidence and two single-field source-binding controls. The contribution is acknowledged in Appendix B of draft-he-agentproto-verifier-evidence-04.
+
+[Internet-Draft -04 →](https://datatracker.ietf.org/doc/draft-he-agentproto-verifier-evidence/04/) [Pull request #255 →](https://github.com/Silentpartnercoding/minority-prophet/pull/255) [Pinned public JSON cases →](https://github.com/jemsbhai/minority-prophet/blob/03ebf96090bd0e18c7e95c8623b123c8cfe19828/research/verifier-evidence/contributed/muntaser-reuse-binding/cases.json) [IETF discussion →](https://mailarchive.ietf.org/arch/msg/agentproto/nS-Cznkt-e1G8E3X2BXvoUDTqw4/)
+
+2026-12-30 · IETF CONTRIBUTION
+
+### Authorization freshness and incomplete responses
+
+Technical discussion of truncated responses, clock-boundary uncertainty and target-version binding.
+
+[Public contribution →](https://mailarchive.ietf.org/arch/msg/agentproto/xl4zMinVO07h7lXfeu_LgJcef7k/)
+
+2026-12-28 · IETF CONTRIBUTION
+
+### Idempotent mailbox receipt conflicts
+
+Order-dependent conflicts between compatible claim receipts and retention of conflict evidence in revision -03 of the LORA mailbox draft.
+
+[Public contribution →](https://mailarchive.ietf.org/arch/msg/agentproto/9xQkoZap1kesvNnqIxkeUWDmQdk/) [Follow-up →](https://mailarchive.ietf.org/arch/msg/agentproto/z-CsJ3T05XpAwmbBnkU9gBG8NBI/)
+
+2026-12-22 · IETF CONTRIBUTION
+
+### Governed tool invocation: lost-response recovery
+
+A concrete reconciliation scenario for execution with an unknown outcome, with controls against duplicate execution.
+
+[Public contribution →](https://mailarchive.ietf.org/arch/msg/agentproto/Nt6pi8eThb5mWSXxLkv9Yvgee34/)
+
+2026-12-29 · IETF CONTRIBUTION
+
+### Cross-principal execution contracts
+
+Requirements and architecture discussion for verifiable execution across agent trust and principal boundaries.
+
+[Requirements discussion →](https://mailarchive.ietf.org/arch/msg/agentproto/HIZLB46OgwsFhy5xcuMyyg_e720/) [Architecture discussion →](https://mailarchive.ietf.org/arch/msg/agentproto/i2JioluOrrtiOyJN-t_8JULPmN8/)
+
+2026-12-27 · IETF CONTRIBUTION
+
+### One principal, several uncoordinated agents
+
+Technical contribution to the ARPP discussion on separately acting agents associated with one principal.
+
+[Public contribution →](https://mailarchive.ietf.org/arch/msg/agentproto/12YjXAwem70Xe-HAx9iMi27jqKw/)
+
+2026-12-31 · W3C COMMUNITY-GROUP CONTRIBUTION
+
+### Live-network restoration: competence and epoch evidence
+
+Matched controls for competence-history completeness, policy-scoped coverage and authorized carry/reset at policy-epoch transitions.
+
+[Omission and ordering controls →](https://lists.w3.org/Archives/Public/public-agent-identity/2026Dec/0070.html) [Coverage interval →](https://lists.w3.org/Archives/Public/public-agent-identity/2026Dec/0071.html) [Epoch-transition controls →](https://lists.w3.org/Archives/Public/public-agent-identity/2026Dec/0073.html) [Remediation ordering →](https://lists.w3.org/Archives/Public/public-agent-identity/2026Dec/0060.html)
+
+2026-12-24 · W3C COMMUNITY-GROUP CONTRIBUTION
+
+### Sealed approvals: timestamp binding
+
+Matched synthetic controls distinguish timestamping an entire signed approval from timestamping only the unsigned body.
+
+[Public technical contribution →](https://lists.w3.org/Archives/Public/public-agent-identity/2026Dec/0023.html)
+
+2026-11-25 · IANA REGISTRY & REQUEST
+
+### CBOR-LD-Ex annotation tag 60100
+
+The CBOR tag assignment and public vendor-tree media-type registration request for CBOR-LD-Ex.
+
+[IANA CBOR Tags registry →](https://www.iana.org/assignments/cbor-tags) [Public media-type request →](https://mailarchive.ietf.org/arch/msg/media-types/jM3p5ZI98O2ouOvvOzsdH5-qzpY/) [Referenced formal model v0.4.6 →](https://github.com/jemsbhai/cbor-ld-ex/blob/d6c61ef8e179b57748c4c28f1fc22729aad1b605/spec/FORMAL_MODEL.md)
+
+2026-12-23 · OPEN UPSTREAM ISSUE
+
+### Kepler GPU power attribution and sample coverage
+
+Proposal to expose how GPU power is attributed and how much of the measurement period is covered.
+
+[Upstream issue #2863 →](https://github.com/sustainable-computing-io/kepler/issues/2863)
+
+Public artifacts
+
+## Specifications & interoperability.
+
+Technical specifications, wire-format comparisons and reference implementations.
+
+0.1.0 (DRAFT) · DRAFT SPECIFICATION
+
+### JSON-LD-Ex vocabulary specification
+
+Backward-compatible confidence, veracity, provenance, temporal validity and validation vocabulary for machine-learning data exchange.
+
+[Published draft vocabulary →](https://jsonld-ex.github.io/ns/) [Pinned vocabulary source →](https://github.com/jemsbhai/jsonld-ex/blob/bf8d58805a65a8ba0b91da7d5879f8e2273f5d76/spec/vocabulary.md)
+
+0.4.6 · WORKING SPECIFICATION
+
+### CBOR-LD-Ex formal data model
+
+Compact representation of opinion tuples, compliance and provenance, including encoding requirements for constrained linked-data systems.
+
+[Pinned formal model →](https://github.com/jemsbhai/cbor-ld-ex/blob/d6c61ef8e179b57748c4c28f1fc22729aad1b605/spec/FORMAL_MODEL.md)
+
+RECONSTRUCTED INTEROPERABILITY SUITE
+
+### CBOR-LD-Ex Python–Rust wire interoperability
+
+Reconstructed 121-case comparison and additional wire tests covering annotations, map keys, temporal extensions, multinomials and optional profiles.
+
+[Suite and replay guidance →](https://github.com/jemsbhai/cborld-ex/blob/a6700ab60e91e114ba3ac7d2f3a3326a0089f11e/tests/interop/README.md)
+
+REFERENCE IMPLEMENTATION
+
+### CDXF: Compact Data Exchange Format
+
+Unified information model and round-trip reference implementation for JSON, YAML, XML and TOML documents.
+
+[Specification, matrix and repository map →](https://github.com/jemsbhai/cdxf/blob/c53c304e4f594db967636e33096681cab171b543/README.md)
+
+REFERENCE IMPLEMENTATION
+
+### VeriBridge: veracity-preserving translation
+
+Public implementation of a bidirectional bridge between JSON-LD-Ex and CBOR-LD-Ex annotations.
+
+[Pinned public implementation →](https://github.com/jemsbhai/veribridge/blob/6326a65603166a81b781960bbbba248e5e3c096a/README.md)
+
+REFERENCE IMPLEMENTATION
+
+### MCP-Edge and MCP-Lite
+
+Reference framework for bridging MCP to constrained IoT transports, including gateway implementation and device-tier design.
+
+[Pinned implementation and examples →](https://github.com/jemsbhai/mcp-edge/blob/11bfdabefdd58f25f37acec58c8613cbcb1db11b/README.md)
+
+PUBLIC RESEARCH PROTOTYPE
+
+### I3C-EX / I4C protocol concepts
+
+Public dual-track project exploring extensions and a successor design for two-wire communication in edge AI.
+
+[Pinned project overview →](https://github.com/jemsbhai/i3cex-i4c/blob/c8d21e9f2a9858363d909bd012e14e90dc2b91da/README.md)
+
+Public artifacts
+
+## Research & reproducibility.
+
+Public paper artifacts, benchmark records and research prototypes.
+
+PAPER REPRODUCTION ARTIFACT
+
+### Hashrope: IEEE ICTAI 2026 research artifact
+
+Camera-ready manuscript source, experiment configuration, claims ledger and figure-generation resources for persistent context management.
+
+[Pinned reproduction repository map →](https://github.com/jemsbhai/hashrope-paper/blob/8c80996ae0fa2b603d929865f3a0b64c50ee5a4e/README.md)
+
+PAPER REPRODUCTION ARTIFACT
+
+### TOMLSignals: IEEE MLSP 2026
+
+Code, data, and profiler traces for transistor-level energy analysis across signal-processing algorithms.
+
+[Pinned experiment and profiler map →](https://github.com/jemsbhai/TOMLSignals/blob/c96ac5afa3516cee0b1061a2b5cf70f448371b36/README.md)
+
+PUBLIC RESEARCH IMPLEMENTATION
+
+### TOMLTransformers
+
+Transistor-level inference energy modeling for decoder-only, encoder-only and encoder-decoder transformer architectures.
+
+[Pinned research overview →](https://github.com/jemsbhai/TOMLTransformers/blob/477885c45d6e4247c128ce82ed0add9d7f31f0b6/README.md)
+
+PUBLISHED PAPER ARTIFACT
+
+### Epistemic Edge: IEEE IRI 2026
+
+Companion implementation for subjective-logic guardrails in sensor-driven IoT actuation.
+
+[Pinned companion repository →](https://github.com/jemsbhai/epistemic-edge/blob/656928813455aa6e4a1584bfe47389fe0c3fbc16/README.md)
+
+PUBLIC RESEARCH SOFTWARE
+
+### CorpusGen
+
+Language-agnostic speech corpus generation and phoneme-coverage evaluation framework.
+
+[Pinned implementation and documentation map →](https://github.com/jemsbhai/corpusgen/blob/e7f4b601f6c55e119a0f29de735b9ca36019717d/README.md)
+
+PUBLIC PROTOTYPE ARTIFACT
+
+### QHashrope: quantum fingerprinting prototype
+
+Original Qiskit Fall Fest research prototype with implementation and recorded experimental outcomes.
+
+[Pinned original prototype →](https://github.com/jemsbhai/qhashrope/blob/0fa0589e167e74509f0a38a3287464bb4bd02702/README.md)
+
+2026-11-10 · PUBLIC PROTOTYPE ARTIFACT
+
+### QFourierRope: spectral phase fingerprints
+
+Original prototype experiment record for comparing spectral fingerprint overlaps and noise sensitivity.
+
+[Pinned experiment record →](https://github.com/jemsbhai/qfourierrope/blob/fb6c273183e12b8fbc134b41daad7c3aebd48fa7/EXPERIMENTS.md)
+
+Public artifacts
+
+## Release evidence & implementation contracts.
+
+Pinned compatibility records, verification guides and released software artifacts.
+
+RELEASE EVIDENCE
+
+### Pollard: native runtime compatibility records
+
+Cross-language release and compatibility evidence for Python, Node.js/TypeScript and Rust runtimes.
+
+[Native release record →](https://github.com/jemsbhai/pollard/blob/a294f70fc41b3ba0a62e9402f14ea365e2951545/docs/native-releases.md) [npm parity matrix →](https://github.com/jemsbhai/pollard/blob/a294f70fc41b3ba0a62e9402f14ea365e2951545/docs/npm-parity.md)
+
+0.3.4 · RELEASE EVIDENCE
+
+### Hashrope 0.3.4 synchronized release
+
+Release record for Python, Rust, JavaScript, Java and biology packages, including exact-comparison and compatibility contracts.
+
+[Pinned release evidence →](https://github.com/jemsbhai/hashrope/blob/6c93eadac21116f287f51d25a9bdc788b13c4a32/releases/0.3.4/README.md) [Java implementation →](https://github.com/jemsbhai/hashrope-java/blob/30ef7aaf5d42dafb8bff6dd28afd05be8489ecb7/README.md) [Biology implementation →](https://github.com/jemsbhai/hashrope-bio/blob/f48e3540fc1e569cbf06e26db756ec3020332f96/README.md)
+
+PYTHON 0.2.0 / MCP 0.1.0 · VERSIONED TECHNICAL GUIDE
+
+### Chronofy: temporal-policy reference
+
+Examples of time-to-live, curve ensembles, as-of windows, survival learning and replacement-risk forecasts.
+
+[Pinned temporal guide →](https://github.com/jemsbhai/chronofy/blob/dedfd210ac4f3b38984c31bb42f648b97e2dc7e0/docs/temporal/README.md) [Read-only Chronofy MCP examples →](https://github.com/jemsbhai/chronofy-mcp/blob/fd34754d779221c89cc1c743b3be15f15c234c3f/README.md)
+
+0.2.0 · EVIDENCE AND STATISTICAL SPECIFICATION
+
+### Epicormic: provider-drift evidence
+
+Published derivations of the package's statistical tests and the versioned evidence format used to record drift observations.
+
+[Statistical derivations →](https://github.com/jemsbhai/epicormic/blob/40bd810881bc6b4a646b1c79f777b2a42a9fe190/docs/statistics.md) [Evidence schema →](https://github.com/jemsbhai/epicormic/blob/40bd810881bc6b4a646b1c79f777b2a42a9fe190/docs/evidence-format.md)
+
+0.13 · PUBLIC RELEASE RECORD
+
+### Pollard-JEV
+
+Offline decision, simulated action and outcome-record release history for the Pollard companion.
+
+[Pinned version history →](https://github.com/jemsbhai/pollard-jev/blob/5dbd0aa51689f5fd98f2e4f27ac0ed3736ddb2e6/CHANGELOG.md)
+
+API CONTRACT
+
+### Tokenmaster / Ctxmaster: core interface
+
+Shared context-budget state and event schema, token accounting and effective-budget instrumentation.
+
+[Pinned core API contract →](https://github.com/jemsbhai/tokenmaster/blob/492384c8dd7cd62f93bd2fef5b95c4c36ca4c1b8/docs/core-api.md)
+
+PUBLIC AUDIT REGISTRY
+
+### Explainiverse: explainer audit and release record
+
+Library for constructing and evaluating machine-learning explanations, with public capability audit and release evidence.
+
+[Pinned public documentation →](https://github.com/jemsbhai/explainiverse/blob/d88164802861c8ebb72c12a916ec334b5bbb08d1/README.md)
+
+Public artifacts
+
+## Demonstrations & hands-on materials.
+
+Publicly released interactive examples, workshop resources and prototypes.
+
+HANDS-ON LAB
+
+### Hashrope multi-language workshop
+
+Hands-on notebook exercises, worked examples and presentation resources covering persistent sequences and substring hashing.
+
+[Pinned lab materials →](https://github.com/jemsbhai/hashrope-lab/blob/aae0eda48cd23363807d9f28f343b8bdbc480320/README.md)
+
+PUBLIC PROTOTYPE WALKTHROUGH
+
+### ReleaseProof
+
+Public demonstration of binding an agent release decision to its tested model, prompt, tools, policy and evidence.
+
+[Pinned visual walkthrough →](https://github.com/jemsbhai/releaseproof/blob/a1d0a9a0ebaf95b5e3e71025664ecca560493d45/artifacts/submission/README.md)
+
+PUBLIC VALIDATION RECORD
+
+### Station Steward
+
+September 2026 prototype validation for adaptive station capabilities and verified work or handoff.
+
+[Pinned public validation record →](https://github.com/jemsbhai/station-steward/blob/4ee258e2de14085172c5a7e99a99c730724d0d78/docs/VALIDATION.md)
+
+PUBLIC PROTOTYPE
+
+### Evidence Sentinel
+
+Robotics hackathon prototype for checking proposed actions against sensor evidence and recording replayable decisions.
+
+[Pinned public demonstration →](https://github.com/jemsbhai/evidence-sentinel/blob/3e310811811d2469ae5141c51152e409de79e857/README.md)
+
+PUBLIC IMPLEMENTATION
+
+### AASN: Autonomous Agent Synthesis Network
+
+SDK and example architecture for agent generation, semantic discovery and cross-protocol coordination.
+
+[Pinned public SDK overview →](https://github.com/jemsbhai/aasn/blob/5c946142bbfb3ca95ada8f20967762a53307c61f/README.md)
+
+PUBLIC IMPLEMENTATION
+
+### KVRM: registry-constrained decisions
+
+Registry-based action selection with explicit abstention and deterministic validation.
+
+[Pinned reference implementation →](https://github.com/jemsbhai/KVRM/blob/5f1cbef86fc42cc237fb71291d7348bfe00ceed1/README.md)
+
+PUBLIC PACKAGES AND EXAMPLES
+
+### MultiSpecQR and StegaQR
+
+Public QR encoding and decoding implementations with interactive and command-line examples.
+
+[MultiSpecQR examples →](https://github.com/jemsbhai/multispecqr/blob/08063b6b6c2d62a081305f7e784c3b6180074b40/README.md) [StegaQR examples →](https://github.com/jemsbhai/stegaQR/blob/e4ab348bca7233f6bd6fd30b23c4fd397c01d2e0/README.md)
