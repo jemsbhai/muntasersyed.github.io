@@ -1,6 +1,6 @@
 Source: [https://muntasersyed.com/artifacts.html](https://muntasersyed.com/artifacts.html)
 
-Updated: 2026-12-31
+Updated: 2027-01-01
 
 Artifacts  / Public resources
 
@@ -12,13 +12,25 @@ Stable references.  Download versioned files and follow pinned public sources. C
 
 Browse the catalogue
 
-[Standards contributions & test vectors (22)](https://muntasersyed.com/artifacts.html#standards-artifacts)  [Public comments & filings (5)](https://muntasersyed.com/artifacts.html#public-comments)  [Specifications & interoperability (7)](https://muntasersyed.com/artifacts.html#specifications)  [Research & reproducibility (7)](https://muntasersyed.com/artifacts.html#reproducibility)  [Release evidence & implementation contracts (7)](https://muntasersyed.com/artifacts.html#release-evidence)  [Demonstrations & hands-on materials (7)](https://muntasersyed.com/artifacts.html#demos)  [Open-source contributions (7)](https://muntasersyed.com/artifacts.html#open-source-contributions)  [Machine-readable catalogue (JSON) →](https://muntasersyed.com/artifacts/catalogue.json)
+[Standards contributions & test vectors (23)](https://muntasersyed.com/artifacts.html#standards-artifacts)  [Public comments & filings (5)](https://muntasersyed.com/artifacts.html#public-comments)  [Specifications & interoperability (7)](https://muntasersyed.com/artifacts.html#specifications)  [Research & reproducibility (7)](https://muntasersyed.com/artifacts.html#reproducibility)  [Release evidence & implementation contracts (7)](https://muntasersyed.com/artifacts.html#release-evidence)  [Demonstrations & hands-on materials (7)](https://muntasersyed.com/artifacts.html#demos)  [Open-source contributions (7)](https://muntasersyed.com/artifacts.html#open-source-contributions)  [Machine-readable catalogue (JSON) →](https://muntasersyed.com/artifacts/catalogue.json)
 
 Public artifacts
 
 ## Standards contributions & test vectors.
 
 Public test fixtures, proposals and independent checks in standards discussions.
+
+2027-01-01 · 4 · DATA-ONLY VECTORS
+
+### R3/R4 state-9 matched controls (revision 4)
+
+Thirty-six synthetic abstract cases covering time/dependency correlation, receiver dependency constraints, closed and open clock boundaries, and separate disclosure and reliance decisions.
+
+Contributor:  Muntaser Syed; two additional controls proposed by Konrad Gruszka.
+
+[Download JSON (v4) →](https://muntasersyed.com/artifacts/agentproto/r3-r4/state-9/v4/state-9-revised-vectors.json) [Previous JSON (v3) →](https://muntasersyed.com/artifacts/agentproto/r3-r4/state-9/v3/state-9-revised-vectors.json) [Original IETF contribution →](https://mailarchive.ietf.org/arch/msg/agentproto/2iCu6jxHeu_nfJindmwlUBaU1L8/) [Public follow-up →](https://mailarchive.ietf.org/arch/msg/agentproto/64NRmYVw3bURo2493q2xPccfjyI/)
+
+SHA-256  `06034be39782dd637ee6f81615cd19aec3a8c00e9feabd9183441e9f16d8c904`
 
 2026-12-31 · 3 · DATA-ONLY VECTORS
 

@@ -1136,3 +1136,9 @@ Validation after the approved changes:
 - Added a separate open-source contribution category: four open MCP listing requests, five Personal Finance Skill PRs, four Gatehouse PRs, ten Yelp-v2 PRs, two earlier merged PRs, Pepy metadata issue, and merged vCon MCP integration. Verified public author, dates and merge states independently; distinguish open proposals from merged contributions.
 - Enriched existing restoration, IANA, explicit-reuse, MCP-Edge, KVRM and Chronofy records. Updated Chronofy Python and npm to 0.2.0 and removed private mlpowermeter repository links. All previously published artifact files and checksums remain unchanged.
 - Catalogue expands from 49 to 62 grouped records. No unpublished research or unverified docket posting added.
+
+
+## January 1, 2027 — R3/R4 state-9 vectors, revision 4
+
+- Staged a data-only revision with 36 named synthetic cases, preserving all 22 revision 3 cases and both previous JSON files byte-for-byte. Konrad Gruszka proposed the receiver-dependency conflict and closed upper-clock contact controls; complementary and permission-matched cases extend the set.
+- Two independent abstract checks agreed over 56,268 finite inputs; revision 4 distinguishes all 22 selected faulty rules, compared with eight for revision 3. Public fixture SHA-256: `06034be39782dd637ee6f81615cd19aec3a8c00e9feabd9183441e9f16d8c904`. Only the public JSON and catalogue/discovery files are included; no private implementation or research materials.
