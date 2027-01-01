@@ -1121,3 +1121,10 @@ Validation after the approved changes:
 
 - Checked the public site’s Upcoming sections. Orlando Code Camp (April 17, 2027) and the FLAIRS-40 call (January 22 abstract deadline; February 1 paper deadline; May 24–27 conference) remain current. Official sources: https://www.orlandocodecamp.com/ and https://embodiedaicfp.github.io/.
 - Both CIC’s November 5 paper and CryptEpi’s November 12 TML4DM presentation are recorded as accepted and presented in Research and structured data. CIC’s presentation is confirmed by Muntaser. No proceedings publication is claimed and scholarly-output counts remain unchanged. Speaking archive and discovery files synchronized.
+
+
+## December 31, 2026 — Public standards and regulatory records
+
+- Curated the two W3C charter comments as one record, SCITT §7.3 Last Call contribution, W3C Agent Identity delegation-continuity review, and OWASP Agentic Evidence PR #131 review comment. Enriched the existing PR #255 record rather than duplicating it. Public AMEP PRs #289 and #292 document the credited review and follow-up rerun.
+- Added five published agency comments: two ACUS, two FERC (AD26-8-000 and RD27-3-000), and Virginia DEQ Petition 467. FERC accession 20261125-5000 distinguishes November 24 submission/posting and November 25 filing. Sources are the public permalinks in the manifest.
+- Catalogue expands from 40 to 49 distinct records; hosted artifacts, test vectors and hashes unchanged. Public posting and contribution status do not imply adoption.

@@ -23,7 +23,7 @@
       "@type": "ItemList",
       "@id": "https://muntasersyed.com/artifacts.html#catalogue",
       "name": "Public artifacts catalogue",
-      "numberOfItems": 40,
+      "numberOfItems": 49,
       "itemListElement": [
         {
           "@type": "ListItem",
@@ -75,10 +75,10 @@
           "item": {
             "@type": "CreativeWork",
             "@id": "https://muntasersyed.com/artifacts.html#verifier-evidence-reuse",
-            "name": "Verifier evidence: fresh verification vs explicit reuse",
-            "description": "Matched-run evidence and two single-field source-binding controls. The contribution is acknowledged in Appendix B of draft-he-agentproto-verifier-evidence-04.",
+            "name": "Verifier evidence: explicit-reuse source run and observation-boundary controls",
+            "description": "Three exploratory fixtures in PR #255 test authorized reuse and two single-field binding mismatches without marking an incomplete current verification as fresh. Builds on the V10 matched-run example and Minik Kim’s explicit-reuse control; acknowledged in Appendix B of draft-he-agentproto-verifier-evidence-04.",
             "genre": "Open pull request & IETF contribution",
-            "url": "https://datatracker.ietf.org/doc/draft-he-agentproto-verifier-evidence/04/",
+            "url": "https://github.com/Silentpartnercoding/minority-prophet/pull/255",
             "datePublished": "2026-12-30"
           }
         },
@@ -204,6 +204,123 @@
           "position": 13,
           "item": {
             "@type": "CreativeWork",
+            "@id": "https://muntasersyed.com/artifacts.html#owasp-agentic-evidence-accountability",
+            "name": "Agentic Evidence: organizational accountability after attribution changes",
+            "description": "Suggested that an unchanged timing violation can still justify a hold while revised technical attribution prompts reassessment of remediation ownership. Any transfer of organizational responsibility requires its own decision and record.",
+            "genre": "OWASP public PR review comment",
+            "url": "https://github.com/OWASP/Agentic-Evidence/pull/131#issuecomment-8114710981",
+            "datePublished": "2026-12-27"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 14,
+          "item": {
+            "@type": "CreativeWork",
+            "@id": "https://muntasersyed.com/artifacts.html#amep-delegation-continuity-review",
+            "name": "AMEP delegation continuity: outside-party review",
+            "description": "With Marius Silaghi, independently read 34 delegation-continuity cases, ran both reference verifiers, and exercised four single-change mutations. The v0.3.9 run exposed a release lag; a rerun of the updated folder with v0.3.10 matched all 34 fixed answers in both verifiers.",
+            "genre": "W3C community-group technical review",
+            "url": "https://github.com/w3c-cg/agent-identity/pull/8#issuecomment-8102404748",
+            "datePublished": "2026-12-26"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 15,
+          "item": {
+            "@type": "CreativeWork",
+            "@id": "https://muntasersyed.com/artifacts.html#scitt-ccf-tree-size-binding",
+            "name": "SCITT consistency proofs: binding tree size to roots (§7.3)",
+            "description": "Proposed clarifying that optional tree sizes in consistency proofs must correspond to the authenticated roots being compared in the CCF COSE Receipts profile.",
+            "genre": "IETF Last Call comment",
+            "url": "https://mailarchive.ietf.org/arch/msg/scitt/EvVxQUYnFFUTuAlncbwtbLzOklQ/",
+            "datePublished": "2026-12-23"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 16,
+          "item": {
+            "@type": "CreativeWork",
+            "@id": "https://muntasersyed.com/artifacts.html#w3c-charter-review-dec16",
+            "name": "Agentic Web and Digital Policy Platform charter reviews",
+            "description": "Proposed handoff tests that separate actions blocked before dispatch from actions with unknown outcomes after dispatch, and ODRL policy tests that distinguish failed constraints from unresolved stale or absent evidence.",
+            "genre": "W3C charter review comments",
+            "url": "https://lists.w3.org/Archives/Public/public-review-comments/2026Dec/0005.html",
+            "datePublished": "2026-12-16"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 17,
+          "item": {
+            "@type": "CreativeWork",
+            "@id": "https://muntasersyed.com/artifacts.html#virginia-deq-petition-467",
+            "name": "Cooling water accounting: source-basin net loss (Petition 467)",
+            "description": "Proposed reporting both facility net water consumption and source-basin loss, crediting return flows only when they reach the same basin within the same accounting period.",
+            "genre": "Virginia DEQ published public comment",
+            "url": "https://www.townhall.virginia.gov/L/viewcomments.cfm?commentid=243169",
+            "datePublished": "2026-12-17"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 18,
+          "item": {
+            "@type": "CreativeWork",
+            "@id": "https://muntasersyed.com/artifacts.html#ferc-rd27-3-computational-load",
+            "name": "Computational load reliability standards — RD27-3-000",
+            "description": "Comments on NERC’s proposed computational-load reliability standards, filed and posted December 16, 2026 (accession 20261216-5151).",
+            "genre": "FERC public docket comment",
+            "url": "https://elibrary.ferc.gov/eLibrary/docinfo?accession_Number=20261216-5151",
+            "datePublished": "2026-12-16"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 19,
+          "item": {
+            "@type": "CreativeWork",
+            "@id": "https://muntasersyed.com/artifacts.html#acus-public-comments-rulemaking",
+            "name": "Processing public comments in agency rulemaking",
+            "description": "Public comment on the Administrative Conference of the United States’ project examining how agencies receive, analyze, and respond to public comments in rulemaking.",
+            "genre": "ACUS published public comment",
+            "url": "https://www.acus.gov/document/comment-muntaser-syed-processing-public-comments-agency-rulemaking",
+            "datePublished": "2026-12-01"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 20,
+          "item": {
+            "@type": "CreativeWork",
+            "@id": "https://muntasersyed.com/artifacts.html#ferc-ad26-8-reliability",
+            "name": "Reliability Technical Conference — AD26-8-000",
+            "description": "Public comment in the FERC reliability docket, submitted and posted November 24, 2026; filed November 25 (accession 20261125-5000).",
+            "genre": "FERC public docket comment",
+            "url": "https://elibrary.ferc.gov/eLibrary/docinfo?accession_Number=20261125-5000",
+            "datePublished": "2026-11-25"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 21,
+          "item": {
+            "@type": "CreativeWork",
+            "@id": "https://muntasersyed.com/artifacts.html#acus-ai-agency-adjudication",
+            "name": "Evidence and human review for AI-assisted agency adjudication",
+            "description": "Recommended source-linked material claims, separate human review decisions, and reviewable records that avoid repeating consequential actions in agency adjudication.",
+            "genre": "ACUS published public comment",
+            "url": "https://www.acus.gov/document/comment-muntaser-syed-policies-use-generative-super-intelligence-agency-adjudication",
+            "datePublished": "2026-11-24"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 22,
+          "item": {
+            "@type": "CreativeWork",
             "@id": "https://muntasersyed.com/artifacts.html#jsonld-ex-vocabulary",
             "name": "JSON-LD-Ex vocabulary specification",
             "description": "Backward-compatible confidence, veracity, provenance, temporal validity and validation vocabulary for machine-learning data exchange.",
@@ -214,7 +331,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 14,
+          "position": 23,
           "item": {
             "@type": "CreativeWork",
             "@id": "https://muntasersyed.com/artifacts.html#cbor-ld-ex-formal-model",
@@ -227,7 +344,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 15,
+          "position": 24,
           "item": {
             "@type": "CreativeWork",
             "@id": "https://muntasersyed.com/artifacts.html#cborld-ex-interop",
@@ -239,7 +356,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 16,
+          "position": 25,
           "item": {
             "@type": "CreativeWork",
             "@id": "https://muntasersyed.com/artifacts.html#cdxf-serialization",
@@ -251,7 +368,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 17,
+          "position": 26,
           "item": {
             "@type": "CreativeWork",
             "@id": "https://muntasersyed.com/artifacts.html#veribridge-implementation",
@@ -263,7 +380,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 18,
+          "position": 27,
           "item": {
             "@type": "CreativeWork",
             "@id": "https://muntasersyed.com/artifacts.html#mcp-edge-reference",
@@ -275,7 +392,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 19,
+          "position": 28,
           "item": {
             "@type": "CreativeWork",
             "@id": "https://muntasersyed.com/artifacts.html#i3c-ex-i4c",
@@ -287,7 +404,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 20,
+          "position": 29,
           "item": {
             "@type": "CreativeWork",
             "@id": "https://muntasersyed.com/artifacts.html#hashrope-ictai-artifact",
@@ -299,7 +416,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 21,
+          "position": 30,
           "item": {
             "@type": "CreativeWork",
             "@id": "https://muntasersyed.com/artifacts.html#toml-signals-mlsp",
@@ -311,7 +428,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 22,
+          "position": 31,
           "item": {
             "@type": "CreativeWork",
             "@id": "https://muntasersyed.com/artifacts.html#toml-transformers-prototype",
@@ -323,7 +440,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 23,
+          "position": 32,
           "item": {
             "@type": "CreativeWork",
             "@id": "https://muntasersyed.com/artifacts.html#epistemic-edge-iri",
@@ -335,7 +452,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 24,
+          "position": 33,
           "item": {
             "@type": "CreativeWork",
             "@id": "https://muntasersyed.com/artifacts.html#corpusgen-artifact",
@@ -347,7 +464,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 25,
+          "position": 34,
           "item": {
             "@type": "CreativeWork",
             "@id": "https://muntasersyed.com/artifacts.html#qhashrope-prototype",
@@ -359,7 +476,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 26,
+          "position": 35,
           "item": {
             "@type": "CreativeWork",
             "@id": "https://muntasersyed.com/artifacts.html#qfourierrope-prototype",
@@ -372,7 +489,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 27,
+          "position": 36,
           "item": {
             "@type": "CreativeWork",
             "@id": "https://muntasersyed.com/artifacts.html#pollard-native-parity",
@@ -384,7 +501,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 28,
+          "position": 37,
           "item": {
             "@type": "CreativeWork",
             "@id": "https://muntasersyed.com/artifacts.html#hashrope-release-034",
@@ -397,7 +514,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 29,
+          "position": 38,
           "item": {
             "@type": "CreativeWork",
             "@id": "https://muntasersyed.com/artifacts.html#chronofy-temporal-guide",
@@ -410,7 +527,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 30,
+          "position": 39,
           "item": {
             "@type": "CreativeWork",
             "@id": "https://muntasersyed.com/artifacts.html#epicormic-evidence-format",
@@ -423,7 +540,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 31,
+          "position": 40,
           "item": {
             "@type": "CreativeWork",
             "@id": "https://muntasersyed.com/artifacts.html#pollard-jev-release",
@@ -436,7 +553,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 32,
+          "position": 41,
           "item": {
             "@type": "CreativeWork",
             "@id": "https://muntasersyed.com/artifacts.html#tokenmaster-contract",
@@ -448,7 +565,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 33,
+          "position": 42,
           "item": {
             "@type": "CreativeWork",
             "@id": "https://muntasersyed.com/artifacts.html#explainiverse-public-registry",
@@ -460,7 +577,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 34,
+          "position": 43,
           "item": {
             "@type": "CreativeWork",
             "@id": "https://muntasersyed.com/artifacts.html#hashrope-lab",
@@ -472,7 +589,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 35,
+          "position": 44,
           "item": {
             "@type": "CreativeWork",
             "@id": "https://muntasersyed.com/artifacts.html#releaseproof-demo",
@@ -484,7 +601,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 36,
+          "position": 45,
           "item": {
             "@type": "CreativeWork",
             "@id": "https://muntasersyed.com/artifacts.html#station-steward-demo",
@@ -496,7 +613,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 37,
+          "position": 46,
           "item": {
             "@type": "CreativeWork",
             "@id": "https://muntasersyed.com/artifacts.html#evidence-sentinel-demo",
@@ -508,7 +625,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 38,
+          "position": 47,
           "item": {
             "@type": "CreativeWork",
             "@id": "https://muntasersyed.com/artifacts.html#aasn-implementation",
@@ -520,7 +637,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 39,
+          "position": 48,
           "item": {
             "@type": "CreativeWork",
             "@id": "https://muntasersyed.com/artifacts.html#kvrm-implementation",
@@ -532,7 +649,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 40,
+          "position": 49,
           "item": {
             "@type": "CreativeWork",
             "@id": "https://muntasersyed.com/artifacts.html#qr-technical-demos",

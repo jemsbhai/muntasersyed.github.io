@@ -8,6 +8,11 @@
       "description": "Public test fixtures, proposals and independent checks in standards discussions."
     },
     {
+      "id": "public-comments",
+      "title": "Public comments & filings",
+      "description": "Published individual contributions to agency consultations and public regulatory dockets."
+    },
+    {
       "id": "specifications",
       "title": "Specifications & interoperability",
       "description": "Technical specifications, wire-format comparisons and reference implementations."
@@ -89,16 +94,16 @@
       "id": "verifier-evidence-reuse",
       "group": "standards-artifacts",
       "kind": "Open pull request & IETF contribution",
-      "title": "Verifier evidence: fresh verification vs explicit reuse",
-      "description": "Matched-run evidence and two single-field source-binding controls. The contribution is acknowledged in Appendix B of draft-he-agentproto-verifier-evidence-04.",
+      "title": "Verifier evidence: explicit-reuse source run and observation-boundary controls",
+      "description": "Three exploratory fixtures in PR #255 test authorized reuse and two single-field binding mismatches without marking an incomplete current verification as fresh. Builds on the V10 matched-run example and Minik Kim’s explicit-reuse control; acknowledged in Appendix B of draft-he-agentproto-verifier-evidence-04.",
       "links": [
-        {
-          "label": "Internet-Draft -04",
-          "url": "https://datatracker.ietf.org/doc/draft-he-agentproto-verifier-evidence/04/"
-        },
         {
           "label": "Pull request #255",
           "url": "https://github.com/Silentpartnercoding/minority-prophet/pull/255"
+        },
+        {
+          "label": "Internet-Draft -04",
+          "url": "https://datatracker.ietf.org/doc/draft-he-agentproto-verifier-evidence/04/"
         },
         {
           "label": "Pinned public JSON cases",
@@ -264,6 +269,152 @@
         }
       ],
       "date": "2026-12-23"
+    },
+    {
+      "id": "owasp-agentic-evidence-accountability",
+      "group": "standards-artifacts",
+      "kind": "OWASP public PR review comment",
+      "title": "Agentic Evidence: organizational accountability after attribution changes",
+      "description": "Suggested that an unchanged timing violation can still justify a hold while revised technical attribution prompts reassessment of remediation ownership. Any transfer of organizational responsibility requires its own decision and record.",
+      "links": [
+        {
+          "label": "Review comment on Dr. Islam Gouda’s PR #131",
+          "url": "https://github.com/OWASP/Agentic-Evidence/pull/131#issuecomment-8114710981"
+        }
+      ],
+      "date": "2026-12-27"
+    },
+    {
+      "id": "amep-delegation-continuity-review",
+      "group": "standards-artifacts",
+      "kind": "W3C community-group technical review",
+      "title": "AMEP delegation continuity: outside-party review",
+      "description": "With Marius Silaghi, independently read 34 delegation-continuity cases, ran both reference verifiers, and exercised four single-change mutations. The v0.3.9 run exposed a release lag; a rerun of the updated folder with v0.3.10 matched all 34 fixed answers in both verifiers.",
+      "links": [
+        {
+          "label": "W3C PR #8 review",
+          "url": "https://github.com/w3c-cg/agent-identity/pull/8#issuecomment-8102404748"
+        },
+        {
+          "label": "AMEP maintainer attribution (#289)",
+          "url": "https://github.com/stafordtituss/amep/pull/289"
+        },
+        {
+          "label": "Confirmed v0.3.10 rerun (#292)",
+          "url": "https://github.com/stafordtituss/amep/pull/292"
+        }
+      ],
+      "date": "2026-12-26"
+    },
+    {
+      "id": "scitt-ccf-tree-size-binding",
+      "group": "standards-artifacts",
+      "kind": "IETF Last Call comment",
+      "title": "SCITT consistency proofs: binding tree size to roots (§7.3)",
+      "description": "Proposed clarifying that optional tree sizes in consistency proofs must correspond to the authenticated roots being compared in the CCF COSE Receipts profile.",
+      "links": [
+        {
+          "label": "SCITT Last Call archive",
+          "url": "https://mailarchive.ietf.org/arch/msg/scitt/EvVxQUYnFFUTuAlncbwtbLzOklQ/"
+        }
+      ],
+      "date": "2026-12-23"
+    },
+    {
+      "id": "w3c-charter-review-dec16",
+      "group": "standards-artifacts",
+      "kind": "W3C charter review comments",
+      "title": "Agentic Web and Digital Policy Platform charter reviews",
+      "description": "Proposed handoff tests that separate actions blocked before dispatch from actions with unknown outcomes after dispatch, and ODRL policy tests that distinguish failed constraints from unresolved stale or absent evidence.",
+      "links": [
+        {
+          "label": "Agentic Web WG charter comment",
+          "url": "https://lists.w3.org/Archives/Public/public-review-comments/2026Dec/0005.html"
+        },
+        {
+          "label": "Digital Policy Platform WG charter comment",
+          "url": "https://lists.w3.org/Archives/Public/public-review-comments/2026Dec/0006.html"
+        }
+      ],
+      "date": "2026-12-16"
+    },
+    {
+      "id": "virginia-deq-petition-467",
+      "group": "public-comments",
+      "kind": "Virginia DEQ published public comment",
+      "title": "Cooling water accounting: source-basin net loss (Petition 467)",
+      "description": "Proposed reporting both facility net water consumption and source-basin loss, crediting return flows only when they reach the same basin within the same accounting period.",
+      "links": [
+        {
+          "label": "Virginia Regulatory Town Hall comment 243169",
+          "url": "https://www.townhall.virginia.gov/L/viewcomments.cfm?commentid=243169"
+        }
+      ],
+      "date": "2026-12-17"
+    },
+    {
+      "id": "ferc-rd27-3-computational-load",
+      "group": "public-comments",
+      "kind": "FERC public docket comment",
+      "title": "Computational load reliability standards — RD27-3-000",
+      "description": "Comments on NERC’s proposed computational-load reliability standards, filed and posted December 16, 2026 (accession 20261216-5151).",
+      "links": [
+        {
+          "label": "FERC eLibrary accession 20261216-5151",
+          "url": "https://elibrary.ferc.gov/eLibrary/docinfo?accession_Number=20261216-5151"
+        },
+        {
+          "label": "Docket filing files",
+          "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261216-5151"
+        }
+      ],
+      "date": "2026-12-16"
+    },
+    {
+      "id": "acus-public-comments-rulemaking",
+      "group": "public-comments",
+      "kind": "ACUS published public comment",
+      "title": "Processing public comments in agency rulemaking",
+      "description": "Public comment on the Administrative Conference of the United States’ project examining how agencies receive, analyze, and respond to public comments in rulemaking.",
+      "links": [
+        {
+          "label": "Official ACUS comment",
+          "url": "https://www.acus.gov/document/comment-muntaser-syed-processing-public-comments-agency-rulemaking"
+        }
+      ],
+      "date": "2026-12-01"
+    },
+    {
+      "id": "ferc-ad26-8-reliability",
+      "group": "public-comments",
+      "kind": "FERC public docket comment",
+      "title": "Reliability Technical Conference — AD26-8-000",
+      "description": "Public comment in the FERC reliability docket, submitted and posted November 24, 2026; filed November 25 (accession 20261125-5000).",
+      "links": [
+        {
+          "label": "FERC eLibrary accession 20261125-5000",
+          "url": "https://elibrary.ferc.gov/eLibrary/docinfo?accession_Number=20261125-5000"
+        },
+        {
+          "label": "Docket filing files",
+          "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261125-5000"
+        }
+      ],
+      "date": "2026-11-25"
+    },
+    {
+      "id": "acus-ai-agency-adjudication",
+      "group": "public-comments",
+      "kind": "ACUS published public comment",
+      "title": "Evidence and human review for AI-assisted agency adjudication",
+      "description": "Recommended source-linked material claims, separate human review decisions, and reviewable records that avoid repeating consequential actions in agency adjudication.",
+      "links": [
+        {
+          "label": "Official ACUS comment",
+          "url": "https://www.acus.gov/document/comment-muntaser-syed-policies-use-generative-super-intelligence-agency-adjudication"
+        }
+      ],
+      "date": "2026-11-24"
     },
     {
       "id": "jsonld-ex-vocabulary",

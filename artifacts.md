@@ -6,13 +6,13 @@ Artifacts  / Public resources
 
 # Public artifacts.
 
-Versioned test vectors, reproducibility resources, and technical artifacts from my publicly shared research and standards contributions.
+Versioned test vectors, reproducibility resources, standards contributions, and public regulatory comments from my research and technical work.
 
 Stable references.  Download versioned files and follow pinned public sources. Cite the artifact version or source revision used.
 
 Browse the catalogue
 
-[Standards contributions & test vectors (12)](https://muntasersyed.com/artifacts.html#standards-artifacts)  [Specifications & interoperability (7)](https://muntasersyed.com/artifacts.html#specifications)  [Research & reproducibility (7)](https://muntasersyed.com/artifacts.html#reproducibility)  [Release evidence & implementation contracts (7)](https://muntasersyed.com/artifacts.html#release-evidence)  [Demonstrations & hands-on materials (7)](https://muntasersyed.com/artifacts.html#demos)  [Machine-readable catalogue (JSON) →](https://muntasersyed.com/artifacts/catalogue.json)
+[Standards contributions & test vectors (16)](https://muntasersyed.com/artifacts.html#standards-artifacts)  [Public comments & filings (5)](https://muntasersyed.com/artifacts.html#public-comments)  [Specifications & interoperability (7)](https://muntasersyed.com/artifacts.html#specifications)  [Research & reproducibility (7)](https://muntasersyed.com/artifacts.html#reproducibility)  [Release evidence & implementation contracts (7)](https://muntasersyed.com/artifacts.html#release-evidence)  [Demonstrations & hands-on materials (7)](https://muntasersyed.com/artifacts.html#demos)  [Machine-readable catalogue (JSON) →](https://muntasersyed.com/artifacts/catalogue.json)
 
 Public artifacts
 
@@ -46,11 +46,11 @@ SHA-256  `3e45d2e0865e5fd54e95350002fa26d75882c3282d565c6439ce2c7febc755ac`
 
 2026-12-30 · OPEN PULL REQUEST & IETF CONTRIBUTION
 
-### Verifier evidence: fresh verification vs explicit reuse
+### Verifier evidence: explicit-reuse source run and observation-boundary controls
 
-Matched-run evidence and two single-field source-binding controls. The contribution is acknowledged in Appendix B of draft-he-agentproto-verifier-evidence-04.
+Three exploratory fixtures in PR #255 test authorized reuse and two single-field binding mismatches without marking an incomplete current verification as fresh. Builds on the V10 matched-run example and Minik Kim’s explicit-reuse control; acknowledged in Appendix B of draft-he-agentproto-verifier-evidence-04.
 
-[Internet-Draft -04 →](https://datatracker.ietf.org/doc/draft-he-agentproto-verifier-evidence/04/) [Pull request #255 →](https://github.com/Silentpartnercoding/minority-prophet/pull/255) [Pinned public JSON cases →](https://github.com/jemsbhai/minority-prophet/blob/03ebf96090bd0e18c7e95c8623b123c8cfe19828/research/verifier-evidence/contributed/muntaser-reuse-binding/cases.json) [IETF discussion →](https://mailarchive.ietf.org/arch/msg/agentproto/nS-Cznkt-e1G8E3X2BXvoUDTqw4/)
+[Pull request #255 →](https://github.com/Silentpartnercoding/minority-prophet/pull/255) [Internet-Draft -04 →](https://datatracker.ietf.org/doc/draft-he-agentproto-verifier-evidence/04/) [Pinned public JSON cases →](https://github.com/jemsbhai/minority-prophet/blob/03ebf96090bd0e18c7e95c8623b123c8cfe19828/research/verifier-evidence/contributed/muntaser-reuse-binding/cases.json) [IETF discussion →](https://mailarchive.ietf.org/arch/msg/agentproto/nS-Cznkt-e1G8E3X2BXvoUDTqw4/)
 
 2026-12-30 · IETF CONTRIBUTION
 
@@ -123,6 +123,84 @@ The CBOR tag assignment and public vendor-tree media-type registration request f
 Proposal to expose how GPU power is attributed and how much of the measurement period is covered.
 
 [Upstream issue #2863 →](https://github.com/sustainable-computing-io/kepler/issues/2863)
+
+2026-12-27 · OWASP PUBLIC PR REVIEW COMMENT
+
+### Agentic Evidence: organizational accountability after attribution changes
+
+Suggested that an unchanged timing violation can still justify a hold while revised technical attribution prompts reassessment of remediation ownership. Any transfer of organizational responsibility requires its own decision and record.
+
+[Review comment on Dr. Islam Gouda’s PR #131 →](https://github.com/OWASP/Agentic-Evidence/pull/131#issuecomment-8114710981)
+
+2026-12-26 · W3C COMMUNITY-GROUP TECHNICAL REVIEW
+
+### AMEP delegation continuity: outside-party review
+
+With Marius Silaghi, independently read 34 delegation-continuity cases, ran both reference verifiers, and exercised four single-change mutations. The v0.3.9 run exposed a release lag; a rerun of the updated folder with v0.3.10 matched all 34 fixed answers in both verifiers.
+
+[W3C PR #8 review →](https://github.com/w3c-cg/agent-identity/pull/8#issuecomment-8102404748) [AMEP maintainer attribution (#289) →](https://github.com/stafordtituss/amep/pull/289) [Confirmed v0.3.10 rerun (#292) →](https://github.com/stafordtituss/amep/pull/292)
+
+2026-12-23 · IETF LAST CALL COMMENT
+
+### SCITT consistency proofs: binding tree size to roots (§7.3)
+
+Proposed clarifying that optional tree sizes in consistency proofs must correspond to the authenticated roots being compared in the CCF COSE Receipts profile.
+
+[SCITT Last Call archive →](https://mailarchive.ietf.org/arch/msg/scitt/EvVxQUYnFFUTuAlncbwtbLzOklQ/)
+
+2026-12-16 · W3C CHARTER REVIEW COMMENTS
+
+### Agentic Web and Digital Policy Platform charter reviews
+
+Proposed handoff tests that separate actions blocked before dispatch from actions with unknown outcomes after dispatch, and ODRL policy tests that distinguish failed constraints from unresolved stale or absent evidence.
+
+[Agentic Web WG charter comment →](https://lists.w3.org/Archives/Public/public-review-comments/2026Dec/0005.html) [Digital Policy Platform WG charter comment →](https://lists.w3.org/Archives/Public/public-review-comments/2026Dec/0006.html)
+
+Public artifacts
+
+## Public comments & filings.
+
+Published individual contributions to agency consultations and public regulatory dockets.
+
+2026-12-17 · VIRGINIA DEQ PUBLISHED PUBLIC COMMENT
+
+### Cooling water accounting: source-basin net loss (Petition 467)
+
+Proposed reporting both facility net water consumption and source-basin loss, crediting return flows only when they reach the same basin within the same accounting period.
+
+[Virginia Regulatory Town Hall comment 243169 →](https://www.townhall.virginia.gov/L/viewcomments.cfm?commentid=243169)
+
+2026-12-16 · FERC PUBLIC DOCKET COMMENT
+
+### Computational load reliability standards — RD27-3-000
+
+Comments on NERC’s proposed computational-load reliability standards, filed and posted December 16, 2026 (accession 20261216-5151).
+
+[FERC eLibrary accession 20261216-5151 →](https://elibrary.ferc.gov/eLibrary/docinfo?accession_Number=20261216-5151) [Docket filing files →](https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261216-5151)
+
+2026-12-01 · ACUS PUBLISHED PUBLIC COMMENT
+
+### Processing public comments in agency rulemaking
+
+Public comment on the Administrative Conference of the United States’ project examining how agencies receive, analyze, and respond to public comments in rulemaking.
+
+[Official ACUS comment →](https://www.acus.gov/document/comment-muntaser-syed-processing-public-comments-agency-rulemaking)
+
+2026-11-25 · FERC PUBLIC DOCKET COMMENT
+
+### Reliability Technical Conference — AD26-8-000
+
+Public comment in the FERC reliability docket, submitted and posted November 24, 2026; filed November 25 (accession 20261125-5000).
+
+[FERC eLibrary accession 20261125-5000 →](https://elibrary.ferc.gov/eLibrary/docinfo?accession_Number=20261125-5000) [Docket filing files →](https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261125-5000)
+
+2026-11-24 · ACUS PUBLISHED PUBLIC COMMENT
+
+### Evidence and human review for AI-assisted agency adjudication
+
+Recommended source-linked material claims, separate human review decisions, and reviewable records that avoid repeating consequential actions in agency adjudication.
+
+[Official ACUS comment →](https://www.acus.gov/document/comment-muntaser-syed-policies-use-generative-super-intelligence-agency-adjudication)
 
 Public artifacts
 
