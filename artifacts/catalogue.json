@@ -40,6 +40,22 @@
   ],
   "entries": [
     {
+      "id": "itu-tida-wg2-d5-cumulative-limit",
+      "group": "standards-artifacts",
+      "kind": "ITU-T focus group discussion fixture",
+      "title": "FG-TIDA WG2 D5: partial progress and final settlement",
+      "description": "Submitted a cumulative-limit fixture distinguishing confirmed partial progress, final settlement and definite overage while preserving unrelated reservations. Open for WG2 discussion; incorporation into a deliverable is not claimed.",
+      "links": [
+        {
+          "label": "Public WG2 fixture proposal #37",
+          "url": "https://github.com/fg-tida-wg2/wg2-ibea-charter/issues/37"
+        }
+      ],
+      "version": "0.1",
+      "date": "2027-01-01",
+      "contributor": "Muntaser Syed"
+    },
+    {
       "id": "w3c-shared-restore-points-v010",
       "group": "standards-artifacts",
       "kind": "Data-only vectors",

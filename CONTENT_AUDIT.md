@@ -1147,3 +1147,8 @@ Validation after the approved changes:
 ## January 1, 2027 — Shared and separate restoration-point controls
 
 - Added one data-only synthetic fixture with 18 matched pairs (36 cases) and eight separately scoped left-effect verdicts. Two independent checks matched all expectations. The fixture credits Muntaser Syed, Xinghua Zhao and Venkat Chintha for their distinct contributions. SHA-256: `926b1ee42607b22f98a954f90aad3b44161f46508a4227bd8a17474a87434aa5`. Prior artifacts unchanged. No private proofs, experimental implementation or other unpublished materials included.
+
+
+## January 1, 2027 — FG-TIDA WG2 cumulative-limit discussion fixture
+
+- Added the public [WG2 D5 discussion fixture #37](https://github.com/fg-tida-wg2/wg2-ibea-charter/issues/37), posted January 1 by Muntaser Syed (jemsbhai), distinguishing partial progress, final settlement and definite overage while preserving unrelated reservations. The issue is open; no adoption or deliverable incorporation is claimed. The catalogue now contains 65 records. All existing artifacts and hashes are preserved.

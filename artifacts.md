@@ -12,13 +12,23 @@ Stable references.  Download versioned files and follow pinned public sources. C
 
 Browse the catalogue
 
-[Standards contributions & test vectors (24)](https://muntasersyed.com/artifacts.html#standards-artifacts)  [Public comments & filings (5)](https://muntasersyed.com/artifacts.html#public-comments)  [Specifications & interoperability (7)](https://muntasersyed.com/artifacts.html#specifications)  [Research & reproducibility (7)](https://muntasersyed.com/artifacts.html#reproducibility)  [Release evidence & implementation contracts (7)](https://muntasersyed.com/artifacts.html#release-evidence)  [Demonstrations & hands-on materials (7)](https://muntasersyed.com/artifacts.html#demos)  [Open-source contributions (7)](https://muntasersyed.com/artifacts.html#open-source-contributions)  [Machine-readable catalogue (JSON) →](https://muntasersyed.com/artifacts/catalogue.json)
+[Standards contributions & test vectors (25)](https://muntasersyed.com/artifacts.html#standards-artifacts)  [Public comments & filings (5)](https://muntasersyed.com/artifacts.html#public-comments)  [Specifications & interoperability (7)](https://muntasersyed.com/artifacts.html#specifications)  [Research & reproducibility (7)](https://muntasersyed.com/artifacts.html#reproducibility)  [Release evidence & implementation contracts (7)](https://muntasersyed.com/artifacts.html#release-evidence)  [Demonstrations & hands-on materials (7)](https://muntasersyed.com/artifacts.html#demos)  [Open-source contributions (7)](https://muntasersyed.com/artifacts.html#open-source-contributions)  [Machine-readable catalogue (JSON) →](https://muntasersyed.com/artifacts/catalogue.json)
 
 Public artifacts
 
 ## Standards contributions & test vectors.
 
 Public test fixtures, proposals and independent checks in standards discussions.
+
+2027-01-01 · 0.1 · ITU-T FOCUS GROUP DISCUSSION FIXTURE
+
+### FG-TIDA WG2 D5: partial progress and final settlement
+
+Submitted a cumulative-limit fixture distinguishing confirmed partial progress, final settlement and definite overage while preserving unrelated reservations. Open for WG2 discussion; incorporation into a deliverable is not claimed.
+
+Contributor:  Muntaser Syed.
+
+[Public WG2 fixture proposal #37 →](https://github.com/fg-tida-wg2/wg2-ibea-charter/issues/37)
 
 2027-01-01 · 0.1.0 · DATA-ONLY VECTORS
 
