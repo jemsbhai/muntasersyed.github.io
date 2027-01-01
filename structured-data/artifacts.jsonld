@@ -23,7 +23,7 @@
       "@type": "ItemList",
       "@id": "https://muntasersyed.com/artifacts.html#catalogue",
       "name": "Public artifacts catalogue",
-      "numberOfItems": 49,
+      "numberOfItems": 62,
       "itemListElement": [
         {
           "@type": "ListItem",
@@ -154,7 +154,7 @@
             "@type": "CreativeWork",
             "@id": "https://muntasersyed.com/artifacts.html#w3c-live-network-restoration",
             "name": "Live-network restoration: competence and epoch evidence",
-            "description": "Matched controls for competence-history completeness, policy-scoped coverage and authorized carry/reset at policy-epoch transitions.",
+            "description": "Independent reconstruction of 29 declared cases and matched controls for restoration authority, separately authorized partial recovery, grant expiry, competence freshness, history completeness, policy-scoped coverage and policy-epoch transitions.",
             "genre": "W3C community-group contribution",
             "url": "https://lists.w3.org/Archives/Public/public-agent-identity/2026Dec/0070.html",
             "datePublished": "2026-12-31"
@@ -522,7 +522,7 @@
             "description": "Examples of time-to-live, curve ensembles, as-of windows, survival learning and replacement-risk forecasts.",
             "genre": "Versioned technical guide",
             "url": "https://github.com/jemsbhai/chronofy/blob/dedfd210ac4f3b38984c31bb42f648b97e2dc7e0/docs/temporal/README.md",
-            "version": "Python 0.2.0 / MCP 0.1.0"
+            "version": "Python 0.2.0 / npm 0.2.0 / MCP 0.1.0"
           }
         },
         {
@@ -642,7 +642,7 @@
             "@type": "CreativeWork",
             "@id": "https://muntasersyed.com/artifacts.html#kvrm-implementation",
             "name": "KVRM: registry-constrained decisions",
-            "description": "Registry-based action selection with explicit abstention and deterministic validation.",
+            "description": "Registry-based action selection with explicit abstention and deterministic validation. Upstream CLI verification integration and Z3 regression tests.",
             "genre": "Public implementation",
             "url": "https://github.com/jemsbhai/KVRM/blob/5f1cbef86fc42cc237fb71291d7348bfe00ceed1/README.md"
           }
@@ -657,6 +657,175 @@
             "description": "Public QR encoding and decoding implementations with interactive and command-line examples.",
             "genre": "Public packages and examples",
             "url": "https://github.com/jemsbhai/multispecqr/blob/08063b6b6c2d62a081305f7e784c3b6180074b40/README.md"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 50,
+          "item": {
+            "@type": "CreativeWork",
+            "@id": "https://muntasersyed.com/artifacts.html#mlcommons-power-log-merge",
+            "name": "MLCommons Power: multi-analyzer log merging",
+            "description": "Reproduced 64 of 65 comparison rows and distinguished missing analyzer readings from measured power magnitude in the merge behavior.",
+            "genre": "Public technical review",
+            "url": "https://github.com/mlcommons/power-dev/issues/329#issuecomment-7845195050",
+            "datePublished": "2026-12-18"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 51,
+          "item": {
+            "@type": "CreativeWork",
+            "@id": "https://muntasersyed.com/artifacts.html#snon-fractional-second-precision",
+            "name": "SNON 4.1: fractional-second precision",
+            "description": "Proposed stating the existing precision limit in the specification prose to align documentation with schema validation.",
+            "genre": "Public specification comment",
+            "url": "https://github.com/dslik/snon-spec/issues/18#issuecomment-7845195210",
+            "datePublished": "2026-12-18"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 52,
+          "item": {
+            "@type": "CreativeWork",
+            "@id": "https://muntasersyed.com/artifacts.html#jsonld-context-integrity",
+            "name": "JSON-LD context integrity and pinning",
+            "description": "Contributed implementation feedback on remote-context byte integrity, URL fragment and query approaches, custom loader behavior, @sri and context/import pinning.",
+            "genre": "W3C public technical discussions",
+            "url": "https://github.com/w3c/json-ld-bp/issues/79",
+            "datePublished": "2026-12-06"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 53,
+          "item": {
+            "@type": "CreativeWork",
+            "@id": "https://muntasersyed.com/artifacts.html#jsonld-ex-sosa-ssn",
+            "name": "JSON-LD-Ex in SOSA/SSN",
+            "description": "Reviewed the proposed JSON-LD-Ex entry for the SOSA/SSN usage report and its treatment of semantic annotations.",
+            "genre": "Public usage-report discussion",
+            "url": "https://github.com/jemsbhai/jsonld-ex/issues/1",
+            "datePublished": "2026-12-11"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 54,
+          "item": {
+            "@type": "CreativeWork",
+            "@id": "https://muntasersyed.com/artifacts.html#cbor-rfc8949-errata-feedback",
+            "name": "RFC 8949: CBOR errata implementation feedback",
+            "description": "Shared Python and Rust implementation feedback on equivalent integer and bignum map keys, and zero-length bignum byte strings, in the RFC 8949 errata discussions.",
+            "genre": "IETF implementation feedback",
+            "url": "https://mailarchive.ietf.org/arch/msg/cbor/Xle89hpfWgLpxUdQw5sGkmr-k4A/",
+            "datePublished": "2026-12-25"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 55,
+          "item": {
+            "@type": "CreativeWork",
+            "@id": "https://muntasersyed.com/artifacts.html#w3c-procurement-evidence",
+            "name": "Procurement: evidence and organizational clearance",
+            "description": "Contributed to the procurement evidence and clearance discussion and offered further independent evaluation.",
+            "genre": "W3C community-group discussion",
+            "url": "https://lists.w3.org/Archives/Public/public-agent-identity/2026Dec/0032.html",
+            "datePublished": "2026-12-27"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 56,
+          "item": {
+            "@type": "CreativeWork",
+            "@id": "https://muntasersyed.com/artifacts.html#awesome-mcp-server-listings",
+            "name": "MCP server catalogue submissions",
+            "description": "Submitted the MCP-Edge, Chronofy MCP, JSON-LD-Ex and Pollard server listings to Awesome MCP Servers.",
+            "genre": "Four open pull requests",
+            "url": "https://github.com/punkpeye/awesome-mcp-servers/pull/25106",
+            "datePublished": "2026-12-27"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 57,
+          "item": {
+            "@type": "CreativeWork",
+            "@id": "https://muntasersyed.com/artifacts.html#personal-finance-skill-upstream",
+            "name": "Personal Finance Skill: upstream engineering",
+            "description": "Improved demo-data isolation, credential handling, settings validation, account freshness, import provenance, dashboard edits, forecasts and recurring identifiers; submitted follow-up regression and validation changes.",
+            "genre": "Four merged pull requests and one open follow-up",
+            "url": "https://github.com/askmikeai/personal-finance-skill/issues/5",
+            "datePublished": "2026-12-30"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 58,
+          "item": {
+            "@type": "CreativeWork",
+            "@id": "https://muntasersyed.com/artifacts.html#gatehouse-upstream",
+            "name": "Gatehouse: evidence plane and offline replay",
+            "description": "Contributed Pollard evidence ledgers, registry firewall, intake integration, seals, offline replay machinery and documentation to the collaborative Gatehouse project.",
+            "genre": "Four merged pull requests",
+            "url": "https://github.com/b-urge/gatehouse/pull/1",
+            "datePublished": "2026-08-28"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 59,
+          "item": {
+            "@type": "CreativeWork",
+            "@id": "https://muntasersyed.com/artifacts.html#yelp-v2-upstream",
+            "name": "Yelp-v2: multilingual speech and group chat",
+            "description": "Contributed multilingual translation, speech synthesis and recognition, API integration, group chat changes and documentation.",
+            "genre": "Ten merged pull requests",
+            "url": "https://github.com/ammihir/yelp-v2/pull/1",
+            "datePublished": "2025-12-17"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 60,
+          "item": {
+            "@type": "CreativeWork",
+            "@id": "https://muntasersyed.com/artifacts.html#early-open-source-contributions",
+            "name": "Early collaborative open-source contributions",
+            "description": "Code updates to Dragon Bank and documentation maintenance for Be the Change.",
+            "genre": "Two merged pull requests",
+            "url": "https://github.com/ebtesam25/bethechange/pull/1",
+            "datePublished": "2020-12-23"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 61,
+          "item": {
+            "@type": "CreativeWork",
+            "@id": "https://muntasersyed.com/artifacts.html#pepy-pollard-metadata",
+            "name": "Pepy: Pollard package metadata",
+            "description": "Reported an author-field synchronization issue for the publicly indexed Pollard package.",
+            "genre": "Open upstream issue",
+            "url": "https://github.com/psincraian/pepy/issues/786",
+            "datePublished": "2026-07-27"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 62,
+          "item": {
+            "@type": "CreativeWork",
+            "@id": "https://muntasersyed.com/artifacts.html#vcon-mcp-tadhack",
+            "name": "vCon MCP: TADHack MongoDB and JSON-LD-Ex integration",
+            "description": "Contributed the MongoDB backend and JSON-LD-Ex integration for vCon MCP, merged April 14 after the February 13 submission.",
+            "genre": "Merged pull request",
+            "url": "https://github.com/vcon-dev/vcon-mcp/pull/30",
+            "datePublished": "2026-04-14"
           }
         }
       ]

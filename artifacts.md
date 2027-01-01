@@ -12,7 +12,7 @@ Stable references.  Download versioned files and follow pinned public sources. C
 
 Browse the catalogue
 
-[Standards contributions & test vectors (16)](https://muntasersyed.com/artifacts.html#standards-artifacts)  [Public comments & filings (5)](https://muntasersyed.com/artifacts.html#public-comments)  [Specifications & interoperability (7)](https://muntasersyed.com/artifacts.html#specifications)  [Research & reproducibility (7)](https://muntasersyed.com/artifacts.html#reproducibility)  [Release evidence & implementation contracts (7)](https://muntasersyed.com/artifacts.html#release-evidence)  [Demonstrations & hands-on materials (7)](https://muntasersyed.com/artifacts.html#demos)  [Machine-readable catalogue (JSON) →](https://muntasersyed.com/artifacts/catalogue.json)
+[Standards contributions & test vectors (22)](https://muntasersyed.com/artifacts.html#standards-artifacts)  [Public comments & filings (5)](https://muntasersyed.com/artifacts.html#public-comments)  [Specifications & interoperability (7)](https://muntasersyed.com/artifacts.html#specifications)  [Research & reproducibility (7)](https://muntasersyed.com/artifacts.html#reproducibility)  [Release evidence & implementation contracts (7)](https://muntasersyed.com/artifacts.html#release-evidence)  [Demonstrations & hands-on materials (7)](https://muntasersyed.com/artifacts.html#demos)  [Open-source contributions (7)](https://muntasersyed.com/artifacts.html#open-source-contributions)  [Machine-readable catalogue (JSON) →](https://muntasersyed.com/artifacts/catalogue.json)
 
 Public artifacts
 
@@ -50,7 +50,7 @@ SHA-256  `3e45d2e0865e5fd54e95350002fa26d75882c3282d565c6439ce2c7febc755ac`
 
 Three exploratory fixtures in PR #255 test authorized reuse and two single-field binding mismatches without marking an incomplete current verification as fresh. Builds on the V10 matched-run example and Minik Kim’s explicit-reuse control; acknowledged in Appendix B of draft-he-agentproto-verifier-evidence-04.
 
-[Pull request #255 →](https://github.com/Silentpartnercoding/minority-prophet/pull/255) [Internet-Draft -04 →](https://datatracker.ietf.org/doc/draft-he-agentproto-verifier-evidence/04/) [Pinned public JSON cases →](https://github.com/jemsbhai/minority-prophet/blob/03ebf96090bd0e18c7e95c8623b123c8cfe19828/research/verifier-evidence/contributed/muntaser-reuse-binding/cases.json) [IETF discussion →](https://mailarchive.ietf.org/arch/msg/agentproto/nS-Cznkt-e1G8E3X2BXvoUDTqw4/)
+[Pull request #255 →](https://github.com/Silentpartnercoding/minority-prophet/pull/255) [Internet-Draft -04 →](https://datatracker.ietf.org/doc/draft-he-agentproto-verifier-evidence/04/) [Pinned public JSON cases →](https://github.com/jemsbhai/minority-prophet/blob/03ebf96090bd0e18c7e95c8623b123c8cfe19828/research/verifier-evidence/contributed/muntaser-reuse-binding/cases.json) [IETF discussion →](https://mailarchive.ietf.org/arch/msg/agentproto/nS-Cznkt-e1G8E3X2BXvoUDTqw4/) [Original source-run and boundary proposal →](https://mailarchive.ietf.org/arch/msg/agentproto/FYGuHVFMNpKLOybZZYgTUlg6GD0/)
 
 2026-12-30 · IETF CONTRIBUTION
 
@@ -96,9 +96,9 @@ Technical contribution to the ARPP discussion on separately acting agents associ
 
 ### Live-network restoration: competence and epoch evidence
 
-Matched controls for competence-history completeness, policy-scoped coverage and authorized carry/reset at policy-epoch transitions.
+Independent reconstruction of 29 declared cases and matched controls for restoration authority, separately authorized partial recovery, grant expiry, competence freshness, history completeness, policy-scoped coverage and policy-epoch transitions.
 
-[Omission and ordering controls →](https://lists.w3.org/Archives/Public/public-agent-identity/2026Dec/0070.html) [Coverage interval →](https://lists.w3.org/Archives/Public/public-agent-identity/2026Dec/0071.html) [Epoch-transition controls →](https://lists.w3.org/Archives/Public/public-agent-identity/2026Dec/0073.html) [Remediation ordering →](https://lists.w3.org/Archives/Public/public-agent-identity/2026Dec/0060.html)
+[Omission and ordering controls →](https://lists.w3.org/Archives/Public/public-agent-identity/2026Dec/0070.html) [Coverage interval →](https://lists.w3.org/Archives/Public/public-agent-identity/2026Dec/0071.html) [Epoch-transition controls →](https://lists.w3.org/Archives/Public/public-agent-identity/2026Dec/0073.html) [Remediation ordering →](https://lists.w3.org/Archives/Public/public-agent-identity/2026Dec/0060.html) [Restoration authority and appropriateness →](https://lists.w3.org/Archives/Public/public-agent-identity/2026Dec/0040.html) [Atomic and separately authorized restoration →](https://lists.w3.org/Archives/Public/public-agent-identity/2026Dec/0048.html) [Grant expiry and competence freshness →](https://lists.w3.org/Archives/Public/public-agent-identity/2026Dec/0056.html) [Separate remediation conditions →](https://lists.w3.org/Archives/Public/public-agent-identity/2026Dec/0058.html)
 
 2026-12-24 · W3C COMMUNITY-GROUP CONTRIBUTION
 
@@ -114,7 +114,7 @@ Matched synthetic controls distinguish timestamping an entire signed approval fr
 
 The CBOR tag assignment and public vendor-tree media-type registration request for CBOR-LD-Ex.
 
-[IANA CBOR Tags registry →](https://www.iana.org/assignments/cbor-tags) [Public media-type request →](https://mailarchive.ietf.org/arch/msg/media-types/jM3p5ZI98O2ouOvvOzsdH5-qzpY/) [Referenced formal model v0.4.6 →](https://github.com/jemsbhai/cbor-ld-ex/blob/d6c61ef8e179b57748c4c28f1fc22729aad1b605/spec/FORMAL_MODEL.md)
+[IANA CBOR Tags registry →](https://www.iana.org/assignments/cbor-tags) [Public media-type request →](https://mailarchive.ietf.org/arch/msg/media-types/jM3p5ZI98O2ouOvvOzsdH5-qzpY/) [Referenced formal model v0.4.6 →](https://github.com/jemsbhai/cbor-ld-ex/blob/d6c61ef8e179b57748c4c28f1fc22729aad1b605/spec/FORMAL_MODEL.md) [Direct IANA tag assignment →](https://www.iana.org/assignments/cbor-tags/template/60100)
 
 2026-12-23 · OPEN UPSTREAM ISSUE
 
@@ -155,6 +155,54 @@ Proposed clarifying that optional tree sizes in consistency proofs must correspo
 Proposed handoff tests that separate actions blocked before dispatch from actions with unknown outcomes after dispatch, and ODRL policy tests that distinguish failed constraints from unresolved stale or absent evidence.
 
 [Agentic Web WG charter comment →](https://lists.w3.org/Archives/Public/public-review-comments/2026Dec/0005.html) [Digital Policy Platform WG charter comment →](https://lists.w3.org/Archives/Public/public-review-comments/2026Dec/0006.html)
+
+2026-12-18 · PUBLIC TECHNICAL REVIEW
+
+### MLCommons Power: multi-analyzer log merging
+
+Reproduced 64 of 65 comparison rows and distinguished missing analyzer readings from measured power magnitude in the merge behavior.
+
+[MLCommons Power #329 comment →](https://github.com/mlcommons/power-dev/issues/329#issuecomment-7845195050)
+
+2026-12-18 · PUBLIC SPECIFICATION COMMENT
+
+### SNON 4.1: fractional-second precision
+
+Proposed stating the existing precision limit in the specification prose to align documentation with schema validation.
+
+[SNON #18 comment →](https://github.com/dslik/snon-spec/issues/18#issuecomment-7845195210)
+
+2026-12-06 · W3C PUBLIC TECHNICAL DISCUSSIONS
+
+### JSON-LD context integrity and pinning
+
+Contributed implementation feedback on remote-context byte integrity, URL fragment and query approaches, custom loader behavior, @sri and context/import pinning.
+
+[Context integrity approaches →](https://github.com/w3c/json-ld-bp/issues/79) [@sri →](https://github.com/w3c/json-ld-bp/issues/80) [URL fragment →](https://github.com/w3c/json-ld-bp/issues/82) [URL query →](https://github.com/w3c/json-ld-bp/issues/96) [Context and import pinning →](https://github.com/w3c/json-ld-syntax/issues/422)
+
+2026-12-11 · PUBLIC USAGE-REPORT DISCUSSION
+
+### JSON-LD-Ex in SOSA/SSN
+
+Reviewed the proposed JSON-LD-Ex entry for the SOSA/SSN usage report and its treatment of semantic annotations.
+
+[Public usage-report discussion →](https://github.com/jemsbhai/jsonld-ex/issues/1)
+
+2026-12-25 · IETF IMPLEMENTATION FEEDBACK
+
+### RFC 8949: CBOR errata implementation feedback
+
+Shared Python and Rust implementation feedback on equivalent integer and bignum map keys, and zero-length bignum byte strings, in the RFC 8949 errata discussions.
+
+[Erratum 9435 discussion →](https://mailarchive.ietf.org/arch/msg/cbor/Xle89hpfWgLpxUdQw5sGkmr-k4A/) [Erratum 9436 discussion →](https://mailarchive.ietf.org/arch/msg/cbor/uLtfvSfxAtwB-VD3hmnbtmF0By8/) [RFC Editor erratum 9435 →](https://www.rfc-editor.org/errata/eid9435) [RFC Editor erratum 9436 →](https://www.rfc-editor.org/errata/eid9436)
+
+2026-12-27 · W3C COMMUNITY-GROUP DISCUSSION
+
+### Procurement: evidence and organizational clearance
+
+Contributed to the procurement evidence and clearance discussion and offered further independent evaluation.
+
+[Public discussion →](https://lists.w3.org/Archives/Public/public-agent-identity/2026Dec/0032.html)
 
 Public artifacts
 
@@ -254,7 +302,7 @@ REFERENCE IMPLEMENTATION
 
 Reference framework for bridging MCP to constrained IoT transports, including gateway implementation and device-tier design.
 
-[Pinned implementation and examples →](https://github.com/jemsbhai/mcp-edge/blob/11bfdabefdd58f25f37acec58c8613cbcb1db11b/README.md)
+[Pinned implementation and examples →](https://github.com/jemsbhai/mcp-edge/blob/11bfdabefdd58f25f37acec58c8613cbcb1db11b/README.md) [Device testing and CI discussion →](https://github.com/jemsbhai/mcp-edge/issues/1)
 
 PUBLIC RESEARCH PROTOTYPE
 
@@ -348,13 +396,13 @@ Release record for Python, Rust, JavaScript, Java and biology packages, includin
 
 [Pinned release evidence →](https://github.com/jemsbhai/hashrope/blob/6c93eadac21116f287f51d25a9bdc788b13c4a32/releases/0.3.4/README.md) [Java implementation →](https://github.com/jemsbhai/hashrope-java/blob/30ef7aaf5d42dafb8bff6dd28afd05be8489ecb7/README.md) [Biology implementation →](https://github.com/jemsbhai/hashrope-bio/blob/f48e3540fc1e569cbf06e26db756ec3020332f96/README.md)
 
-PYTHON 0.2.0 / MCP 0.1.0 · VERSIONED TECHNICAL GUIDE
+PYTHON 0.2.0 / NPM 0.2.0 / MCP 0.1.0 · VERSIONED TECHNICAL GUIDE
 
 ### Chronofy: temporal-policy reference
 
 Examples of time-to-live, curve ensembles, as-of windows, survival learning and replacement-risk forecasts.
 
-[Pinned temporal guide →](https://github.com/jemsbhai/chronofy/blob/dedfd210ac4f3b38984c31bb42f648b97e2dc7e0/docs/temporal/README.md) [Read-only Chronofy MCP examples →](https://github.com/jemsbhai/chronofy-mcp/blob/fd34754d779221c89cc1c743b3be15f15c234c3f/README.md)
+[Pinned temporal guide →](https://github.com/jemsbhai/chronofy/blob/dedfd210ac4f3b38984c31bb42f648b97e2dc7e0/docs/temporal/README.md) [Read-only Chronofy MCP examples →](https://github.com/jemsbhai/chronofy-mcp/blob/fd34754d779221c89cc1c743b3be15f15c234c3f/README.md) [Python 0.2.0 registry record →](https://pypi.org/pypi/chronofy/0.2.0/json) [npm 0.2.0 registry record →](https://registry.npmjs.org/chronofy/0.2.0)
 
 0.2.0 · EVIDENCE AND STATISTICAL SPECIFICATION
 
@@ -438,9 +486,9 @@ PUBLIC IMPLEMENTATION
 
 ### KVRM: registry-constrained decisions
 
-Registry-based action selection with explicit abstention and deterministic validation.
+Registry-based action selection with explicit abstention and deterministic validation. Upstream CLI verification integration and Z3 regression tests.
 
-[Pinned reference implementation →](https://github.com/jemsbhai/KVRM/blob/5f1cbef86fc42cc237fb71291d7348bfe00ceed1/README.md)
+[Pinned reference implementation →](https://github.com/jemsbhai/KVRM/blob/5f1cbef86fc42cc237fb71291d7348bfe00ceed1/README.md) [Merged Z3 verification PR #1 →](https://github.com/robertcprice/KVRM/pull/1)
 
 PUBLIC PACKAGES AND EXAMPLES
 
@@ -449,3 +497,65 @@ PUBLIC PACKAGES AND EXAMPLES
 Public QR encoding and decoding implementations with interactive and command-line examples.
 
 [MultiSpecQR examples →](https://github.com/jemsbhai/multispecqr/blob/08063b6b6c2d62a081305f7e784c3b6180074b40/README.md) [StegaQR examples →](https://github.com/jemsbhai/stegaQR/blob/e4ab348bca7233f6bd6fd30b23c4fd397c01d2e0/README.md)
+
+Public artifacts
+
+## Open-source contributions.
+
+Public upstream fixes, integrations, review contributions and collaborative engineering.
+
+2026-12-27 · FOUR OPEN PULL REQUESTS
+
+### MCP server catalogue submissions
+
+Submitted the MCP-Edge, Chronofy MCP, JSON-LD-Ex and Pollard server listings to Awesome MCP Servers.
+
+[MCP-Edge #25106 →](https://github.com/punkpeye/awesome-mcp-servers/pull/25106) [Chronofy MCP #25088 →](https://github.com/punkpeye/awesome-mcp-servers/pull/25088) [JSON-LD-Ex #25087 →](https://github.com/punkpeye/awesome-mcp-servers/pull/25087) [Pollard #25086 →](https://github.com/punkpeye/awesome-mcp-servers/pull/25086)
+
+2026-12-30 · FOUR MERGED PULL REQUESTS AND ONE OPEN FOLLOW-UP
+
+### Personal Finance Skill: upstream engineering
+
+Improved demo-data isolation, credential handling, settings validation, account freshness, import provenance, dashboard edits, forecasts and recurring identifiers; submitted follow-up regression and validation changes.
+
+[Maintainer follow-up #5 →](https://github.com/askmikeai/personal-finance-skill/issues/5) [Merged PR #1 →](https://github.com/askmikeai/personal-finance-skill/pull/1) [Merged PR #2 →](https://github.com/askmikeai/personal-finance-skill/pull/2) [Merged PR #3 →](https://github.com/askmikeai/personal-finance-skill/pull/3) [Merged PR #4 →](https://github.com/askmikeai/personal-finance-skill/pull/4) [Open follow-up #19 →](https://github.com/askmikeai/personal-finance-skill/pull/19)
+
+2026-08-28 · FOUR MERGED PULL REQUESTS
+
+### Gatehouse: evidence plane and offline replay
+
+Contributed Pollard evidence ledgers, registry firewall, intake integration, seals, offline replay machinery and documentation to the collaborative Gatehouse project.
+
+[Merged PR #1 →](https://github.com/b-urge/gatehouse/pull/1) [Merged PR #2 →](https://github.com/b-urge/gatehouse/pull/2) [Merged PR #3 →](https://github.com/b-urge/gatehouse/pull/3) [Merged PR #4 →](https://github.com/b-urge/gatehouse/pull/4)
+
+2025-12-17 · TEN MERGED PULL REQUESTS
+
+### Yelp-v2: multilingual speech and group chat
+
+Contributed multilingual translation, speech synthesis and recognition, API integration, group chat changes and documentation.
+
+[Merged PR #1 →](https://github.com/ammihir/yelp-v2/pull/1) [Merged PR #2 →](https://github.com/ammihir/yelp-v2/pull/2) [Merged PR #3 →](https://github.com/ammihir/yelp-v2/pull/3) [Merged PR #4 →](https://github.com/ammihir/yelp-v2/pull/4) [Merged PR #5 →](https://github.com/ammihir/yelp-v2/pull/5) [Merged PR #6 →](https://github.com/ammihir/yelp-v2/pull/6) [Merged PR #7 →](https://github.com/ammihir/yelp-v2/pull/7) [Merged PR #8 →](https://github.com/ammihir/yelp-v2/pull/8) [Merged PR #9 →](https://github.com/ammihir/yelp-v2/pull/9) [Merged PR #10 →](https://github.com/ammihir/yelp-v2/pull/10)
+
+2020-12-23 · TWO MERGED PULL REQUESTS
+
+### Early collaborative open-source contributions
+
+Code updates to Dragon Bank and documentation maintenance for Be the Change.
+
+[Be the Change #1 (2020) →](https://github.com/ebtesam25/bethechange/pull/1) [Dragon Bank #1 (2018) →](https://github.com/FIT-X/DragonHacks2018-Core-Dragon-Bank/pull/1)
+
+2026-07-27 · OPEN UPSTREAM ISSUE
+
+### Pepy: Pollard package metadata
+
+Reported an author-field synchronization issue for the publicly indexed Pollard package.
+
+[Pepy #786 →](https://github.com/psincraian/pepy/issues/786)
+
+2026-04-14 · MERGED PULL REQUEST
+
+### vCon MCP: TADHack MongoDB and JSON-LD-Ex integration
+
+Contributed the MongoDB backend and JSON-LD-Ex integration for vCon MCP, merged April 14 after the February 13 submission.
+
+[Merged PR #30 →](https://github.com/vcon-dev/vcon-mcp/pull/30) [Official TADHack results →](https://blog.tadhack.com/2026/03/30/vconic-tadhack-results/)

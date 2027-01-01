@@ -32,7 +32,7 @@
       "@id": "https://muntasersyed.com/projects.html#webpage",
       "url": "https://muntasersyed.com/projects.html",
       "name": "Projects and Innovation | Muntaser Syed",
-      "dateModified": "2026-12-29",
+      "dateModified": "2026-12-31",
       "description": "Research repositories, current builds, hackathon portfolios, and applied AI projects by Muntaser Syed.",
       "isPartOf": {
         "@id": "https://muntasersyed.com/#website"
@@ -446,7 +446,6 @@
               "@id": "https://muntasersyed.com/#person"
             },
             "programmingLanguage": "Python",
-            "codeRepository": "https://github.com/jemsbhai/mlpowermeter",
             "creativeWorkStatus": "Research in progress",
             "@id": "https://muntasersyed.com/projects.html#mlpowermeter"
           }

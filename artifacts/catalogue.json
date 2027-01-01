@@ -31,6 +31,11 @@
       "id": "demos",
       "title": "Demonstrations & hands-on materials",
       "description": "Publicly released interactive examples, workshop resources and prototypes."
+    },
+    {
+      "id": "open-source-contributions",
+      "title": "Open-source contributions",
+      "description": "Public upstream fixes, integrations, review contributions and collaborative engineering."
     }
   ],
   "entries": [
@@ -112,6 +117,10 @@
         {
           "label": "IETF discussion",
           "url": "https://mailarchive.ietf.org/arch/msg/agentproto/nS-Cznkt-e1G8E3X2BXvoUDTqw4/"
+        },
+        {
+          "label": "Original source-run and boundary proposal",
+          "url": "https://mailarchive.ietf.org/arch/msg/agentproto/FYGuHVFMNpKLOybZZYgTUlg6GD0/"
         }
       ],
       "date": "2026-12-30"
@@ -199,7 +208,7 @@
       "group": "standards-artifacts",
       "kind": "W3C community-group contribution",
       "title": "Live-network restoration: competence and epoch evidence",
-      "description": "Matched controls for competence-history completeness, policy-scoped coverage and authorized carry/reset at policy-epoch transitions.",
+      "description": "Independent reconstruction of 29 declared cases and matched controls for restoration authority, separately authorized partial recovery, grant expiry, competence freshness, history completeness, policy-scoped coverage and policy-epoch transitions.",
       "links": [
         {
           "label": "Omission and ordering controls",
@@ -216,6 +225,22 @@
         {
           "label": "Remediation ordering",
           "url": "https://lists.w3.org/Archives/Public/public-agent-identity/2026Dec/0060.html"
+        },
+        {
+          "label": "Restoration authority and appropriateness",
+          "url": "https://lists.w3.org/Archives/Public/public-agent-identity/2026Dec/0040.html"
+        },
+        {
+          "label": "Atomic and separately authorized restoration",
+          "url": "https://lists.w3.org/Archives/Public/public-agent-identity/2026Dec/0048.html"
+        },
+        {
+          "label": "Grant expiry and competence freshness",
+          "url": "https://lists.w3.org/Archives/Public/public-agent-identity/2026Dec/0056.html"
+        },
+        {
+          "label": "Separate remediation conditions",
+          "url": "https://lists.w3.org/Archives/Public/public-agent-identity/2026Dec/0058.html"
         }
       ],
       "date": "2026-12-31"
@@ -252,6 +277,10 @@
         {
           "label": "Referenced formal model v0.4.6",
           "url": "https://github.com/jemsbhai/cbor-ld-ex/blob/d6c61ef8e179b57748c4c28f1fc22729aad1b605/spec/FORMAL_MODEL.md"
+        },
+        {
+          "label": "Direct IANA tag assignment",
+          "url": "https://www.iana.org/assignments/cbor-tags/template/60100"
         }
       ],
       "date": "2026-11-25"
@@ -497,6 +526,10 @@
         {
           "label": "Pinned implementation and examples",
           "url": "https://github.com/jemsbhai/mcp-edge/blob/11bfdabefdd58f25f37acec58c8613cbcb1db11b/README.md"
+        },
+        {
+          "label": "Device testing and CI discussion",
+          "url": "https://github.com/jemsbhai/mcp-edge/issues/1"
         }
       ]
     },
@@ -658,9 +691,17 @@
         {
           "label": "Read-only Chronofy MCP examples",
           "url": "https://github.com/jemsbhai/chronofy-mcp/blob/fd34754d779221c89cc1c743b3be15f15c234c3f/README.md"
+        },
+        {
+          "label": "Python 0.2.0 registry record",
+          "url": "https://pypi.org/pypi/chronofy/0.2.0/json"
+        },
+        {
+          "label": "npm 0.2.0 registry record",
+          "url": "https://registry.npmjs.org/chronofy/0.2.0"
         }
       ],
-      "version": "Python 0.2.0 / MCP 0.1.0"
+      "version": "Python 0.2.0 / npm 0.2.0 / MCP 0.1.0"
     },
     {
       "id": "epicormic-evidence-format",
@@ -790,11 +831,15 @@
       "group": "demos",
       "kind": "Public implementation",
       "title": "KVRM: registry-constrained decisions",
-      "description": "Registry-based action selection with explicit abstention and deterministic validation.",
+      "description": "Registry-based action selection with explicit abstention and deterministic validation. Upstream CLI verification integration and Z3 regression tests.",
       "links": [
         {
           "label": "Pinned reference implementation",
           "url": "https://github.com/jemsbhai/KVRM/blob/5f1cbef86fc42cc237fb71291d7348bfe00ceed1/README.md"
+        },
+        {
+          "label": "Merged Z3 verification PR #1",
+          "url": "https://github.com/robertcprice/KVRM/pull/1"
         }
       ]
     },
@@ -814,6 +859,304 @@
           "url": "https://github.com/jemsbhai/stegaQR/blob/e4ab348bca7233f6bd6fd30b23c4fd397c01d2e0/README.md"
         }
       ]
+    },
+    {
+      "id": "mlcommons-power-log-merge",
+      "group": "standards-artifacts",
+      "kind": "Public technical review",
+      "title": "MLCommons Power: multi-analyzer log merging",
+      "description": "Reproduced 64 of 65 comparison rows and distinguished missing analyzer readings from measured power magnitude in the merge behavior.",
+      "links": [
+        {
+          "label": "MLCommons Power #329 comment",
+          "url": "https://github.com/mlcommons/power-dev/issues/329#issuecomment-7845195050"
+        }
+      ],
+      "date": "2026-12-18"
+    },
+    {
+      "id": "snon-fractional-second-precision",
+      "group": "standards-artifacts",
+      "kind": "Public specification comment",
+      "title": "SNON 4.1: fractional-second precision",
+      "description": "Proposed stating the existing precision limit in the specification prose to align documentation with schema validation.",
+      "links": [
+        {
+          "label": "SNON #18 comment",
+          "url": "https://github.com/dslik/snon-spec/issues/18#issuecomment-7845195210"
+        }
+      ],
+      "date": "2026-12-18"
+    },
+    {
+      "id": "jsonld-context-integrity",
+      "group": "standards-artifacts",
+      "kind": "W3C public technical discussions",
+      "title": "JSON-LD context integrity and pinning",
+      "description": "Contributed implementation feedback on remote-context byte integrity, URL fragment and query approaches, custom loader behavior, @sri and context/import pinning.",
+      "links": [
+        {
+          "label": "Context integrity approaches",
+          "url": "https://github.com/w3c/json-ld-bp/issues/79"
+        },
+        {
+          "label": "@sri",
+          "url": "https://github.com/w3c/json-ld-bp/issues/80"
+        },
+        {
+          "label": "URL fragment",
+          "url": "https://github.com/w3c/json-ld-bp/issues/82"
+        },
+        {
+          "label": "URL query",
+          "url": "https://github.com/w3c/json-ld-bp/issues/96"
+        },
+        {
+          "label": "Context and import pinning",
+          "url": "https://github.com/w3c/json-ld-syntax/issues/422"
+        }
+      ],
+      "date": "2026-12-06"
+    },
+    {
+      "id": "jsonld-ex-sosa-ssn",
+      "group": "standards-artifacts",
+      "kind": "Public usage-report discussion",
+      "title": "JSON-LD-Ex in SOSA/SSN",
+      "description": "Reviewed the proposed JSON-LD-Ex entry for the SOSA/SSN usage report and its treatment of semantic annotations.",
+      "links": [
+        {
+          "label": "Public usage-report discussion",
+          "url": "https://github.com/jemsbhai/jsonld-ex/issues/1"
+        }
+      ],
+      "date": "2026-12-11"
+    },
+    {
+      "id": "cbor-rfc8949-errata-feedback",
+      "group": "standards-artifacts",
+      "kind": "IETF implementation feedback",
+      "title": "RFC 8949: CBOR errata implementation feedback",
+      "description": "Shared Python and Rust implementation feedback on equivalent integer and bignum map keys, and zero-length bignum byte strings, in the RFC 8949 errata discussions.",
+      "links": [
+        {
+          "label": "Erratum 9435 discussion",
+          "url": "https://mailarchive.ietf.org/arch/msg/cbor/Xle89hpfWgLpxUdQw5sGkmr-k4A/"
+        },
+        {
+          "label": "Erratum 9436 discussion",
+          "url": "https://mailarchive.ietf.org/arch/msg/cbor/uLtfvSfxAtwB-VD3hmnbtmF0By8/"
+        },
+        {
+          "label": "RFC Editor erratum 9435",
+          "url": "https://www.rfc-editor.org/errata/eid9435"
+        },
+        {
+          "label": "RFC Editor erratum 9436",
+          "url": "https://www.rfc-editor.org/errata/eid9436"
+        }
+      ],
+      "date": "2026-12-25"
+    },
+    {
+      "id": "w3c-procurement-evidence",
+      "group": "standards-artifacts",
+      "kind": "W3C community-group discussion",
+      "title": "Procurement: evidence and organizational clearance",
+      "description": "Contributed to the procurement evidence and clearance discussion and offered further independent evaluation.",
+      "links": [
+        {
+          "label": "Public discussion",
+          "url": "https://lists.w3.org/Archives/Public/public-agent-identity/2026Dec/0032.html"
+        }
+      ],
+      "date": "2026-12-27"
+    },
+    {
+      "id": "awesome-mcp-server-listings",
+      "group": "open-source-contributions",
+      "kind": "Four open pull requests",
+      "title": "MCP server catalogue submissions",
+      "description": "Submitted the MCP-Edge, Chronofy MCP, JSON-LD-Ex and Pollard server listings to Awesome MCP Servers.",
+      "links": [
+        {
+          "label": "MCP-Edge #25106",
+          "url": "https://github.com/punkpeye/awesome-mcp-servers/pull/25106"
+        },
+        {
+          "label": "Chronofy MCP #25088",
+          "url": "https://github.com/punkpeye/awesome-mcp-servers/pull/25088"
+        },
+        {
+          "label": "JSON-LD-Ex #25087",
+          "url": "https://github.com/punkpeye/awesome-mcp-servers/pull/25087"
+        },
+        {
+          "label": "Pollard #25086",
+          "url": "https://github.com/punkpeye/awesome-mcp-servers/pull/25086"
+        }
+      ],
+      "date": "2026-12-27"
+    },
+    {
+      "id": "personal-finance-skill-upstream",
+      "group": "open-source-contributions",
+      "kind": "Four merged pull requests and one open follow-up",
+      "title": "Personal Finance Skill: upstream engineering",
+      "description": "Improved demo-data isolation, credential handling, settings validation, account freshness, import provenance, dashboard edits, forecasts and recurring identifiers; submitted follow-up regression and validation changes.",
+      "links": [
+        {
+          "label": "Maintainer follow-up #5",
+          "url": "https://github.com/askmikeai/personal-finance-skill/issues/5"
+        },
+        {
+          "label": "Merged PR #1",
+          "url": "https://github.com/askmikeai/personal-finance-skill/pull/1"
+        },
+        {
+          "label": "Merged PR #2",
+          "url": "https://github.com/askmikeai/personal-finance-skill/pull/2"
+        },
+        {
+          "label": "Merged PR #3",
+          "url": "https://github.com/askmikeai/personal-finance-skill/pull/3"
+        },
+        {
+          "label": "Merged PR #4",
+          "url": "https://github.com/askmikeai/personal-finance-skill/pull/4"
+        },
+        {
+          "label": "Open follow-up #19",
+          "url": "https://github.com/askmikeai/personal-finance-skill/pull/19"
+        }
+      ],
+      "date": "2026-12-30"
+    },
+    {
+      "id": "gatehouse-upstream",
+      "group": "open-source-contributions",
+      "kind": "Four merged pull requests",
+      "title": "Gatehouse: evidence plane and offline replay",
+      "description": "Contributed Pollard evidence ledgers, registry firewall, intake integration, seals, offline replay machinery and documentation to the collaborative Gatehouse project.",
+      "links": [
+        {
+          "label": "Merged PR #1",
+          "url": "https://github.com/b-urge/gatehouse/pull/1"
+        },
+        {
+          "label": "Merged PR #2",
+          "url": "https://github.com/b-urge/gatehouse/pull/2"
+        },
+        {
+          "label": "Merged PR #3",
+          "url": "https://github.com/b-urge/gatehouse/pull/3"
+        },
+        {
+          "label": "Merged PR #4",
+          "url": "https://github.com/b-urge/gatehouse/pull/4"
+        }
+      ],
+      "date": "2026-08-28"
+    },
+    {
+      "id": "yelp-v2-upstream",
+      "group": "open-source-contributions",
+      "kind": "Ten merged pull requests",
+      "title": "Yelp-v2: multilingual speech and group chat",
+      "description": "Contributed multilingual translation, speech synthesis and recognition, API integration, group chat changes and documentation.",
+      "links": [
+        {
+          "label": "Merged PR #1",
+          "url": "https://github.com/ammihir/yelp-v2/pull/1"
+        },
+        {
+          "label": "Merged PR #2",
+          "url": "https://github.com/ammihir/yelp-v2/pull/2"
+        },
+        {
+          "label": "Merged PR #3",
+          "url": "https://github.com/ammihir/yelp-v2/pull/3"
+        },
+        {
+          "label": "Merged PR #4",
+          "url": "https://github.com/ammihir/yelp-v2/pull/4"
+        },
+        {
+          "label": "Merged PR #5",
+          "url": "https://github.com/ammihir/yelp-v2/pull/5"
+        },
+        {
+          "label": "Merged PR #6",
+          "url": "https://github.com/ammihir/yelp-v2/pull/6"
+        },
+        {
+          "label": "Merged PR #7",
+          "url": "https://github.com/ammihir/yelp-v2/pull/7"
+        },
+        {
+          "label": "Merged PR #8",
+          "url": "https://github.com/ammihir/yelp-v2/pull/8"
+        },
+        {
+          "label": "Merged PR #9",
+          "url": "https://github.com/ammihir/yelp-v2/pull/9"
+        },
+        {
+          "label": "Merged PR #10",
+          "url": "https://github.com/ammihir/yelp-v2/pull/10"
+        }
+      ],
+      "date": "2025-12-17"
+    },
+    {
+      "id": "early-open-source-contributions",
+      "group": "open-source-contributions",
+      "kind": "Two merged pull requests",
+      "title": "Early collaborative open-source contributions",
+      "description": "Code updates to Dragon Bank and documentation maintenance for Be the Change.",
+      "links": [
+        {
+          "label": "Be the Change #1 (2020)",
+          "url": "https://github.com/ebtesam25/bethechange/pull/1"
+        },
+        {
+          "label": "Dragon Bank #1 (2018)",
+          "url": "https://github.com/FIT-X/DragonHacks2018-Core-Dragon-Bank/pull/1"
+        }
+      ],
+      "date": "2020-12-23"
+    },
+    {
+      "id": "pepy-pollard-metadata",
+      "group": "open-source-contributions",
+      "kind": "Open upstream issue",
+      "title": "Pepy: Pollard package metadata",
+      "description": "Reported an author-field synchronization issue for the publicly indexed Pollard package.",
+      "links": [
+        {
+          "label": "Pepy #786",
+          "url": "https://github.com/psincraian/pepy/issues/786"
+        }
+      ],
+      "date": "2026-07-27"
+    },
+    {
+      "id": "vcon-mcp-tadhack",
+      "group": "open-source-contributions",
+      "kind": "Merged pull request",
+      "title": "vCon MCP: TADHack MongoDB and JSON-LD-Ex integration",
+      "description": "Contributed the MongoDB backend and JSON-LD-Ex integration for vCon MCP, merged April 14 after the February 13 submission.",
+      "links": [
+        {
+          "label": "Merged PR #30",
+          "url": "https://github.com/vcon-dev/vcon-mcp/pull/30"
+        },
+        {
+          "label": "Official TADHack results",
+          "url": "https://blog.tadhack.com/2026/03/30/vconic-tadhack-results/"
+        }
+      ],
+      "date": "2026-04-14"
     }
   ]
 }

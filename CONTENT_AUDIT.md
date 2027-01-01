@@ -1128,3 +1128,11 @@ Validation after the approved changes:
 - Curated the two W3C charter comments as one record, SCITT §7.3 Last Call contribution, W3C Agent Identity delegation-continuity review, and OWASP Agentic Evidence PR #131 review comment. Enriched the existing PR #255 record rather than duplicating it. Public AMEP PRs #289 and #292 document the credited review and follow-up rerun.
 - Added five published agency comments: two ACUS, two FERC (AD26-8-000 and RD27-3-000), and Virginia DEQ Petition 467. FERC accession 20261125-5000 distinguishes November 24 submission/posting and November 25 filing. Sources are the public permalinks in the manifest.
 - Catalogue expands from 40 to 49 distinct records; hosted artifacts, test vectors and hashes unchanged. Public posting and contribution status do not imply adoption.
+
+
+## December 31, 2026 — Portfolio contribution reconciliation
+
+- Added grouped standards records for MLCommons Power, SNON, W3C JSON-LD context integrity, SOSA/SSN usage-report review, procurement discussion, and RFC 8949 implementation feedback. The two CBOR archive permalinks were previously verified December 26; fresh archive access was blocked.
+- Added a separate open-source contribution category: four open MCP listing requests, five Personal Finance Skill PRs, four Gatehouse PRs, ten Yelp-v2 PRs, two earlier merged PRs, Pepy metadata issue, and merged vCon MCP integration. Verified public author, dates and merge states independently; distinguish open proposals from merged contributions.
+- Enriched existing restoration, IANA, explicit-reuse, MCP-Edge, KVRM and Chronofy records. Updated Chronofy Python and npm to 0.2.0 and removed private mlpowermeter repository links. All previously published artifact files and checksums remain unchanged.
+- Catalogue expands from 49 to 62 grouped records. No unpublished research or unverified docket posting added.

@@ -1,6 +1,6 @@
 Source: [https://muntasersyed.com/software.html](https://muntasersyed.com/software.html)
 
-Updated: 2026-12-29
+Updated: 2026-12-31
 
 Open source  / Python · Rust · TypeScript · JavaScript · Java
 
@@ -202,7 +202,7 @@ Packages for representing belief, tracking validity over time, and updating conf
 
 ### Chronofy
 
-IRI 2026 · Python 0.1.9 · npm JS 0.1.8
+IRI 2026 · Python 0.2.0 · npm JS 0.2.0
 
 The reference implementation of the Temporal-Logical Decay Architecture: temporal embeddings, decay-weighted retrieval, STL knowledge-validity checks, and data re-acquisition triggers for time-aware RAG. The paper is published in the IEEE IRI 2026 proceedings.
 

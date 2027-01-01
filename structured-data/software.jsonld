@@ -31,7 +31,7 @@
       "@id": "https://muntasersyed.com/software.html#webpage",
       "url": "https://muntasersyed.com/software.html",
       "name": "Open-Source Software | Muntaser Syed",
-      "dateModified": "2026-12-29",
+      "dateModified": "2026-12-31",
       "description": "Python, Rust, TypeScript, and Java software by Muntaser Syed for trustworthy AI, agent infrastructure, edge intelligence, compact data, explainability, and efficient ML.",
       "isPartOf": {
         "@id": "https://muntasersyed.com/#website"
@@ -381,14 +381,14 @@
               {
                 "@type": "SoftwareSourceCode",
                 "name": "Chronofy Python",
-                "version": "0.1.9",
+                "version": "0.2.0",
                 "programmingLanguage": "Python",
                 "url": "https://pypi.org/project/chronofy/"
               },
               {
                 "@type": "SoftwareSourceCode",
                 "name": "Chronofy npm",
-                "version": "0.1.8",
+                "version": "0.2.0",
                 "programmingLanguage": "JavaScript",
                 "url": "https://www.npmjs.com/package/chronofy"
               }

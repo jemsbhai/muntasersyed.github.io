@@ -1,6 +1,6 @@
 Source: [https://muntasersyed.com/projects.html](https://muntasersyed.com/projects.html)
 
-Updated: 2026-12-29
+Updated: 2026-12-31
 
 Projects  / Research and innovation
 
@@ -8,7 +8,7 @@ Projects  / Research and innovation
 
 Explore research code, experiments, protocols, and applied AI projects.
 
-Explore the work.  Browse research repositories, project demos, and software that connects ideas to applications. Updated December 29, 2026 .
+Explore the work.  Browse research repositories, project demos, and software that connects ideas to applications. Updated December 31, 2026 .
 
 Research repositories
 
@@ -282,7 +282,7 @@ ML ENERGY INSTRUMENTATION
 
 Measurement tools and experimental protocols for predicting ML energy use with TOML.
 
-[Research repository](https://github.com/jemsbhai/mlpowermeter) [Related TOML Signals study](https://github.com/jemsbhai/TOMLSignals)
+[Related TOML Signals study](https://github.com/jemsbhai/TOMLSignals)
 
 AI SYSTEMS RESEARCH
 
@@ -344,7 +344,7 @@ EDGE & EFFICIENCY
 
 Protocols, energy models, sustainable datacenters, compact architectures, and temporal models.
 
-[i3cex](https://github.com/jemsbhai/i3cex) [i3cex-i4c](https://github.com/jemsbhai/i3cex-i4c) [nexus-ml](https://github.com/jemsbhai/nexus-ml) [TOML transformers](https://github.com/jemsbhai/TOMLTransformers) [TOML signals](https://github.com/jemsbhai/TOMLSignals) [TOMLCloud](https://github.com/jemsbhai/TOMLCloud) [1-bit IoT router](https://github.com/jemsbhai/1bit-llm-iot-router) [arcmind](https://github.com/jemsbhai/arcmind) [wattwarden](https://github.com/jemsbhai/wattwarden) [mlpowermeter](https://github.com/jemsbhai/mlpowermeter)
+[i3cex](https://github.com/jemsbhai/i3cex) [i3cex-i4c](https://github.com/jemsbhai/i3cex-i4c) [nexus-ml](https://github.com/jemsbhai/nexus-ml) [TOML transformers](https://github.com/jemsbhai/TOMLTransformers) [TOML signals](https://github.com/jemsbhai/TOMLSignals) [TOMLCloud](https://github.com/jemsbhai/TOMLCloud) [1-bit IoT router](https://github.com/jemsbhai/1bit-llm-iot-router) [arcmind](https://github.com/jemsbhai/arcmind) [wattwarden](https://github.com/jemsbhai/wattwarden)
 
 HEALTH, BIO & SENSING
 
@@ -414,7 +414,7 @@ Muntaser Syed; Marius C. Silaghi; Sheikh Abujar; Sharun Akter Khushbu; Amal El A
 
 Recognized for a VCON enhancement with a MongoDB backend and JSON-LD Ex enrichment.
 
-[Official results](https://blog.tadhack.com/2026/03/30/vconic-tadhack-results/)
+[Official results](https://blog.tadhack.com/2026/03/30/vconic-tadhack-results/) [Merged upstream PR](https://github.com/vcon-dev/vcon-mcp/pull/30)
 
 2026
 
