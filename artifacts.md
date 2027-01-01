@@ -12,13 +12,25 @@ Stable references.  Download versioned files and follow pinned public sources. C
 
 Browse the catalogue
 
-[Standards contributions & test vectors (11)](https://muntasersyed.com/artifacts.html#standards-artifacts)  [Specifications & interoperability (7)](https://muntasersyed.com/artifacts.html#specifications)  [Research & reproducibility (7)](https://muntasersyed.com/artifacts.html#reproducibility)  [Release evidence & implementation contracts (7)](https://muntasersyed.com/artifacts.html#release-evidence)  [Demonstrations & hands-on materials (7)](https://muntasersyed.com/artifacts.html#demos)  [Machine-readable catalogue (JSON) →](https://muntasersyed.com/artifacts/catalogue.json)
+[Standards contributions & test vectors (12)](https://muntasersyed.com/artifacts.html#standards-artifacts)  [Specifications & interoperability (7)](https://muntasersyed.com/artifacts.html#specifications)  [Research & reproducibility (7)](https://muntasersyed.com/artifacts.html#reproducibility)  [Release evidence & implementation contracts (7)](https://muntasersyed.com/artifacts.html#release-evidence)  [Demonstrations & hands-on materials (7)](https://muntasersyed.com/artifacts.html#demos)  [Machine-readable catalogue (JSON) →](https://muntasersyed.com/artifacts/catalogue.json)
 
 Public artifacts
 
 ## Standards contributions & test vectors.
 
 Public test fixtures, proposals and independent checks in standards discussions.
+
+2026-12-31 · 3 · DATA-ONLY VECTORS
+
+### R3/R4 state-9 matched controls (revision 3)
+
+Twenty-two synthetic abstract cases covering time/dependency correlation, clock-region intersection, the non-empty compatible-world rule, and separate disclosure and reliance decisions.
+
+Contributor:  Muntaser Syed.
+
+[Download JSON (v3) →](https://muntasersyed.com/artifacts/agentproto/r3-r4/state-9/v3/state-9-revised-vectors.json) [Previous JSON (v2) →](https://muntasersyed.com/artifacts/agentproto/r3-r4/state-9/v2/state-9-revised-vectors.json) [Original IETF contribution →](https://mailarchive.ietf.org/arch/msg/agentproto/2iCu6jxHeu_nfJindmwlUBaU1L8/) [Public follow-up →](https://mailarchive.ietf.org/arch/msg/agentproto/64NRmYVw3bURo2493q2xPccfjyI/)
+
+SHA-256  `818f0dec190e14b5f5da33891864fa29b194dfa95648c3f83d886cf62be2ca29`
 
 2026-12-31 · 2 · DATA-ONLY VECTORS
 

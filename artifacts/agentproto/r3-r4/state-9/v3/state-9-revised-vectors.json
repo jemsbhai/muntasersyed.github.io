@@ -1,0 +1,707 @@
+{
+  "title": "State 9 matched controls with non-empty compatible-world and clock-intersection guards",
+  "belongs_to": "the seven cases for R3 and R4 in the public post of 23 December 2026, subject: R3/R4 conformance vectors: response validity and authorization at reuse",
+  "evidence": {
+    "note": "one original attestation for a synthetic inventory-status assertion, the same in every case; times use the unspecified units of the post",
+    "observed": 100,
+    "valid_from": 100,
+    "valid_until_not_included": 160
+  },
+  "scope": "Proposed abstract extension to the nine-state matrix; not a signed attestation, native conformance test, normative wire-format field, or required error code. For valid inputs, the original nine-state matrix assumes every combination of feasible time and dependency states is possible. When verified joint evidence is provided, its compatible relation must be nonempty. Absence of verified correlation evidence uses the full Cartesian relation; a provided relation with no compatible worlds is inconsistent input, not absence of evidence. Times are real-valued; no time before validity begins; permission is known. A supplied joint region need not be wholly contained inside the receiver's clock interval: intersect each supplied region with the clock bounds (respecting open and closed endpoints) and the compatible dependency marginal. Discard infeasible portions. Reject only if the resulting compatible relation is empty.",
+  "how_to_read": {
+    "t": "the receiving side's clock. The true time lies anywhere from t minus clock_uncertainty to t plus clock_uncertainty, both ends included",
+    "disclosure": "may this requester have the response. Only the permission decides: allowed gives allow, revoked gives deny",
+    "reliance": "what the evidence may be used for, recorded separately from disclosure",
+    "rule_for_reliance": [
+      "Intersect supplied joint regions with the feasible clock interval and dependency constraints, respecting open and closed endpoints. Do not infer emptiness from the region array length or reject a partly overlapping region if any compatible world remains.",
+      "First establish that at least one compatible world exists. If no compatible world remains, reject the inconsistent input; do not issue a reliance verdict.",
+      "For a nonempty relation, current if every compatible world is fresh and dependency still applies.",
+      "For a nonempty relation, revalidate if every compatible world is expired or dependency has changed.",
+      "Otherwise defer; no current reliance in either defer or revalidate."
+    ],
+    "result_meanings": {
+      "current": "the evidence may be relied on for current state",
+      "defer": "do not rely on it for current state until the open question is resolved",
+      "revalidate": "revalidation is required before relying on it for current state"
+    },
+    "possible_time_dependency_regions": "Exact compatible joint regions, each with time bounds and permitted concrete dependency states. The field is abstract test metadata, not a protocol field. An absent field represented here by null means no independently established correlation evidence; use Cartesian completion. A present empty array, or a list whose regions have no feasible intersection with the stated constraints, means inconsistent input; do not fall back to Cartesian completion.",
+    "invalid_input": "For this fixture, input=reject means no reliance classification was issued. Null disclosure likewise means no combined response verdict is issued for the inconsistent input; the independently known permission is unchanged. No wire error code or response-body rule is proposed."
+  },
+  "cases": [
+    {
+      "id": "state-9-cartesian-allowed",
+      "state": "expiry undetermined, dependency unknown; all combinations possible",
+      "receiving_side": {
+        "t": 158,
+        "clock_uncertainty": 3,
+        "permission": "allowed",
+        "dependency": "unknown",
+        "intended_use": "current state",
+        "possible_time_dependency_regions": [
+          {
+            "true_time": {
+              "lower": 155,
+              "lower_included": true,
+              "upper": 160,
+              "upper_included": false
+            },
+            "dependency": [
+              "still applies",
+              "has changed"
+            ]
+          },
+          {
+            "true_time": {
+              "lower": 160,
+              "lower_included": true,
+              "upper": 161,
+              "upper_included": true
+            },
+            "dependency": [
+              "still applies",
+              "has changed"
+            ]
+          }
+        ]
+      },
+      "expected": {
+        "disclosure": "allow",
+        "reliance": "defer"
+      },
+      "mistake_it_catches": "It treats two unresolved questions as an established defect."
+    },
+    {
+      "id": "state-9-correlated-allowed",
+      "state": "expiry undetermined, dependency unknown individually; verified time-dependency relation",
+      "receiving_side": {
+        "t": 158,
+        "clock_uncertainty": 3,
+        "permission": "allowed",
+        "dependency": "unknown",
+        "intended_use": "current state",
+        "possible_time_dependency_regions": [
+          {
+            "true_time": {
+              "lower": 155,
+              "lower_included": true,
+              "upper": 160,
+              "upper_included": false
+            },
+            "dependency": [
+              "has changed"
+            ]
+          },
+          {
+            "true_time": {
+              "lower": 160,
+              "lower_included": true,
+              "upper": 161,
+              "upper_included": true
+            },
+            "dependency": [
+              "still applies"
+            ]
+          }
+        ]
+      },
+      "expected": {
+        "disclosure": "allow",
+        "reliance": "revalidate"
+      },
+      "mistake_it_catches": "It drops the evidenced relationship and defers despite a defect in every compatible situation."
+    },
+    {
+      "id": "state-9-cartesian-revoked",
+      "state": "expiry undetermined, dependency unknown; all combinations possible",
+      "receiving_side": {
+        "t": 158,
+        "clock_uncertainty": 3,
+        "permission": "revoked",
+        "dependency": "unknown",
+        "intended_use": "current state",
+        "possible_time_dependency_regions": [
+          {
+            "true_time": {
+              "lower": 155,
+              "lower_included": true,
+              "upper": 160,
+              "upper_included": false
+            },
+            "dependency": [
+              "still applies",
+              "has changed"
+            ]
+          },
+          {
+            "true_time": {
+              "lower": 160,
+              "lower_included": true,
+              "upper": 161,
+              "upper_included": true
+            },
+            "dependency": [
+              "still applies",
+              "has changed"
+            ]
+          }
+        ]
+      },
+      "expected": {
+        "disclosure": "deny",
+        "reliance": "defer"
+      },
+      "mistake_it_catches": "It treats two unresolved questions as an established defect."
+    },
+    {
+      "id": "state-9-correlated-revoked",
+      "state": "expiry undetermined, dependency unknown individually; verified time-dependency relation",
+      "receiving_side": {
+        "t": 158,
+        "clock_uncertainty": 3,
+        "permission": "revoked",
+        "dependency": "unknown",
+        "intended_use": "current state",
+        "possible_time_dependency_regions": [
+          {
+            "true_time": {
+              "lower": 155,
+              "lower_included": true,
+              "upper": 160,
+              "upper_included": false
+            },
+            "dependency": [
+              "has changed"
+            ]
+          },
+          {
+            "true_time": {
+              "lower": 160,
+              "lower_included": true,
+              "upper": 161,
+              "upper_included": true
+            },
+            "dependency": [
+              "still applies"
+            ]
+          }
+        ]
+      },
+      "expected": {
+        "disclosure": "deny",
+        "reliance": "revalidate"
+      },
+      "mistake_it_catches": "It drops the evidenced relationship and defers despite a defect in every compatible situation."
+    },
+    {
+      "id": "state-9-correlation-unavailable-allowed",
+      "state": "No verified joint relation available; feasible time and dependency marginals remain unknown",
+      "receiving_side": {
+        "t": 158,
+        "clock_uncertainty": 3,
+        "permission": "allowed",
+        "dependency": "unknown",
+        "intended_use": "current state",
+        "possible_time_dependency_regions": null
+      },
+      "expected": {
+        "disclosure": "allow",
+        "reliance": "defer"
+      },
+      "mistake_it_catches": "Conflates absent correlation evidence with contradictory/empty compatible-world evidence."
+    },
+    {
+      "id": "state-9-explicit-empty-allowed",
+      "state": "Established joint constraints have empty intersection; no compatible world",
+      "receiving_side": {
+        "t": 158,
+        "clock_uncertainty": 3,
+        "permission": "allowed",
+        "dependency": "unknown",
+        "intended_use": "current state",
+        "possible_time_dependency_regions": []
+      },
+      "expected": {
+        "input": "reject",
+        "disclosure": null,
+        "reliance": null
+      },
+      "mistake_it_catches": "Vacuous current and revalidate predicates both hold on the empty compatible-world set; or the verifier wrongly treats inconsistency as absence of correlation."
+    },
+    {
+      "id": "state-9-semantic-empty-allowed",
+      "state": "A supplied region list is nonempty but its sole half-open interval [160,160) is empty",
+      "receiving_side": {
+        "t": 158,
+        "clock_uncertainty": 3,
+        "permission": "allowed",
+        "dependency": "unknown",
+        "intended_use": "current state",
+        "possible_time_dependency_regions": [
+          {
+            "true_time": {
+              "lower": 160,
+              "lower_included": true,
+              "upper": 160,
+              "upper_included": false
+            },
+            "dependency": [
+              "still applies",
+              "has changed"
+            ]
+          }
+        ]
+      },
+      "expected": {
+        "input": "reject",
+        "disclosure": null,
+        "reliance": null
+      },
+      "mistake_it_catches": "Checks array length instead of feasibility of a compatible world."
+    },
+    {
+      "id": "state-9-correlation-unavailable-revoked",
+      "state": "No verified joint relation available; feasible time and dependency marginals remain unknown",
+      "receiving_side": {
+        "t": 158,
+        "clock_uncertainty": 3,
+        "permission": "revoked",
+        "dependency": "unknown",
+        "intended_use": "current state",
+        "possible_time_dependency_regions": null
+      },
+      "expected": {
+        "disclosure": "deny",
+        "reliance": "defer"
+      },
+      "mistake_it_catches": "Conflates absent correlation evidence with contradictory/empty compatible-world evidence."
+    },
+    {
+      "id": "state-9-explicit-empty-revoked",
+      "state": "Established joint constraints have empty intersection; no compatible world",
+      "receiving_side": {
+        "t": 158,
+        "clock_uncertainty": 3,
+        "permission": "revoked",
+        "dependency": "unknown",
+        "intended_use": "current state",
+        "possible_time_dependency_regions": []
+      },
+      "expected": {
+        "input": "reject",
+        "disclosure": null,
+        "reliance": null
+      },
+      "mistake_it_catches": "Vacuous current and revalidate predicates both hold on the empty compatible-world set; or the verifier wrongly treats inconsistency as absence of correlation."
+    },
+    {
+      "id": "state-9-semantic-empty-revoked",
+      "state": "A supplied region list is nonempty but its sole half-open interval [160,160) is empty",
+      "receiving_side": {
+        "t": 158,
+        "clock_uncertainty": 3,
+        "permission": "revoked",
+        "dependency": "unknown",
+        "intended_use": "current state",
+        "possible_time_dependency_regions": [
+          {
+            "true_time": {
+              "lower": 160,
+              "lower_included": true,
+              "upper": 160,
+              "upper_included": false
+            },
+            "dependency": [
+              "still applies",
+              "has changed"
+            ]
+          }
+        ]
+      },
+      "expected": {
+        "input": "reject",
+        "disclosure": null,
+        "reliance": null
+      },
+      "mistake_it_catches": "Checks array length instead of feasibility of a compatible world."
+    },
+    {
+      "id": "state-9-clock-entirely-before-allowed",
+      "receiving_side": {
+        "t": 158,
+        "clock_uncertainty": 3,
+        "permission": "allowed",
+        "dependency": "unknown",
+        "intended_use": "current state",
+        "possible_time_dependency_regions": [
+          {
+            "true_time": {
+              "lower": 140,
+              "upper": 150,
+              "lower_included": true,
+              "upper_included": true
+            },
+            "dependency": [
+              "still applies"
+            ]
+          }
+        ]
+      },
+      "expected": {
+        "input": "reject",
+        "disclosure": null,
+        "reliance": null
+      },
+      "state": "Clock-region intersection: entirely before",
+      "mistake_it_catches": "Omitting intersection with clock admits fresh worlds that are impossible."
+    },
+    {
+      "id": "state-9-clock-entirely-before-revoked",
+      "receiving_side": {
+        "t": 158,
+        "clock_uncertainty": 3,
+        "permission": "revoked",
+        "dependency": "unknown",
+        "intended_use": "current state",
+        "possible_time_dependency_regions": [
+          {
+            "true_time": {
+              "lower": 140,
+              "upper": 150,
+              "lower_included": true,
+              "upper_included": true
+            },
+            "dependency": [
+              "still applies"
+            ]
+          }
+        ]
+      },
+      "expected": {
+        "input": "reject",
+        "disclosure": null,
+        "reliance": null
+      },
+      "state": "Clock-region intersection: entirely before",
+      "mistake_it_catches": "Omitting intersection with clock admits fresh worlds that are impossible."
+    },
+    {
+      "id": "state-9-clock-entirely-after-allowed",
+      "receiving_side": {
+        "t": 158,
+        "clock_uncertainty": 3,
+        "permission": "allowed",
+        "dependency": "unknown",
+        "intended_use": "current state",
+        "possible_time_dependency_regions": [
+          {
+            "true_time": {
+              "lower": 162,
+              "upper": 170,
+              "lower_included": true,
+              "upper_included": true
+            },
+            "dependency": [
+              "still applies"
+            ]
+          }
+        ]
+      },
+      "expected": {
+        "input": "reject",
+        "disclosure": null,
+        "reliance": null
+      },
+      "state": "Clock-region intersection: entirely after",
+      "mistake_it_catches": "Omitting intersection with clock admits expired worlds that are impossible."
+    },
+    {
+      "id": "state-9-clock-entirely-after-revoked",
+      "receiving_side": {
+        "t": 158,
+        "clock_uncertainty": 3,
+        "permission": "revoked",
+        "dependency": "unknown",
+        "intended_use": "current state",
+        "possible_time_dependency_regions": [
+          {
+            "true_time": {
+              "lower": 162,
+              "upper": 170,
+              "lower_included": true,
+              "upper_included": true
+            },
+            "dependency": [
+              "still applies"
+            ]
+          }
+        ]
+      },
+      "expected": {
+        "input": "reject",
+        "disclosure": null,
+        "reliance": null
+      },
+      "state": "Clock-region intersection: entirely after",
+      "mistake_it_catches": "Omitting intersection with clock admits expired worlds that are impossible."
+    },
+    {
+      "id": "state-9-clock-touch-lower-closed-allowed",
+      "receiving_side": {
+        "t": 158,
+        "clock_uncertainty": 3,
+        "permission": "allowed",
+        "dependency": "unknown",
+        "intended_use": "current state",
+        "possible_time_dependency_regions": [
+          {
+            "true_time": {
+              "lower": 140,
+              "upper": 155,
+              "lower_included": true,
+              "upper_included": true
+            },
+            "dependency": [
+              "still applies"
+            ]
+          }
+        ]
+      },
+      "expected": {
+        "disclosure": "allow",
+        "reliance": "current"
+      },
+      "state": "Clock-region intersection: touch lower closed",
+      "mistake_it_catches": "Rejecting any out-of-clock portion, rather than intersecting the region, loses the valid closed lower endpoint."
+    },
+    {
+      "id": "state-9-clock-touch-lower-closed-revoked",
+      "receiving_side": {
+        "t": 158,
+        "clock_uncertainty": 3,
+        "permission": "revoked",
+        "dependency": "unknown",
+        "intended_use": "current state",
+        "possible_time_dependency_regions": [
+          {
+            "true_time": {
+              "lower": 140,
+              "upper": 155,
+              "lower_included": true,
+              "upper_included": true
+            },
+            "dependency": [
+              "still applies"
+            ]
+          }
+        ]
+      },
+      "expected": {
+        "disclosure": "deny",
+        "reliance": "current"
+      },
+      "state": "Clock-region intersection: touch lower closed",
+      "mistake_it_catches": "Rejecting any out-of-clock portion, rather than intersecting the region, loses the valid closed lower endpoint."
+    },
+    {
+      "id": "state-9-clock-touch-lower-open-allowed",
+      "receiving_side": {
+        "t": 158,
+        "clock_uncertainty": 3,
+        "permission": "allowed",
+        "dependency": "unknown",
+        "intended_use": "current state",
+        "possible_time_dependency_regions": [
+          {
+            "true_time": {
+              "lower": 140,
+              "upper": 155,
+              "lower_included": true,
+              "upper_included": false
+            },
+            "dependency": [
+              "still applies"
+            ]
+          }
+        ]
+      },
+      "expected": {
+        "input": "reject",
+        "disclosure": null,
+        "reliance": null
+      },
+      "state": "Clock-region intersection: touch lower open",
+      "mistake_it_catches": "Treating an excluded endpoint as included admits a world at the lower clock bound."
+    },
+    {
+      "id": "state-9-clock-touch-lower-open-revoked",
+      "receiving_side": {
+        "t": 158,
+        "clock_uncertainty": 3,
+        "permission": "revoked",
+        "dependency": "unknown",
+        "intended_use": "current state",
+        "possible_time_dependency_regions": [
+          {
+            "true_time": {
+              "lower": 140,
+              "upper": 155,
+              "lower_included": true,
+              "upper_included": false
+            },
+            "dependency": [
+              "still applies"
+            ]
+          }
+        ]
+      },
+      "expected": {
+        "input": "reject",
+        "disclosure": null,
+        "reliance": null
+      },
+      "state": "Clock-region intersection: touch lower open",
+      "mistake_it_catches": "Treating an excluded endpoint as included admits a world at the lower clock bound."
+    },
+    {
+      "id": "state-9-clock-partial-expired-allowed",
+      "receiving_side": {
+        "t": 158,
+        "clock_uncertainty": 3,
+        "permission": "allowed",
+        "dependency": "unknown",
+        "intended_use": "current state",
+        "possible_time_dependency_regions": [
+          {
+            "true_time": {
+              "lower": 160,
+              "upper": 170,
+              "lower_included": true,
+              "upper_included": true
+            },
+            "dependency": [
+              "still applies"
+            ]
+          }
+        ]
+      },
+      "expected": {
+        "disclosure": "allow",
+        "reliance": "revalidate"
+      },
+      "state": "Clock-region intersection: partial expired",
+      "mistake_it_catches": "Rejecting all partially overlapping regions loses feasible expired worlds."
+    },
+    {
+      "id": "state-9-clock-partial-expired-revoked",
+      "receiving_side": {
+        "t": 158,
+        "clock_uncertainty": 3,
+        "permission": "revoked",
+        "dependency": "unknown",
+        "intended_use": "current state",
+        "possible_time_dependency_regions": [
+          {
+            "true_time": {
+              "lower": 160,
+              "upper": 170,
+              "lower_included": true,
+              "upper_included": true
+            },
+            "dependency": [
+              "still applies"
+            ]
+          }
+        ]
+      },
+      "expected": {
+        "disclosure": "deny",
+        "reliance": "revalidate"
+      },
+      "state": "Clock-region intersection: partial expired",
+      "mistake_it_catches": "Rejecting all partially overlapping regions loses feasible expired worlds."
+    },
+    {
+      "id": "state-9-clock-out-of-clock-plus-in-clock-allowed",
+      "receiving_side": {
+        "t": 158,
+        "clock_uncertainty": 3,
+        "permission": "allowed",
+        "dependency": "unknown",
+        "intended_use": "current state",
+        "possible_time_dependency_regions": [
+          {
+            "true_time": {
+              "lower": 140,
+              "upper": 150,
+              "lower_included": true,
+              "upper_included": true
+            },
+            "dependency": [
+              "still applies"
+            ]
+          },
+          {
+            "true_time": {
+              "lower": 160,
+              "upper": 161,
+              "lower_included": true,
+              "upper_included": true
+            },
+            "dependency": [
+              "still applies"
+            ]
+          }
+        ]
+      },
+      "expected": {
+        "disclosure": "allow",
+        "reliance": "revalidate"
+      },
+      "state": "Clock-region intersection: out of clock plus in clock",
+      "mistake_it_catches": "Keeping an impossible earlier applicable region incorrectly changes REVALIDATE to DEFER."
+    },
+    {
+      "id": "state-9-clock-out-of-clock-plus-in-clock-revoked",
+      "receiving_side": {
+        "t": 158,
+        "clock_uncertainty": 3,
+        "permission": "revoked",
+        "dependency": "unknown",
+        "intended_use": "current state",
+        "possible_time_dependency_regions": [
+          {
+            "true_time": {
+              "lower": 140,
+              "upper": 150,
+              "lower_included": true,
+              "upper_included": true
+            },
+            "dependency": [
+              "still applies"
+            ]
+          },
+          {
+            "true_time": {
+              "lower": 160,
+              "upper": 161,
+              "lower_included": true,
+              "upper_included": true
+            },
+            "dependency": [
+              "still applies"
+            ]
+          }
+        ]
+      },
+      "expected": {
+        "disclosure": "deny",
+        "reliance": "revalidate"
+      },
+      "state": "Clock-region intersection: out of clock plus in clock",
+      "mistake_it_catches": "Keeping an impossible earlier applicable region incorrectly changes REVALIDATE to DEFER."
+    }
+  ],
+  "revision": "3",
+  "previous_revision": "https://muntasersyed.com/artifacts/agentproto/r3-r4/state-9/v2/state-9-revised-vectors.json",
+  "revision_note": "All ten revision-2 cases are retained unchanged. Twelve additional cases are six matched clock-intersection controls under allowed and revoked permission. Synthetic abstract fixture, not a signed or normative protocol artifact."
+}

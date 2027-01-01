@@ -30,6 +30,36 @@
   ],
   "entries": [
     {
+      "id": "r3-r4-state-9-v3",
+      "group": "standards-artifacts",
+      "kind": "Data-only vectors",
+      "title": "R3/R4 state-9 matched controls (revision 3)",
+      "description": "Twenty-two synthetic abstract cases covering time/dependency correlation, clock-region intersection, the non-empty compatible-world rule, and separate disclosure and reliance decisions.",
+      "links": [
+        {
+          "label": "Download JSON (v3)",
+          "url": "https://muntasersyed.com/artifacts/agentproto/r3-r4/state-9/v3/state-9-revised-vectors.json"
+        },
+        {
+          "label": "Previous JSON (v2)",
+          "url": "https://muntasersyed.com/artifacts/agentproto/r3-r4/state-9/v2/state-9-revised-vectors.json"
+        },
+        {
+          "label": "Original IETF contribution",
+          "url": "https://mailarchive.ietf.org/arch/msg/agentproto/2iCu6jxHeu_nfJindmwlUBaU1L8/"
+        },
+        {
+          "label": "Public follow-up",
+          "url": "https://mailarchive.ietf.org/arch/msg/agentproto/64NRmYVw3bURo2493q2xPccfjyI/"
+        }
+      ],
+      "version": "3",
+      "date": "2026-12-31",
+      "sha256": "818f0dec190e14b5f5da33891864fa29b194dfa95648c3f83d886cf62be2ca29",
+      "hosted": true,
+      "contributor": "Muntaser Syed"
+    },
+    {
       "id": "r3-r4-state-9-v2",
       "group": "standards-artifacts",
       "kind": "Data-only vectors",
