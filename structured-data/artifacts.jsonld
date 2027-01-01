@@ -23,11 +23,33 @@
       "@type": "ItemList",
       "@id": "https://muntasersyed.com/artifacts.html#catalogue",
       "name": "Public artifacts catalogue",
-      "numberOfItems": 63,
+      "numberOfItems": 64,
       "itemListElement": [
         {
           "@type": "ListItem",
           "position": 1,
+          "item": {
+            "@type": "Dataset",
+            "@id": "https://muntasersyed.com/artifacts.html#w3c-shared-restore-points-v010",
+            "name": "Shared and separate restore points for two effects",
+            "description": "Eighteen matched pairs (36 abstract cases) covering receiver-held state bindings, joint coherence, per-effect authority, and independently verified transition safety in restoration.",
+            "genre": "Data-only vectors",
+            "url": "https://muntasersyed.com/artifacts/w3c-agent-identity/shared-restore-points/v0.1.0/shared-restore-points-v0.1.0.json",
+            "datePublished": "2027-01-01",
+            "version": "0.1.0",
+            "creator": {
+              "@id": "https://muntasersyed.com/#person"
+            },
+            "distribution": {
+              "@type": "DataDownload",
+              "contentUrl": "https://muntasersyed.com/artifacts/w3c-agent-identity/shared-restore-points/v0.1.0/shared-restore-points-v0.1.0.json",
+              "encodingFormat": "application/json"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
           "item": {
             "@type": "Dataset",
             "@id": "https://muntasersyed.com/artifacts.html#r3-r4-state-9-v4",
@@ -49,7 +71,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 2,
+          "position": 3,
           "item": {
             "@type": "Dataset",
             "@id": "https://muntasersyed.com/artifacts.html#r3-r4-state-9-v3",
@@ -71,7 +93,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 3,
+          "position": 4,
           "item": {
             "@type": "Dataset",
             "@id": "https://muntasersyed.com/artifacts.html#r3-r4-state-9-v2",
@@ -93,7 +115,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 4,
+          "position": 5,
           "item": {
             "@type": "CreativeWork",
             "@id": "https://muntasersyed.com/artifacts.html#verifier-evidence-reuse",
@@ -106,7 +128,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 5,
+          "position": 6,
           "item": {
             "@type": "CreativeWork",
             "@id": "https://muntasersyed.com/artifacts.html#authorization-freshness",
@@ -119,7 +141,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 6,
+          "position": 7,
           "item": {
             "@type": "CreativeWork",
             "@id": "https://muntasersyed.com/artifacts.html#mailbox-receipt-conflicts",
@@ -132,7 +154,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 7,
+          "position": 8,
           "item": {
             "@type": "CreativeWork",
             "@id": "https://muntasersyed.com/artifacts.html#governed-tool-recovery",
@@ -145,7 +167,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 8,
+          "position": 9,
           "item": {
             "@type": "CreativeWork",
             "@id": "https://muntasersyed.com/artifacts.html#cross-principal-contracts",
@@ -158,7 +180,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 9,
+          "position": 10,
           "item": {
             "@type": "CreativeWork",
             "@id": "https://muntasersyed.com/artifacts.html#arpp-uncoordinated-agents",
@@ -171,7 +193,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 10,
+          "position": 11,
           "item": {
             "@type": "CreativeWork",
             "@id": "https://muntasersyed.com/artifacts.html#w3c-live-network-restoration",
@@ -184,7 +206,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 11,
+          "position": 12,
           "item": {
             "@type": "CreativeWork",
             "@id": "https://muntasersyed.com/artifacts.html#w3c-sealed-approval",
@@ -197,7 +219,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 12,
+          "position": 13,
           "item": {
             "@type": "CreativeWork",
             "@id": "https://muntasersyed.com/artifacts.html#iana-cbor-ld-ex-tag",
@@ -210,7 +232,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 13,
+          "position": 14,
           "item": {
             "@type": "CreativeWork",
             "@id": "https://muntasersyed.com/artifacts.html#kepler-power-attribution",
@@ -223,7 +245,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 14,
+          "position": 15,
           "item": {
             "@type": "CreativeWork",
             "@id": "https://muntasersyed.com/artifacts.html#owasp-agentic-evidence-accountability",
@@ -236,7 +258,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 15,
+          "position": 16,
           "item": {
             "@type": "CreativeWork",
             "@id": "https://muntasersyed.com/artifacts.html#amep-delegation-continuity-review",
@@ -249,7 +271,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 16,
+          "position": 17,
           "item": {
             "@type": "CreativeWork",
             "@id": "https://muntasersyed.com/artifacts.html#scitt-ccf-tree-size-binding",
@@ -262,7 +284,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 17,
+          "position": 18,
           "item": {
             "@type": "CreativeWork",
             "@id": "https://muntasersyed.com/artifacts.html#w3c-charter-review-dec16",
@@ -275,7 +297,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 18,
+          "position": 19,
           "item": {
             "@type": "CreativeWork",
             "@id": "https://muntasersyed.com/artifacts.html#virginia-deq-petition-467",
@@ -288,7 +310,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 19,
+          "position": 20,
           "item": {
             "@type": "CreativeWork",
             "@id": "https://muntasersyed.com/artifacts.html#ferc-rd27-3-computational-load",
@@ -301,7 +323,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 20,
+          "position": 21,
           "item": {
             "@type": "CreativeWork",
             "@id": "https://muntasersyed.com/artifacts.html#acus-public-comments-rulemaking",
@@ -314,7 +336,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 21,
+          "position": 22,
           "item": {
             "@type": "CreativeWork",
             "@id": "https://muntasersyed.com/artifacts.html#ferc-ad26-8-reliability",
@@ -327,7 +349,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 22,
+          "position": 23,
           "item": {
             "@type": "CreativeWork",
             "@id": "https://muntasersyed.com/artifacts.html#acus-ai-agency-adjudication",
@@ -340,7 +362,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 23,
+          "position": 24,
           "item": {
             "@type": "CreativeWork",
             "@id": "https://muntasersyed.com/artifacts.html#jsonld-ex-vocabulary",
@@ -353,7 +375,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 24,
+          "position": 25,
           "item": {
             "@type": "CreativeWork",
             "@id": "https://muntasersyed.com/artifacts.html#cbor-ld-ex-formal-model",
@@ -366,7 +388,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 25,
+          "position": 26,
           "item": {
             "@type": "CreativeWork",
             "@id": "https://muntasersyed.com/artifacts.html#cborld-ex-interop",
@@ -378,7 +400,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 26,
+          "position": 27,
           "item": {
             "@type": "CreativeWork",
             "@id": "https://muntasersyed.com/artifacts.html#cdxf-serialization",
@@ -390,7 +412,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 27,
+          "position": 28,
           "item": {
             "@type": "CreativeWork",
             "@id": "https://muntasersyed.com/artifacts.html#veribridge-implementation",
@@ -402,7 +424,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 28,
+          "position": 29,
           "item": {
             "@type": "CreativeWork",
             "@id": "https://muntasersyed.com/artifacts.html#mcp-edge-reference",
@@ -414,7 +436,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 29,
+          "position": 30,
           "item": {
             "@type": "CreativeWork",
             "@id": "https://muntasersyed.com/artifacts.html#i3c-ex-i4c",
@@ -426,7 +448,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 30,
+          "position": 31,
           "item": {
             "@type": "CreativeWork",
             "@id": "https://muntasersyed.com/artifacts.html#hashrope-ictai-artifact",
@@ -438,7 +460,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 31,
+          "position": 32,
           "item": {
             "@type": "CreativeWork",
             "@id": "https://muntasersyed.com/artifacts.html#toml-signals-mlsp",
@@ -450,7 +472,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 32,
+          "position": 33,
           "item": {
             "@type": "CreativeWork",
             "@id": "https://muntasersyed.com/artifacts.html#toml-transformers-prototype",
@@ -462,7 +484,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 33,
+          "position": 34,
           "item": {
             "@type": "CreativeWork",
             "@id": "https://muntasersyed.com/artifacts.html#epistemic-edge-iri",
@@ -474,7 +496,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 34,
+          "position": 35,
           "item": {
             "@type": "CreativeWork",
             "@id": "https://muntasersyed.com/artifacts.html#corpusgen-artifact",
@@ -486,7 +508,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 35,
+          "position": 36,
           "item": {
             "@type": "CreativeWork",
             "@id": "https://muntasersyed.com/artifacts.html#qhashrope-prototype",
@@ -498,7 +520,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 36,
+          "position": 37,
           "item": {
             "@type": "CreativeWork",
             "@id": "https://muntasersyed.com/artifacts.html#qfourierrope-prototype",
@@ -511,7 +533,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 37,
+          "position": 38,
           "item": {
             "@type": "CreativeWork",
             "@id": "https://muntasersyed.com/artifacts.html#pollard-native-parity",
@@ -523,7 +545,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 38,
+          "position": 39,
           "item": {
             "@type": "CreativeWork",
             "@id": "https://muntasersyed.com/artifacts.html#hashrope-release-034",
@@ -536,7 +558,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 39,
+          "position": 40,
           "item": {
             "@type": "CreativeWork",
             "@id": "https://muntasersyed.com/artifacts.html#chronofy-temporal-guide",
@@ -549,7 +571,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 40,
+          "position": 41,
           "item": {
             "@type": "CreativeWork",
             "@id": "https://muntasersyed.com/artifacts.html#epicormic-evidence-format",
@@ -562,7 +584,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 41,
+          "position": 42,
           "item": {
             "@type": "CreativeWork",
             "@id": "https://muntasersyed.com/artifacts.html#pollard-jev-release",
@@ -575,7 +597,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 42,
+          "position": 43,
           "item": {
             "@type": "CreativeWork",
             "@id": "https://muntasersyed.com/artifacts.html#tokenmaster-contract",
@@ -587,7 +609,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 43,
+          "position": 44,
           "item": {
             "@type": "CreativeWork",
             "@id": "https://muntasersyed.com/artifacts.html#explainiverse-public-registry",
@@ -599,7 +621,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 44,
+          "position": 45,
           "item": {
             "@type": "CreativeWork",
             "@id": "https://muntasersyed.com/artifacts.html#hashrope-lab",
@@ -611,7 +633,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 45,
+          "position": 46,
           "item": {
             "@type": "CreativeWork",
             "@id": "https://muntasersyed.com/artifacts.html#releaseproof-demo",
@@ -623,7 +645,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 46,
+          "position": 47,
           "item": {
             "@type": "CreativeWork",
             "@id": "https://muntasersyed.com/artifacts.html#station-steward-demo",
@@ -635,7 +657,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 47,
+          "position": 48,
           "item": {
             "@type": "CreativeWork",
             "@id": "https://muntasersyed.com/artifacts.html#evidence-sentinel-demo",
@@ -647,7 +669,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 48,
+          "position": 49,
           "item": {
             "@type": "CreativeWork",
             "@id": "https://muntasersyed.com/artifacts.html#aasn-implementation",
@@ -659,7 +681,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 49,
+          "position": 50,
           "item": {
             "@type": "CreativeWork",
             "@id": "https://muntasersyed.com/artifacts.html#kvrm-implementation",
@@ -671,7 +693,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 50,
+          "position": 51,
           "item": {
             "@type": "CreativeWork",
             "@id": "https://muntasersyed.com/artifacts.html#qr-technical-demos",
@@ -683,7 +705,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 51,
+          "position": 52,
           "item": {
             "@type": "CreativeWork",
             "@id": "https://muntasersyed.com/artifacts.html#mlcommons-power-log-merge",
@@ -696,7 +718,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 52,
+          "position": 53,
           "item": {
             "@type": "CreativeWork",
             "@id": "https://muntasersyed.com/artifacts.html#snon-fractional-second-precision",
@@ -709,7 +731,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 53,
+          "position": 54,
           "item": {
             "@type": "CreativeWork",
             "@id": "https://muntasersyed.com/artifacts.html#jsonld-context-integrity",
@@ -722,7 +744,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 54,
+          "position": 55,
           "item": {
             "@type": "CreativeWork",
             "@id": "https://muntasersyed.com/artifacts.html#jsonld-ex-sosa-ssn",
@@ -735,7 +757,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 55,
+          "position": 56,
           "item": {
             "@type": "CreativeWork",
             "@id": "https://muntasersyed.com/artifacts.html#cbor-rfc8949-errata-feedback",
@@ -748,7 +770,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 56,
+          "position": 57,
           "item": {
             "@type": "CreativeWork",
             "@id": "https://muntasersyed.com/artifacts.html#w3c-procurement-evidence",
@@ -761,7 +783,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 57,
+          "position": 58,
           "item": {
             "@type": "CreativeWork",
             "@id": "https://muntasersyed.com/artifacts.html#awesome-mcp-server-listings",
@@ -774,7 +796,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 58,
+          "position": 59,
           "item": {
             "@type": "CreativeWork",
             "@id": "https://muntasersyed.com/artifacts.html#personal-finance-skill-upstream",
@@ -787,7 +809,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 59,
+          "position": 60,
           "item": {
             "@type": "CreativeWork",
             "@id": "https://muntasersyed.com/artifacts.html#gatehouse-upstream",
@@ -800,7 +822,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 60,
+          "position": 61,
           "item": {
             "@type": "CreativeWork",
             "@id": "https://muntasersyed.com/artifacts.html#yelp-v2-upstream",
@@ -813,7 +835,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 61,
+          "position": 62,
           "item": {
             "@type": "CreativeWork",
             "@id": "https://muntasersyed.com/artifacts.html#early-open-source-contributions",
@@ -826,7 +848,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 62,
+          "position": 63,
           "item": {
             "@type": "CreativeWork",
             "@id": "https://muntasersyed.com/artifacts.html#pepy-pollard-metadata",
@@ -839,7 +861,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 63,
+          "position": 64,
           "item": {
             "@type": "CreativeWork",
             "@id": "https://muntasersyed.com/artifacts.html#vcon-mcp-tadhack",

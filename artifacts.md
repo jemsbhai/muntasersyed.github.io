@@ -12,13 +12,25 @@ Stable references.  Download versioned files and follow pinned public sources. C
 
 Browse the catalogue
 
-[Standards contributions & test vectors (23)](https://muntasersyed.com/artifacts.html#standards-artifacts)  [Public comments & filings (5)](https://muntasersyed.com/artifacts.html#public-comments)  [Specifications & interoperability (7)](https://muntasersyed.com/artifacts.html#specifications)  [Research & reproducibility (7)](https://muntasersyed.com/artifacts.html#reproducibility)  [Release evidence & implementation contracts (7)](https://muntasersyed.com/artifacts.html#release-evidence)  [Demonstrations & hands-on materials (7)](https://muntasersyed.com/artifacts.html#demos)  [Open-source contributions (7)](https://muntasersyed.com/artifacts.html#open-source-contributions)  [Machine-readable catalogue (JSON) →](https://muntasersyed.com/artifacts/catalogue.json)
+[Standards contributions & test vectors (24)](https://muntasersyed.com/artifacts.html#standards-artifacts)  [Public comments & filings (5)](https://muntasersyed.com/artifacts.html#public-comments)  [Specifications & interoperability (7)](https://muntasersyed.com/artifacts.html#specifications)  [Research & reproducibility (7)](https://muntasersyed.com/artifacts.html#reproducibility)  [Release evidence & implementation contracts (7)](https://muntasersyed.com/artifacts.html#release-evidence)  [Demonstrations & hands-on materials (7)](https://muntasersyed.com/artifacts.html#demos)  [Open-source contributions (7)](https://muntasersyed.com/artifacts.html#open-source-contributions)  [Machine-readable catalogue (JSON) →](https://muntasersyed.com/artifacts/catalogue.json)
 
 Public artifacts
 
 ## Standards contributions & test vectors.
 
 Public test fixtures, proposals and independent checks in standards discussions.
+
+2027-01-01 · 0.1.0 · DATA-ONLY VECTORS
+
+### Shared and separate restore points for two effects
+
+Eighteen matched pairs (36 abstract cases) covering receiver-held state bindings, joint coherence, per-effect authority, and independently verified transition safety in restoration.
+
+Contributor:  Muntaser Syed; shared-point question from Xinghua Zhao; live-network restoration use cases from Venkat Chintha.
+
+[Download JSON (v0.1.0) →](https://muntasersyed.com/artifacts/w3c-agent-identity/shared-restore-points/v0.1.0/shared-restore-points-v0.1.0.json) [LGD Lab joint-restoration discussion →](https://zhaoxinghua09-lgd-lab-ledger.static.hf.space/#2027-01-01-venkat-muntaser-joint-restoration-plain) [W3C restoration context →](https://lists.w3.org/Archives/Public/public-agent-identity/2026Dec/0048.html)
+
+SHA-256  `926b1ee42607b22f98a954f90aad3b44161f46508a4227bd8a17474a87434aa5`
 
 2027-01-01 · 4 · DATA-ONLY VECTORS
 

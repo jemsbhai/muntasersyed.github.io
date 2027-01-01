@@ -40,6 +40,32 @@
   ],
   "entries": [
     {
+      "id": "w3c-shared-restore-points-v010",
+      "group": "standards-artifacts",
+      "kind": "Data-only vectors",
+      "title": "Shared and separate restore points for two effects",
+      "description": "Eighteen matched pairs (36 abstract cases) covering receiver-held state bindings, joint coherence, per-effect authority, and independently verified transition safety in restoration.",
+      "links": [
+        {
+          "label": "Download JSON (v0.1.0)",
+          "url": "https://muntasersyed.com/artifacts/w3c-agent-identity/shared-restore-points/v0.1.0/shared-restore-points-v0.1.0.json"
+        },
+        {
+          "label": "LGD Lab joint-restoration discussion",
+          "url": "https://zhaoxinghua09-lgd-lab-ledger.static.hf.space/#2027-01-01-venkat-muntaser-joint-restoration-plain"
+        },
+        {
+          "label": "W3C restoration context",
+          "url": "https://lists.w3.org/Archives/Public/public-agent-identity/2026Dec/0048.html"
+        }
+      ],
+      "version": "0.1.0",
+      "date": "2027-01-01",
+      "sha256": "926b1ee42607b22f98a954f90aad3b44161f46508a4227bd8a17474a87434aa5",
+      "hosted": true,
+      "contributor": "Muntaser Syed; shared-point question from Xinghua Zhao; live-network restoration use cases from Venkat Chintha"
+    },
+    {
       "id": "r3-r4-state-9-v4",
       "group": "standards-artifacts",
       "kind": "Data-only vectors",

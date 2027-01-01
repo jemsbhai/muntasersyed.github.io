@@ -1142,3 +1142,8 @@ Validation after the approved changes:
 
 - Staged a data-only revision with 36 named synthetic cases, preserving all 22 revision 3 cases and both previous JSON files byte-for-byte. Konrad Gruszka proposed the receiver-dependency conflict and closed upper-clock contact controls; complementary and permission-matched cases extend the set.
 - Two independent abstract checks agreed over 56,268 finite inputs; revision 4 distinguishes all 22 selected faulty rules, compared with eight for revision 3. Public fixture SHA-256: `06034be39782dd637ee6f81615cd19aec3a8c00e9feabd9183441e9f16d8c904`. Only the public JSON and catalogue/discovery files are included; no private implementation or research materials.
+
+
+## January 1, 2027 — Shared and separate restoration-point controls
+
+- Added one data-only synthetic fixture with 18 matched pairs (36 cases) and eight separately scoped left-effect verdicts. Two independent checks matched all expectations. The fixture credits Muntaser Syed, Xinghua Zhao and Venkat Chintha for their distinct contributions. SHA-256: `926b1ee42607b22f98a954f90aad3b44161f46508a4227bd8a17474a87434aa5`. Prior artifacts unchanged. No private proofs, experimental implementation or other unpublished materials included.

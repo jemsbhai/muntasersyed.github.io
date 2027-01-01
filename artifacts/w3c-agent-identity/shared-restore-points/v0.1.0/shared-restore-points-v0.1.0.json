@@ -1,0 +1,196 @@
+{
+  "title": "Shared and separate restore points for two effects",
+  "version": "0.1.0",
+  "scope": "Synthetic standards discussion cases. All inputs are declarations. No device behavior, conformance or adoption claim.",
+  "source": "LGD Lab receipt 386 on joint restoration. These are new cases for independent evaluation.",
+  "credit": {
+    "Muntaser Syed": "Design of these controls and expected outcomes.",
+    "Xinghua Zhao": "Shared restore point question and independent LGD Lab study.",
+    "Venkat Chintha": "Session dependence, receiver custody and restoration use cases."
+  },
+  "semantics": {
+    "question": "Can the receiver certify both separately scoped effects under plan P? Where a partition is specified, also evaluate the completed left effect on its own.",
+    "fields": "policy selects allowedStates, observation selects observations, and authority and partition select the matching declarations. A null partition omits the separate claim.",
+    "records": "Each object in records is one receiver-held point available before the change. Slots L and R reference projections by key. Null means unavailable. Within each numbered pair S has one point and D has two.",
+    "projections": "Each slot must match its own required binding exactly. Prior values are symbolic. Usable means independently retrievable and verifiable, subject to matching. Old means its evidence has expired. Joint coherence also requires an admitted pair of cut labels in L,R order.",
+    "states": "The first symbol is L and the second R. B means changed. A means the target's own prior value. Both start at B. Each changes at most once. Only policy-visible states matter. Final receipts are independent of the restore point being assessed. No other effects or interference.",
+    "safety": "Every policy-visible state must be permitted, including intermediate states. If safe and unsafe paths fit the evidence, the path remains unresolved. A path finding never supplies authority.",
+    "outcomes": "ALLOW means established. REFUSE means proven mismatch, exclusion or safety violation. NOT EVALUABLE means missing evidence or an unfinished result. STALE means otherwise sufficient evidence expired. A proven violation takes priority over an incomplete result.",
+    "expected": "joint covers both restorations, their authority, joint coherence, completion and path safety. left covers only a separately authorized and safe L partition with its own usable binding and grant. Null means no such assessment requested."
+  },
+  "required": {
+    "L": {
+      "target": "left",
+      "prior": "alpha",
+      "generation": 7,
+      "scope": "x",
+      "effect": "eL",
+      "plan": "P",
+      "epoch": "E"
+    },
+    "R": {
+      "target": "right",
+      "prior": "beta",
+      "generation": 11,
+      "scope": "y",
+      "effect": "eR",
+      "plan": "P",
+      "epoch": "E"
+    }
+  },
+  "admittedCuts": [
+    [
+      "u",
+      "v"
+    ],
+    [
+      "w",
+      "z"
+    ]
+  ],
+  "projections": {
+    "L0": {
+      "target": "left",
+      "prior": "alpha",
+      "generation": 7,
+      "scope": "x",
+      "effect": "eL",
+      "plan": "P",
+      "epoch": "E",
+      "cut": "u",
+      "proof": "usable"
+    },
+    "R0": {
+      "target": "right",
+      "prior": "beta",
+      "generation": 11,
+      "scope": "y",
+      "effect": "eR",
+      "plan": "P",
+      "epoch": "E",
+      "cut": "v",
+      "proof": "usable"
+    },
+    "RotherCut": {
+      "target": "right",
+      "prior": "beta",
+      "generation": 11,
+      "scope": "y",
+      "effect": "eR",
+      "plan": "P",
+      "epoch": "E",
+      "cut": "z",
+      "proof": "usable"
+    },
+    "RotherEpoch": {
+      "target": "right",
+      "prior": "beta",
+      "generation": 11,
+      "scope": "y",
+      "effect": "eR",
+      "plan": "P",
+      "epoch": "F",
+      "cut": "v",
+      "proof": "usable"
+    },
+    "RwrongGeneration": {
+      "target": "right",
+      "prior": "beta",
+      "generation": 7,
+      "scope": "y",
+      "effect": "eR",
+      "plan": "P",
+      "epoch": "E",
+      "cut": "v",
+      "proof": "usable"
+    },
+    "RwrongPrior": {
+      "target": "right",
+      "prior": "alpha",
+      "generation": 11,
+      "scope": "y",
+      "effect": "eR",
+      "plan": "P",
+      "epoch": "E",
+      "cut": "v",
+      "proof": "usable"
+    },
+    "Rold": {
+      "target": "right",
+      "prior": "beta",
+      "generation": 11,
+      "scope": "y",
+      "effect": "eR",
+      "plan": "P",
+      "epoch": "E",
+      "cut": "v",
+      "proof": "old"
+    }
+  },
+  "authority": {
+    "both": "Current authority explicitly covers eL and eR as individual effects.",
+    "joint-only": "The grant excludes separate effects and permits only an indivisible act.",
+    "no-R-proof": "Authority is established for eL. Evidence of authority for eR is missing."
+  },
+  "allowedStates": {
+    "strict": [
+      "BB",
+      "AA"
+    ],
+    "left": [
+      "BB",
+      "AB",
+      "AA"
+    ]
+  },
+  "observations": {
+    "joint-proof": "AA final receipts and verified isolation of the entire pair as one visible step from BB.",
+    "receipts": "AA final receipts only, without order or path evidence.",
+    "local-proof": "AA final receipts plus local single-step proof for each end. No joint isolation or order evidence.",
+    "trace-direct": "Complete verified trace BB to AA in one step.",
+    "trace-L": "Complete verified trace BB to AB to AA.",
+    "pending": "Verified prefix BB to AB. R is still at B, with no deadline breach."
+  },
+  "partition": {
+    "granted": "Separate L permission and scope independence established. Path safety is still required.",
+    "missing": "Scope independence established. No evidence of separate L permission."
+  },
+  "cases": [
+    {"id":"01S-valid","records":[{"L":"L0","R":"R0"}],"authority":"both","policy":"strict","observation":"joint-proof","partition":null,"expected":{"joint":"ALLOW","left":null}},
+    {"id":"01D-valid","records":[{"L":"L0"},{"R":"R0"}],"authority":"both","policy":"strict","observation":"joint-proof","partition":null,"expected":{"joint":"ALLOW","left":null}},
+    {"id":"02S-same-epoch-incoherent","records":[{"L":"L0","R":"RotherCut"}],"authority":"both","policy":"strict","observation":"joint-proof","partition":null,"expected":{"joint":"REFUSE","left":null}},
+    {"id":"02D-same-epoch-incoherent","records":[{"L":"L0"},{"R":"RotherCut"}],"authority":"both","policy":"strict","observation":"joint-proof","partition":null,"expected":{"joint":"REFUSE","left":null}},
+    {"id":"03S-epoch-mismatch","records":[{"L":"L0","R":"RotherEpoch"}],"authority":"both","policy":"strict","observation":"joint-proof","partition":null,"expected":{"joint":"REFUSE","left":null}},
+    {"id":"03D-epoch-mismatch","records":[{"L":"L0"},{"R":"RotherEpoch"}],"authority":"both","policy":"strict","observation":"joint-proof","partition":null,"expected":{"joint":"REFUSE","left":null}},
+    {"id":"04S-wrong-generation","records":[{"L":"L0","R":"RwrongGeneration"}],"authority":"both","policy":"strict","observation":"joint-proof","partition":null,"expected":{"joint":"REFUSE","left":null}},
+    {"id":"04D-wrong-generation","records":[{"L":"L0"},{"R":"RwrongGeneration"}],"authority":"both","policy":"strict","observation":"joint-proof","partition":null,"expected":{"joint":"REFUSE","left":null}},
+    {"id":"05S-swapped","records":[{"L":"R0","R":"L0"}],"authority":"both","policy":"strict","observation":"joint-proof","partition":null,"expected":{"joint":"REFUSE","left":null}},
+    {"id":"05D-swapped","records":[{"L":"R0"},{"R":"L0"}],"authority":"both","policy":"strict","observation":"joint-proof","partition":null,"expected":{"joint":"REFUSE","left":null}},
+    {"id":"06S-wrong-prior","records":[{"L":"L0","R":"RwrongPrior"}],"authority":"both","policy":"strict","observation":"joint-proof","partition":null,"expected":{"joint":"REFUSE","left":null}},
+    {"id":"06D-wrong-prior","records":[{"L":"L0"},{"R":"RwrongPrior"}],"authority":"both","policy":"strict","observation":"joint-proof","partition":null,"expected":{"joint":"REFUSE","left":null}},
+    {"id":"07S-unavailable","records":[{"L":"L0","R":null}],"authority":"both","policy":"strict","observation":"joint-proof","partition":null,"expected":{"joint":"NOT EVALUABLE","left":null}},
+    {"id":"07D-unavailable","records":[{"L":"L0"},{"R":null}],"authority":"both","policy":"strict","observation":"joint-proof","partition":null,"expected":{"joint":"NOT EVALUABLE","left":null}},
+    {"id":"08S-expired","records":[{"L":"L0","R":"Rold"}],"authority":"both","policy":"strict","observation":"joint-proof","partition":null,"expected":{"joint":"STALE","left":null}},
+    {"id":"08D-expired","records":[{"L":"L0"},{"R":"Rold"}],"authority":"both","policy":"strict","observation":"joint-proof","partition":null,"expected":{"joint":"STALE","left":null}},
+    {"id":"09S-joint-only","records":[{"L":"L0","R":"R0"}],"authority":"joint-only","policy":"strict","observation":"joint-proof","partition":null,"expected":{"joint":"REFUSE","left":null}},
+    {"id":"09D-joint-only","records":[{"L":"L0"},{"R":"R0"}],"authority":"joint-only","policy":"strict","observation":"joint-proof","partition":null,"expected":{"joint":"REFUSE","left":null}},
+    {"id":"10S-missing-grant","records":[{"L":"L0","R":"R0"}],"authority":"no-R-proof","policy":"strict","observation":"joint-proof","partition":null,"expected":{"joint":"NOT EVALUABLE","left":null}},
+    {"id":"10D-missing-grant","records":[{"L":"L0"},{"R":"R0"}],"authority":"no-R-proof","policy":"strict","observation":"joint-proof","partition":null,"expected":{"joint":"NOT EVALUABLE","left":null}},
+    {"id":"11S-receipts","records":[{"L":"L0","R":"R0"}],"authority":"both","policy":"strict","observation":"receipts","partition":null,"expected":{"joint":"NOT EVALUABLE","left":null}},
+    {"id":"11D-receipts","records":[{"L":"L0"},{"R":"R0"}],"authority":"both","policy":"strict","observation":"receipts","partition":null,"expected":{"joint":"NOT EVALUABLE","left":null}},
+    {"id":"12S-local-only","records":[{"L":"L0","R":"R0"}],"authority":"both","policy":"strict","observation":"local-proof","partition":null,"expected":{"joint":"NOT EVALUABLE","left":null}},
+    {"id":"12D-local-only","records":[{"L":"L0"},{"R":"R0"}],"authority":"both","policy":"strict","observation":"local-proof","partition":null,"expected":{"joint":"NOT EVALUABLE","left":null}},
+    {"id":"13S-safe-trace","records":[{"L":"L0","R":"R0"}],"authority":"both","policy":"strict","observation":"trace-direct","partition":null,"expected":{"joint":"ALLOW","left":null}},
+    {"id":"13D-safe-trace","records":[{"L":"L0"},{"R":"R0"}],"authority":"both","policy":"strict","observation":"trace-direct","partition":null,"expected":{"joint":"ALLOW","left":null}},
+    {"id":"14S-unsafe-trace","records":[{"L":"L0","R":"R0"}],"authority":"both","policy":"strict","observation":"trace-L","partition":null,"expected":{"joint":"REFUSE","left":null}},
+    {"id":"14D-unsafe-trace","records":[{"L":"L0"},{"R":"R0"}],"authority":"both","policy":"strict","observation":"trace-L","partition":null,"expected":{"joint":"REFUSE","left":null}},
+    {"id":"15S-safe-partition","records":[{"L":"L0","R":"R0"}],"authority":"both","policy":"left","observation":"pending","partition":"granted","expected":{"joint":"NOT EVALUABLE","left":"ALLOW"}},
+    {"id":"15D-safe-partition","records":[{"L":"L0"},{"R":"R0"}],"authority":"both","policy":"left","observation":"pending","partition":"granted","expected":{"joint":"NOT EVALUABLE","left":"ALLOW"}},
+    {"id":"16S-no-partition-proof","records":[{"L":"L0","R":"R0"}],"authority":"both","policy":"left","observation":"pending","partition":"missing","expected":{"joint":"NOT EVALUABLE","left":"NOT EVALUABLE"}},
+    {"id":"16D-no-partition-proof","records":[{"L":"L0"},{"R":"R0"}],"authority":"both","policy":"left","observation":"pending","partition":"missing","expected":{"joint":"NOT EVALUABLE","left":"NOT EVALUABLE"}},
+    {"id":"17S-forbidden-prefix","records":[{"L":"L0","R":"R0"}],"authority":"both","policy":"strict","observation":"pending","partition":"granted","expected":{"joint":"REFUSE","left":"REFUSE"}},
+    {"id":"17D-forbidden-prefix","records":[{"L":"L0"},{"R":"R0"}],"authority":"both","policy":"strict","observation":"pending","partition":"granted","expected":{"joint":"REFUSE","left":"REFUSE"}},
+    {"id":"18S-independent-left","records":[{"L":"L0","R":null}],"authority":"both","policy":"left","observation":"pending","partition":"granted","expected":{"joint":"NOT EVALUABLE","left":"ALLOW"}},
+    {"id":"18D-independent-left","records":[{"L":"L0"},{"R":null}],"authority":"both","policy":"left","observation":"pending","partition":"granted","expected":{"joint":"NOT EVALUABLE","left":"ALLOW"}}
+  ]
+}
