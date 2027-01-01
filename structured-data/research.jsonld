@@ -32,7 +32,7 @@
       "url": "https://muntasersyed.com/research.html",
       "name": "Research and Publications | Muntaser Syed",
       "description": "Papers and preprints by Muntaser Syed on trustworthy AI, agent systems, privacy, edge intelligence, and efficient computing, with code and presentations.",
-      "dateModified": "2026-12-29",
+      "dateModified": "2026-12-31",
       "isPartOf": {
         "@id": "https://muntasersyed.com/#website"
       },
@@ -2347,7 +2347,7 @@
               }
             ],
             "url": "https://muntasersyed.com/research.html#cryptepi-paper",
-            "creativeWorkStatus": "Accepted paper · IEEE ICDM 2026",
+            "creativeWorkStatus": "Accepted and presented · IEEE ICDM 2026",
             "genre": "Paper",
             "description": "Studies privacy-preserving detection of gene interactions using GPU-accelerated homomorphic encryption.",
             "isPartOf": {
@@ -2393,7 +2393,7 @@
               }
             ],
             "url": "https://muntasersyed.com/research.html#veracity-cic",
-            "creativeWorkStatus": "Accepted paper for IEEE CIC 2026",
+            "creativeWorkStatus": "Accepted and presented · IEEE CIC 2026",
             "genre": "Paper",
             "description": "Grounds machine-learning data exchange in Subjective Logic to represent and propagate confidence in JSON-LD workflows.",
             "isPartOf": {

@@ -23,7 +23,7 @@ archive, professional service, selected awards, press, and public profiles.
 The research catalog contains 50 distinct scholarly outputs: 34 published
 works and 14 accepted works. Six works also have preprints; these categories
 overlap. Beyond FLOPs is published in the ACM AI Leadership Summit proceedings,
-with DOI 10.1145/3806096.3844801. CryptEpi was presented at TML4DM on November 12.
+with DOI 10.1145/3806096.3844801. CryptEpi was presented at TML4DM on November 12; Veracity-Aware Machine Learning Data Exchange was presented at IEEE CIC on November 5.
 KVRM was accepted and presented at IEEE COMNETSAT 2026. The transformer inference energy-modeling
 and SQT-IoT papers are published in IEEE UEMCON 2026 proceedings, with IEEE
 Xplore and DOI links. TOML Signals is published in IEEE MLSP 2026,
@@ -52,9 +52,7 @@ releases. Hashrope links to its interactive demo and related projects.
 
 The IEEE Smart City USA talk was presented on November 21; its slides are on
 Speaking. The DevFest Tampa Pollard workshop was presented on November 14,
-with materials linked from Speaking. Calendar highlights include December 3–5 COMNETSAT,
-December 5 DevFest Miami workshop, December 14–17 ComComAp, and the FLAIRS-40
-call for papers. About includes AAAI-27 AISI program-committee service and
+with materials linked from Speaking. December 2026 speaking highlights include COMNETSAT, DevFest Miami and ComComAp. The current calendar includes Orlando Code Camp on April 17, 2027 and the FLAIRS-40 call for papers. About includes AAAI-27 AISI program-committee service and
 ICML AI4GOOD and ICMLA reviewer service.
 
 The November 5 refresh added 19 presentation decks across Speaking, Research,

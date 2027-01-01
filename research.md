@@ -1,6 +1,6 @@
 Source: [https://muntasersyed.com/research.html](https://muntasersyed.com/research.html)
 
-Updated: 2026-12-29
+Updated: 2026-12-31
 
 Research  / Publications
 
@@ -8,17 +8,17 @@ Research  / Publications
 
 My published and accepted papers, preprints, conference presentations, and open-source research.
 
-Research sources.  Explore papers, preprints, and conference materials through the linked publishers, repositories, and official programs. [IEEE Xplore author profile](https://ieeexplore.ieee.org/author/824375339467098) . Updated December 29, 2026 .
+Research sources.  Explore papers, preprints, and conference materials through the linked publishers, repositories, and official programs. [IEEE Xplore author profile](https://ieeexplore.ieee.org/author/824375339467098) . Updated December 31, 2026 .
 
 34 Published works
 
-14 Accepted / forthcoming
+14 Accepted papers
 
 6 Preprints
 
 50 Scholarly outputs
 
-The catalog contains 50 scholarly outputs. Preprints may also appear under Published works or Accepted / forthcoming, so the status counts overlap. Published papers link to earlier manuscripts where available.
+The catalog contains 50 scholarly outputs. Preprints may also appear under Published works or Accepted papers, so the status counts overlap. Published papers link to earlier manuscripts where available.
 
 Research topics
 
@@ -156,11 +156,11 @@ Routes decisions through versioned action registries, support checks, and determ
 
 #### Veracity-Aware Machine Learning Data Exchange: Grounding JSON-LD in Subjective Logic
 
-Accepted paper · IEEE CIC 2026
+Accepted and presented · IEEE CIC 2026
 
 Muntaser Syed ; Sheikh Abujar; Marius Silaghi
 
-IEEE CIC 2026 · Paper · November 5, 10:00–12:00, CIC Application Session 1: Intelligent Data Systems, Cedar/Pine
+IEEE CIC 2026 · Presented November 5, 2026 · Presenter: Muntaser Syed · Intelligent Data Systems, Cedar/Pine
 
 Grounds machine-learning data exchange in Subjective Logic to represent and propagate confidence in JSON-LD workflows.
 
@@ -180,7 +180,7 @@ Presents a universal binary interchange format that preserves metadata across JS
 
 #### CryptEpi: Privacy-Preserving Epistasis Detection via GPU-Accelerated Homomorphic Encryption
 
-Accepted paper · IEEE ICDM 2026
+Accepted and presented · IEEE ICDM 2026
 
 Muntaser Syed ; Ameerah Alsulami; Marius Silaghi
 

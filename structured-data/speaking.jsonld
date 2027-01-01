@@ -53,7 +53,7 @@
       "breadcrumb": {
         "@id": "https://muntasersyed.com/speaking.html#breadcrumb"
       },
-      "dateModified": "2026-12-25"
+      "dateModified": "2026-12-31"
     },
     {
       "@type": "BreadcrumbList",
@@ -390,7 +390,7 @@
             "@type": "CreativeWork",
             "@id": "https://muntasersyed.com/speaking.html#veracity-cic-2026",
             "name": "Veracity-Aware Machine Learning Data Exchange: Grounding JSON-LD in Subjective Logic",
-            "description": "Paper presentation at IEEE CIC 2026 in the Intelligent Data Systems session, November 5, 10:00 a.m.–noon Pacific, Cedar/Pine, Milpitas, California.",
+            "description": "Presented at IEEE CIC 2026 in the Intelligent Data Systems session, November 5, 10:00 a.m.–noon Pacific, Cedar/Pine, Milpitas, California.",
             "url": "https://muntasersyed.com/speaking.html#veracity-cic-2026",
             "subjectOf": {
               "@type": "CreativeWork",

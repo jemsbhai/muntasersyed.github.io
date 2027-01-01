@@ -1115,3 +1115,9 @@ Validation after the approved changes:
 ## December 29, 2026 — WF-IoT publication reconciliation
 
 - Verified all four IEEE WF-IoT 2026 papers on the [IEEE Xplore author profile](https://ieeexplore.ieee.org/author/824375339467098): [CBOR-LD-ex](https://ieeexplore.ieee.org/document/11842085/), [IMU-JEPA](https://ieeexplore.ieee.org/document/11842060/), [Zero-Shot Attack-Family Generalization](https://ieeexplore.ieee.org/document/11842310/), and [Compliance Algebra](https://ieeexplore.ieee.org/document/11842313/). Updated status, publisher links, cross-references, derived files and counts: 50 scholarly outputs, 34 published, 14 accepted, six preprints (overlapping). Preserved presentation and code links.
+
+
+## December 31, 2026 — Calendar and presentation status reconciliation
+
+- Checked the public site’s Upcoming sections. Orlando Code Camp (April 17, 2027) and the FLAIRS-40 call (January 22 abstract deadline; February 1 paper deadline; May 24–27 conference) remain current. Official sources: https://www.orlandocodecamp.com/ and https://embodiedaicfp.github.io/.
+- Both CIC’s November 5 paper and CryptEpi’s November 12 TML4DM presentation are recorded as accepted and presented in Research and structured data. CIC’s presentation is confirmed by Muntaser. No proceedings publication is claimed and scholarly-output counts remain unchanged. Speaking archive and discovery files synchronized.

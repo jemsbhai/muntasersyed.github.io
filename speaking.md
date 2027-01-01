@@ -1,6 +1,6 @@
 Source: [https://muntasersyed.com/speaking.html](https://muntasersyed.com/speaking.html)
 
-Updated: 2026-12-25
+Updated: 2026-12-31
 
 Speaking  / Talks · workshops · lectures
 
@@ -8,7 +8,7 @@ Speaking  / Talks · workshops · lectures
 
 I speak and teach about trustworthy AI, agent security, Model Context Protocol systems, semantic data, energy-efficient machine learning, and human-centered AI-assisted development.
 
-Talk resources.  Explore conference programs, presentation videos, slides, notebooks, and hands-on teaching materials. Updated December 25, 2026 .
+Talk resources.  Explore conference programs, presentation videos, slides, notebooks, and hands-on teaching materials. Updated December 31, 2026 .
 
 Coming up
 
@@ -248,7 +248,7 @@ Nov 5 2026
 
 ### Veracity-Aware Machine Learning Data Exchange: Grounding JSON-LD in Subjective Logic
 
-IEEE CIC 2026 · Intelligent Data Systems session · 10:00 a.m.–noon Pacific · Cedar/Pine, Milpitas, California.
+Presented at IEEE CIC 2026, November 5, 2026 · Intelligent Data Systems session · 10:00 a.m.–noon Pacific · Cedar/Pine, Milpitas, California.
 
 Grounding JSON-LD in Subjective Logic to exchange confidence, uncertainty, and provenance with machine-learning data.
 
